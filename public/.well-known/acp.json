@@ -1,0 +1,7 @@
+{
+  "acp_version": "1.0",
+  "merchant_name": "Porchlight Carts",
+  "catalog_endpoint": "https://porchlightcarts.com/api/acp/catalog/",
+  "currency": "USD",
+  "country": "US"
+}

@@ -1,0 +1,5 @@
+{
+  "ucp": "1.0",
+  "name": "Porchlight Carts",
+  "services_endpoint": "https://porchlightcarts.com/api/ucp/services/"
+}

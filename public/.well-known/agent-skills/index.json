@@ -1,0 +1,27 @@
+{
+  "version": "1.0",
+  "provider": "Porchlight Carts",
+  "domain": "porchlightcarts.com",
+  "skills": [
+    {
+      "id": "browse-golf-carts",
+      "name": "Browse & Filter Golf Carts",
+      "endpoint": "https://porchlightcarts.com/api/products/",
+      "method": "GET"
+    },
+    {
+      "id": "estimate-us-freight",
+      "name": "Estimate US ZIP & Weight Freight Shipping",
+      "endpoint": "https://porchlightcarts.com/api/mcp/",
+      "method": "POST",
+      "mcpTool": "estimate_shipping"
+    },
+    {
+      "id": "check-accessory-compatibility",
+      "name": "Check Golf Cart Battery, Lift & Enclosure Compatibility",
+      "endpoint": "https://porchlightcarts.com/api/mcp/",
+      "method": "POST",
+      "mcpTool": "check_compatibility"
+    }
+  ]
+}

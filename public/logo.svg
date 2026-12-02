@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" fill="none">
+  <defs>
+    <linearGradient id="emblemBg" x1="2" y1="2" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E4B38"/>
+      <stop offset="100%" stop-color="#102119"/>
+    </linearGradient>
+    <linearGradient id="brassStroke" x1="12" y1="8" x2="36" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D28B"/>
+      <stop offset="100%" stop-color="#B47B2B"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="48" height="48" rx="11" fill="url(#emblemBg)"/>
+  <path d="M28 11v3" stroke="url(#brassStroke)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22.5 16.5L28 13.5l5.5 3h-11Z" fill="url(#brassStroke)"/>
+  <path d="M17.5 19h21" stroke="url(#brassStroke)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 19.5h16l-2 19H22l-2-19Z" stroke="url(#brassStroke)" stroke-width="1.9" stroke-linejoin="round"/>
+  <circle cx="28" cy="29" r="3.4" fill="#FFF3CC"/>
+  <circle cx="28" cy="29" r="1.7" fill="#B47B2B"/>
+  <path d="M20.5 41.5h15" stroke="#FAFAF7" stroke-opacity="0.88" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="64" y="34" fill="#161B18" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="-0.4">Porchlight Carts</text>
+</svg>

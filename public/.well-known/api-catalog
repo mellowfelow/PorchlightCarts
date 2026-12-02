@@ -1,0 +1,45 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://porchlightcarts.com/api/products/",
+      "service-desc": [
+        {
+          "href": "https://porchlightcarts.com/api/products/",
+          "type": "application/json"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://porchlightcarts.com/api/products/"
+        }
+      ]
+    },
+    {
+      "anchor": "https://porchlightcarts.com/api/categories/",
+      "service-desc": [
+        {
+          "href": "https://porchlightcarts.com/api/categories/",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://porchlightcarts.com/api/search/",
+      "service-desc": [
+        {
+          "href": "https://porchlightcarts.com/api/search/?q=golf",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://porchlightcarts.com/api/mcp/",
+      "service-desc": [
+        {
+          "href": "https://porchlightcarts.com/api/mcp/",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

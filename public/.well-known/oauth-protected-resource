@@ -1,0 +1,6 @@
+{
+  "resource": "https://porchlightcarts.com",
+  "authorization_servers": [],
+  "bearer_methods_supported": [],
+  "resource_documentation": "https://porchlightcarts.com/auth.md"
+}

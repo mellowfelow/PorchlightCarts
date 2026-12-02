@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 72" width="240" height="72" role="img" aria-label="Yamaha Golf-Car Logo">
+  <rect width="240" height="72" fill="none"/>
+  <g transform="translate(16,17)">
+    <circle cx="19" cy="19" r="18" fill="#14261E"/>
+    <circle cx="19" cy="19" r="14" fill="none" stroke="#E8C27A" stroke-width="1.4"/>
+    <line x1="19" y1="8" x2="19" y2="30" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <line x1="9.5" y1="24.5" x2="28.5" y2="13.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <line x1="28.5" y1="24.5" x2="9.5" y2="13.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="64" y="39" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="23" font-weight="800" letter-spacing="2.2" fill="#161B18">YAMAHA</text>
+  <text x="66" y="54" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" font-weight="700" letter-spacing="2.5" fill="#525C55">GOLF-CAR · QUIETECH</text>
+</svg>

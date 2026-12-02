@@ -1,0 +1,20 @@
+{
+  "serverInfo": {
+    "name": "Porchlight Carts",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://porchlightcarts.com/api/mcp/"
+  },
+  "capabilities": {
+    "tools": true
+  },
+  "tools": [
+    "search_products",
+    "get_product",
+    "list_categories",
+    "estimate_shipping",
+    "check_compatibility"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Porchlight Carts",
+  "description": "Golf carts for sale nationwide in the USA — street-legal electric LSVs, lifted 4- and 6-passenger carts, gas carts, Pay-in-4 financing, and accessories delivered to your driveway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

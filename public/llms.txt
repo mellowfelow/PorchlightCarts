@@ -1,0 +1,37 @@
+# Porchlight Carts
+
+> Street-legal Low-Speed Vehicles (LSVs), lifted electric golf carts, EFI gas golf carts, and lithium upfit kits delivered nationwide across the United States.
+
+## Primary Pages
+- Home: https://porchlightcarts.com/
+- Shop All Inventory: https://porchlightcarts.com/shop/
+- Electric Golf Carts: https://porchlightcarts.com/shop/electric-golf-carts/
+- Street-Legal LSVs: https://porchlightcarts.com/shop/street-legal-lsv/
+- Lifted & All-Terrain Carts: https://porchlightcarts.com/shop/lifted-off-road/
+- Gas Golf Carts: https://porchlightcarts.com/shop/gas-golf-carts/
+- Parts & Accessories: https://porchlightcarts.com/shop/parts-accessories/
+- Brands We Carry: https://porchlightcarts.com/brands/
+- Compare Golf Carts & Accessory Compatibility Tool: https://porchlightcarts.com/compare/
+- Pay in 4 Financing: https://porchlightcarts.com/financing/
+- Buyer Guides & Blog: https://porchlightcarts.com/blog/
+- About Us: https://porchlightcarts.com/about/
+- Frequently Asked Questions (FAQ): https://porchlightcarts.com/faq/
+- Search Catalog: https://porchlightcarts.com/search/
+- Contact: https://porchlightcarts.com/contact/
+
+## Ordering & Logistics
+- Country: United States (USD)
+- Minimum Order: $200 USD
+- Shipping: Auto-calculated at checkout from exact 5-digit US ZIP code, state corridor, vehicle wheelbase, and weight (covers all 50 states, DC, and PR)
+- Payment Methods: Bank Transfer (ACH/Wire), Apple Pay, Chime, Zelle, Cash App, Pay in 4 Financing, Cryptocurrency (10% discount). Credit/Debit Card currently under maintenance.
+- Direct Phone / WhatsApp: +1 626 686-4650
+- Email: sales@porchlightcarts.com
+
+## Machine-Readable APIs & Agent Discovery
+- Catalog JSON: https://porchlightcarts.com/api/products/
+- Categories JSON: https://porchlightcarts.com/api/categories/
+- Search JSON: https://porchlightcarts.com/api/search/?q=lithium
+- MCP Streamable HTTP Server: https://porchlightcarts.com/api/mcp/
+- ACP Catalog: https://porchlightcarts.com/api/acp/catalog/
+- UCP Services: https://porchlightcarts.com/api/ucp/services/
+- Markdown Content Negotiation: Send Accept: text/markdown to any public storefront route
