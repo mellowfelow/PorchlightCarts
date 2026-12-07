@@ -2315,12 +2315,12 @@
   "street_legal_lsv": null,
   "price": {
    "your_price_usd": null,
-   "research_price_usd": 478.95,
+   "research_price_usd": 448,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
-   "research_price_type": "Verified price unavailable live (listing now shows \"call for details\") — retained last-seen reference price",
-   "source_url": "https://golfcarttiresupply.com/club-car-onward-radio-overhead-console-with-bluetooth-amp-speakers"
+   "status": "researched-maker-price",
+   "research_price_type": "Live retail price, in stock",
+   "source_url": "https://www.revolutiongolfcars.com/product-page/overhead-audio-console-w-bluetooth-amp-speakers-club-car-long-top"
   },
   "categories": [
    "/shop/interior-audio/"
@@ -2337,6 +2337,6 @@
    "Connectivity": "Bluetooth amp + speakers",
    "Fits": "Club Car Onward"
   },
-  "internal_note": "Manufacturer confirmed as RedHawk (corrected from generic \"Aftermarket Audio\" placeholder once the retailer page loaded and showed the real brand). Live page no longer displays a price (\"call us for more details\") — switched price.status to confirm-with-your-price-sheet rather than guess a current figure."
+  "internal_note": "Manufacturer confirmed as RedHawk. Original source (golfcarttiresupply.com) no longer shows a price (\"call for details\"). Found the identical item (SKU RAD-558, same product name/fitment) live and in stock at Revolution Golf Cars for $448.00 — used that as the verified current price."
  }
 ]
