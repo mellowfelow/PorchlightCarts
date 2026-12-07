@@ -119,11 +119,6 @@ export default function Footer() {
                   About Us
                 </Link>
               </li>
-              <li>
-                <Link href="/admin/" className="transition-colors hover:text-[#E8C27A]">
-                  Staff Portal
-                </Link>
-              </li>
             </ul>
           </div>
         </div>

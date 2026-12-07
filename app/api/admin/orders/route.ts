@@ -8,7 +8,12 @@ export async function GET(req: NextRequest) {
   const auth = await checkAdminPasscode(req);
   if (!auth.authorized) {
     return NextResponse.json(
-      { ok: false, error: 'Unauthorized', needsSetup: Boolean(auth.needsSetup) },
+      {
+        ok: false,
+        error: 'Unauthorized',
+        needsSetup: Boolean(auth.needsSetup),
+        setupLocked: Boolean(auth.setupLocked),
+      },
       { status: 401 }
     );
   }

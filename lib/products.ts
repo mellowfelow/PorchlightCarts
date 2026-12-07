@@ -688,6 +688,31 @@ export function getProductsByBrand(brandSlug: string): Product[] {
   return PRODUCTS.filter((p) => p.brandSlug === brandSlug);
 }
 
+/**
+ * Builds a ~150-char meta description from real product facts already shown
+ * on the page (shortDescription + specs) — never fabricated, just padded
+ * toward the SEO target band instead of stopping wherever shortDescription ends.
+ */
+export function buildMetaDescription(product: Product): string {
+  const base = product.shortDescription.trim();
+  if (base.length >= 140) return base.length > 160 ? `${base.slice(0, 157)}...` : base;
+
+  const facts: string[] = [];
+  if (product.specs.passengers) facts.push(`${product.specs.passengers}-passenger`);
+  if (product.specs.topSpeedMph) facts.push(`${product.specs.topSpeedMph} mph`);
+  if (product.specs.rangeMiles) facts.push(`${product.specs.rangeMiles} range`);
+  facts.push(`from $${product.price.toLocaleString('en-US')}`);
+
+  let result = base;
+  for (const fact of facts) {
+    const candidate = `${result} ${fact}.`.replace(/\.\.$/, '.');
+    if (candidate.length > 160) break;
+    result = candidate;
+    if (result.length >= 140) break;
+  }
+  return result;
+}
+
 export function searchProducts(query: string): Product[] {
   const q = query.trim().toLowerCase();
   if (!q) return PRODUCTS;

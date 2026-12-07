@@ -19,6 +19,11 @@ const siteName = extractField(/name:\s*'([^']+)'/, 'Porchlight Carts');
 const indexNowKey = extractField(/indexNowKey:\s*'([^']+)'/, 'plc7e4b2a9d18c4f63a8b90e3d1c5f20a4');
 const phone = extractField(/phoneDisplay:\s*'([^']+)'/, '+1 626 686-4650');
 const email = extractField(/email:\s*'([^']+)'/, 'sales@porchlightcarts.com');
+const description = extractField(
+  /description:\s*\n?\s*'([^']+)'/,
+  'Shop golf carts for sale across the USA.'
+);
+const minOrder = extractField(/minOrder:\s*(\d+)/, '200');
 const origin = `https://${domain}`;
 
 function writeFile(relPath, content) {
@@ -275,8 +280,44 @@ writeFile(
   JSON.stringify(
     {
       ucp: '1.0',
+      protocol_version: '1.0',
+      spec: 'https://ucp.dev/specification/overview/',
+      schema: 'https://ucp.dev/schema/v1.json',
+      site: origin,
       name: siteName,
-      services_endpoint: `${origin}/api/ucp/services/`,
+      description,
+      services: [
+        {
+          id: 'product-catalog',
+          type: 'catalog',
+          url: `${origin}/shop/`,
+          description: 'Full golf cart and upfit-kit product catalog',
+        },
+        {
+          id: 'order',
+          type: 'commerce',
+          url: `${origin}/api/ucp/services/`,
+          description: 'Human-assisted ordering via web checkout or WhatsApp',
+        },
+      ],
+      capabilities: ['browse', 'inquiry', 'content'],
+      endpoints: {
+        catalog: `${origin}/shop/`,
+        contact: `${origin}/contact/`,
+        agent_skills: `${origin}/.well-known/agent-skills/index.json`,
+        mcp_server_card: `${origin}/.well-known/mcp/server-card.json`,
+        api_catalog: `${origin}/.well-known/api-catalog`,
+        llms_txt: `${origin}/llms.txt`,
+        services_endpoint: `${origin}/api/ucp/services/`,
+      },
+      currency: 'USD',
+      minimum_order_usd: Number(minOrder),
+      payment_methods: ['bank-transfer', 'apple-pay', 'chime', 'zelle', 'cashapp', 'crypto', 'pay-in-4'],
+      legal: {
+        age_restriction: 'none',
+        product_type: 'golf-cart',
+        compliance: 'Street-legal LSV units are FMVSS 500 compliant for on-road use where locally permitted.',
+      },
     },
     null,
     2

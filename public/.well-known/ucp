@@ -1,5 +1,53 @@
 {
   "ucp": "1.0",
+  "protocol_version": "1.0",
+  "spec": "https://ucp.dev/specification/overview/",
+  "schema": "https://ucp.dev/schema/v1.json",
+  "site": "https://porchlightcarts.com",
   "name": "Porchlight Carts",
-  "services_endpoint": "https://porchlightcarts.com/api/ucp/services/"
+  "description": "Shop golf carts for sale across the USA. Street-legal LSVs, lifted 4- and 6-passenger electric carts, EFI gas carts, lithium kits & Pay-in-4 financing.",
+  "services": [
+    {
+      "id": "product-catalog",
+      "type": "catalog",
+      "url": "https://porchlightcarts.com/shop/",
+      "description": "Full golf cart and upfit-kit product catalog"
+    },
+    {
+      "id": "order",
+      "type": "commerce",
+      "url": "https://porchlightcarts.com/api/ucp/services/",
+      "description": "Human-assisted ordering via web checkout or WhatsApp"
+    }
+  ],
+  "capabilities": [
+    "browse",
+    "inquiry",
+    "content"
+  ],
+  "endpoints": {
+    "catalog": "https://porchlightcarts.com/shop/",
+    "contact": "https://porchlightcarts.com/contact/",
+    "agent_skills": "https://porchlightcarts.com/.well-known/agent-skills/index.json",
+    "mcp_server_card": "https://porchlightcarts.com/.well-known/mcp/server-card.json",
+    "api_catalog": "https://porchlightcarts.com/.well-known/api-catalog",
+    "llms_txt": "https://porchlightcarts.com/llms.txt",
+    "services_endpoint": "https://porchlightcarts.com/api/ucp/services/"
+  },
+  "currency": "USD",
+  "minimum_order_usd": 200,
+  "payment_methods": [
+    "bank-transfer",
+    "apple-pay",
+    "chime",
+    "zelle",
+    "cashapp",
+    "crypto",
+    "pay-in-4"
+  ],
+  "legal": {
+    "age_restriction": "none",
+    "product_type": "golf-cart",
+    "compliance": "Street-legal LSV units are FMVSS 500 compliant for on-road use where locally permitted."
+  }
 }

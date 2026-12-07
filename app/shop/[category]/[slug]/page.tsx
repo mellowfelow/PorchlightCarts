@@ -2,7 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getProductBySlug, PRODUCTS } from '@/lib/products';
+import { getProductBySlug, buildMetaDescription, PRODUCTS } from '@/lib/products';
 import { SITE, getBaseUrl } from '@/lib/site';
 import ProductDetailClient from '@/components/ProductDetailClient';
 import ProductCard from '@/components/ProductCard';
@@ -23,14 +23,15 @@ export async function generateMetadata({
   const { slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) return { title: 'Product Not Found' };
+  const metaDescription = buildMetaDescription(product);
 
   return {
     title: product.name,
-    description: product.shortDescription,
+    description: metaDescription,
     alternates: { canonical: `/shop/${product.categorySlug}/${product.slug}/` },
     openGraph: {
       title: `${product.name} | ${SITE.name}`,
-      description: product.shortDescription,
+      description: metaDescription,
       url: `/shop/${product.categorySlug}/${product.slug}/`,
       type: 'website',
       images: product.image ? [{ url: product.image, alt: product.name }] : undefined,
@@ -38,7 +39,7 @@ export async function generateMetadata({
     twitter: {
       card: 'summary_large_image',
       title: `${product.name} | ${SITE.name}`,
-      description: product.shortDescription,
+      description: metaDescription,
       images: product.image ? [product.image] : undefined,
     },
   };

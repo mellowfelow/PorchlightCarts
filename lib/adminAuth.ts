@@ -26,28 +26,48 @@ function verifyHashedPasscode(passcode: string, stored: string): boolean {
   return crypto.timingSafeEqual(derived, expected);
 }
 
+// Self-serve "claim a passcode" is a preview/local convenience only. In a real
+// production deployment with no ADMIN_PASSCODE set yet, the portal must show a
+// "not configured" message instead of inviting any visitor to claim ownership.
+function isProductionEnv(): boolean {
+  return process.env.VERCEL_ENV === 'production';
+}
+
 export async function getAdminAuthStatus(): Promise<{
   configuredViaEnv: boolean;
   claimed: boolean;
   needsSetup: boolean;
+  setupLocked: boolean;
 }> {
   const envPass = process.env.ADMIN_PASSCODE?.trim();
   if (envPass) {
-    return { configuredViaEnv: true, claimed: true, needsSetup: false };
+    return { configuredViaEnv: true, claimed: true, needsSetup: false, setupLocked: false };
   }
   const claimedHash = await kvGet(CLAIMED_PASSCODE_KEY);
   const claimed = Boolean(claimedHash);
-  return { configuredViaEnv: false, claimed, needsSetup: !claimed };
+  if (!claimed && isProductionEnv()) {
+    // Production, nobody has claimed it, and self-serve claiming is disabled here:
+    // report "not configured" rather than opening the claim form to the public.
+    return { configuredViaEnv: false, claimed: false, needsSetup: false, setupLocked: true };
+  }
+  return { configuredViaEnv: false, claimed, needsSetup: !claimed, setupLocked: false };
 }
 
 /**
  * One-time bootstrap route helper: lets the store owner claim a server-hashed passcode
- * in preview environments before ADMIN_PASSCODE is set in Secrets.
- * Permanently locks itself once claimed or whenever process.env.ADMIN_PASSCODE is set.
+ * in preview/local environments before ADMIN_PASSCODE is set in Secrets.
+ * Permanently locks itself once claimed, whenever process.env.ADMIN_PASSCODE is set,
+ * and is refused outright in production (set ADMIN_PASSCODE there instead).
  */
 export async function claimInitialAdminPasscode(
   passcode: string
 ): Promise<{ ok: boolean; error?: string }> {
+  if (isProductionEnv()) {
+    return {
+      ok: false,
+      error: 'Self-serve passcode setup is disabled in production. Set ADMIN_PASSCODE in your deployment environment variables.',
+    };
+  }
   const status = await getAdminAuthStatus();
   if (status.configuredViaEnv || status.claimed) {
     return { ok: false, error: 'Admin passcode is already configured.' };
@@ -66,7 +86,7 @@ export async function claimInitialAdminPasscode(
  */
 export async function checkAdminPasscode(
   request: NextRequest
-): Promise<{ authorized: boolean; needsSetup?: boolean }> {
+): Promise<{ authorized: boolean; needsSetup?: boolean; setupLocked?: boolean }> {
   const provided = request.headers.get('x-admin-passcode')?.trim() || '';
   const envPass = process.env.ADMIN_PASSCODE?.trim();
 
@@ -77,6 +97,9 @@ export async function checkAdminPasscode(
 
   const claimedHash = await kvGet(CLAIMED_PASSCODE_KEY);
   if (!claimedHash) {
+    if (isProductionEnv()) {
+      return { authorized: false, setupLocked: true };
+    }
     return { authorized: false, needsSetup: true };
   }
 

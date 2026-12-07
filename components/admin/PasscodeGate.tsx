@@ -11,6 +11,7 @@ export default function PasscodeGate({ children }: { children: React.ReactNode }
   const [inputCode, setInputCode] = useState('');
   const [confirmCode, setConfirmCode] = useState('');
   const [needsSetup, setNeedsSetup] = useState(false);
+  const [setupLocked, setSetupLocked] = useState(false);
   const [checkingStatus, setCheckingStatus] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -23,6 +24,7 @@ export default function PasscodeGate({ children }: { children: React.ReactNode }
         if (!active) return;
         if (data?.ok) {
           setNeedsSetup(Boolean(data.needsSetup));
+          setSetupLocked(Boolean(data.setupLocked));
         }
         setCheckingStatus(false);
       })
@@ -85,7 +87,9 @@ export default function PasscodeGate({ children }: { children: React.ReactNode }
       });
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
-        if (data?.needsSetup) {
+        if (data?.setupLocked) {
+          setSetupLocked(true);
+        } else if (data?.needsSetup) {
           setNeedsSetup(true);
           setErrorMsg('No passcode has been configured yet. Create your first-run passcode below.');
         } else {
@@ -125,6 +129,19 @@ export default function PasscodeGate({ children }: { children: React.ReactNode }
         <div className="p-6">
           {checkingStatus ? (
             <p className="py-6 text-center text-sm text-[#525C55]">Checking portal status…</p>
+          ) : setupLocked ? (
+            <div className="flex items-start gap-2.5 rounded-lg border border-[#E5E3DB] bg-[#F2F1EC] p-3.5 text-xs text-[#161B18]">
+              <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#9A651D]" />
+              <div>
+                <div className="font-semibold">Admin access not yet configured</div>
+                <p className="mt-1 leading-relaxed text-[#3F4742]">
+                  No <code className="font-mono">ADMIN_PASSCODE</code> is set for this production
+                  deployment. Set it in your Vercel project&apos;s environment variables, then
+                  redeploy, to unlock the Reply Portal. Self-serve setup is disabled in production
+                  for security.
+                </p>
+              </div>
+            </div>
           ) : needsSetup ? (
             <form onSubmit={handleSetupSubmit} className="space-y-4">
               <div className="flex items-start gap-2.5 rounded-lg border border-[#DCE5DF] bg-[#F2F6F3] p-3.5 text-xs text-[#161B18]">
