@@ -2,6 +2,7 @@
 
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { motion, useReducedMotion, AnimatePresence } from 'motion/react';
 import { ArrowRight, Fuel, MessageCircle, Phone, RotateCcw, ShieldCheck, Sparkles, Wrench, Zap } from 'lucide-react';
 import { getAllProducts, getBrands, getProductsByCategoryUrl } from '@/lib/catalog';
@@ -16,12 +17,12 @@ import FaqAccordion from './FaqAccordion';
 const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
 const CATEGORY_CARDS = [
-  { label: 'New Golf Carts', href: '/golf-carts/', icon: Sparkles },
-  { label: 'Used Golf Carts', href: '/golf-carts/used/', icon: RotateCcw },
-  { label: 'Street-Legal (LSV)', href: '/golf-carts/street-legal/', icon: ShieldCheck },
-  { label: 'Utility', href: '/golf-carts/utility/', icon: Wrench },
-  { label: 'Electric', href: '/golf-carts/electric/', icon: Zap },
-  { label: 'Gas', href: '/golf-carts/gas/', icon: Fuel },
+  { label: 'New Golf Carts', href: '/golf-carts/', icon: Sparkles, tone: 'dark' as const },
+  { label: 'Used Golf Carts', href: '/golf-carts/used/', icon: RotateCcw, tone: 'light' as const },
+  { label: 'Street-Legal (LSV)', href: '/golf-carts/street-legal/', icon: ShieldCheck, tone: 'dark' as const },
+  { label: 'Utility', href: '/golf-carts/utility/', icon: Wrench, tone: 'light' as const },
+  { label: 'Electric', href: '/golf-carts/electric/', icon: Zap, tone: 'dark' as const },
+  { label: 'Gas', href: '/golf-carts/gas/', icon: Fuel, tone: 'light' as const },
 ];
 
 export default function HomeShowcaseClient() {
@@ -32,8 +33,12 @@ export default function HomeShowcaseClient() {
 
   const featured = products.slice(0, visibleCount);
   const marqueeBrands = useMemo(() => [...brands, ...brands], [brands]);
-  const categoryCounts = useMemo(
-    () => CATEGORY_CARDS.map((c) => getProductsByCategoryUrl(c.href).length),
+  const categoryData = useMemo(
+    () =>
+      CATEGORY_CARDS.map((c) => {
+        const matches = getProductsByCategoryUrl(c.href);
+        return { count: matches.length, image: matches[0]?.images[0] ?? null };
+      }),
     []
   );
 
@@ -58,7 +63,8 @@ export default function HomeShowcaseClient() {
           <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:gap-5">
             {CATEGORY_CARDS.map((category, i) => {
               const Icon = category.icon;
-              const count = categoryCounts[i];
+              const { count, image } = categoryData[i];
+              const isDark = category.tone === 'dark';
               return (
                 <motion.div
                   key={category.href}
@@ -66,21 +72,64 @@ export default function HomeShowcaseClient() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.25 }}
                   transition={{ duration: 0.4, ease: EASE_OUT_EXPO, delay: i * 0.05 }}
+                  className="h-full"
                 >
                   <Link
                     href={category.href}
-                    className="group flex h-full flex-col items-start gap-3 rounded-xl border border-[#E5E3DB] bg-[#FAFAF7] p-5 transition-colors hover:border-[#1B4332]/30 hover:bg-white"
+                    className={`group relative flex h-full min-h-[172px] items-stretch gap-3 overflow-hidden rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1 sm:min-h-[200px] sm:p-6 ${
+                      isDark
+                        ? 'bg-[#163328] hover:shadow-[0_22px_48px_-22px_rgba(8,18,13,0.55)]'
+                        : 'border border-[#E5E3DB] bg-[#FAF7EF] hover:border-[#1B4332]/30 hover:shadow-[0_22px_48px_-26px_rgba(16,36,27,0.22)]'
+                    }`}
                   >
-                    <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-[#1B4332]/10 text-[#1B4332]">
-                      <Icon className="h-5 w-5" />
-                    </span>
-                    <span className="font-display text-base font-semibold tracking-tight text-[#161B18] group-hover:text-[#1B4332]">
-                      {category.label}
-                    </span>
-                    {count > 0 && (
-                      <span className="text-xs text-[#767F77]">
-                        {count} model{count === 1 ? '' : 's'}
+                    <span
+                      aria-hidden="true"
+                      className={`pointer-events-none absolute -right-8 -top-10 h-32 w-32 rounded-full blur-2xl transition-opacity duration-300 group-hover:opacity-80 ${
+                        isDark ? 'bg-[#2E6B4F]/50' : 'bg-[#C89446]/20'
+                      }`}
+                    />
+
+                    <div className="relative z-10 flex min-w-0 flex-1 flex-col justify-between">
+                      <span
+                        className={`inline-flex h-10 w-10 items-center justify-center rounded-lg ${
+                          isDark ? 'bg-white/12 text-[#F3D79B]' : 'bg-[#1B4332]/10 text-[#1B4332]'
+                        }`}
+                      >
+                        <Icon className="h-5 w-5" />
                       </span>
+
+                      <div className="mt-4">
+                        <span
+                          className={`font-display block text-base font-semibold leading-snug tracking-tight sm:text-lg ${
+                            isDark ? 'text-white' : 'text-[#161B18]'
+                          }`}
+                        >
+                          {category.label}
+                        </span>
+                        <span className={`mt-1 block text-xs ${isDark ? 'text-white/60' : 'text-[#767F77]'}`}>
+                          {count > 0 ? `${count} model${count === 1 ? '' : 's'}` : 'Coming soon'}
+                        </span>
+                        <span
+                          className={`mt-3 inline-flex items-center gap-1 text-xs font-semibold ${
+                            isDark ? 'text-[#F3D79B]' : 'text-[#1B4332]'
+                          }`}
+                        >
+                          Shop now
+                          <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1" />
+                        </span>
+                      </div>
+                    </div>
+
+                    {image && (
+                      <div className="relative -my-5 -mr-5 w-[34%] shrink-0 sm:-my-6 sm:-mr-6 sm:w-[38%]">
+                        <Image
+                          src={image}
+                          alt=""
+                          fill
+                          sizes="140px"
+                          className="object-contain object-right-bottom transition-transform duration-300 ease-out group-hover:scale-105"
+                        />
+                      </div>
                     )}
                   </Link>
                 </motion.div>
