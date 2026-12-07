@@ -66,6 +66,17 @@ export default function ProductDetailClient({ product, brand }: { product: Produ
             </div>
           )}
 
+          {product.condition === 'used' && (
+            <div className="mt-4 flex items-start gap-2.5 rounded-lg border border-[#D9DED5] bg-[#F2F6F3] p-3.5 text-xs text-[#3C463F]">
+              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-[#1B4332]" />
+              <p>
+                This is a representative example of currently available used inventory, sourced from the market for
+                reference — not a unit Porchlight Carts has in stock. Contact us and we&apos;ll help source a
+                comparable used cart for you.
+              </p>
+            </div>
+          )}
+
           <div className="mt-4 border-b border-[#ECEAE3] pb-4">
             {orderable ? (
               <span className="font-mono text-2xl font-semibold text-[#161B18] tabular-nums">
@@ -77,8 +88,16 @@ export default function ProductDetailClient({ product, brand }: { product: Produ
                   {priceStatusLabel(product.priceStatus)}
                 </span>
                 <p className="mt-1.5 text-xs text-[#525C55]">
-                  Contact us to confirm current pricing for this model.
+                  {product.condition === 'used'
+                    ? 'Contact us to confirm current pricing and availability.'
+                    : 'Contact us to confirm current pricing for this model.'}
                 </p>
+                {product.researchPriceUsd !== null && (
+                  <p className="mt-1 text-xs text-[#7A8178]">
+                    Market reference: ~{formatUsd(product.researchPriceUsd)}
+                    {product.researchPriceType ? ` (${product.researchPriceType})` : ''}
+                  </p>
+                )}
               </>
             )}
           </div>

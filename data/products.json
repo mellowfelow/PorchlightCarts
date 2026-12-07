@@ -1246,5 +1246,231 @@
       "/images/products/star-ev/star-ev-sirius.webp"
     ],
     "internal_note": "Other dealer shows 14499 street legal"
+  },
+  {
+    "id": "used-club-car-tempo-gas",
+    "url": "/golf-carts/used/club-car-tempo-gas/",
+    "brand": "Club Car",
+    "brand_slug": "club-car",
+    "name": "Used 2022 Club Car Tempo – Gas",
+    "condition": "used",
+    "seats": 4,
+    "power": "gas",
+    "use": "personal",
+    "street_legal_lsv": null,
+    "price": {
+      "your_price_usd": null,
+      "research_price_usd": 6195,
+      "research_range_usd": "$5,395–$7,475",
+      "currency": "USD",
+      "status": "needs-your-price",
+      "research_price_type": "Market reference — other-dealer used listing",
+      "source_url": "https://www.wintersrec.com/product-category/golf-carts/used-golf-carts"
+    },
+    "categories": [
+      "/golf-carts/used/",
+      "/brands/club-car/",
+      "/golf-carts/",
+      "/golf-carts/4-seater/",
+      "/golf-carts/gas/"
+    ],
+    "images": [
+      "/images/products/club-car/used-club-car-tempo-gas.webp"
+    ],
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price cross-referenced across 3 live Winters Recreation Tempo gas listings ($5,395/$6,195/$7,475); median used."
+  },
+  {
+    "id": "used-ezgo-txt-electric",
+    "url": "/golf-carts/used/ezgo-txt-electric/",
+    "brand": "E-Z-GO",
+    "brand_slug": "ezgo",
+    "name": "Used E-Z-GO TXT – Electric",
+    "condition": "used",
+    "seats": 2,
+    "power": "electric",
+    "use": "personal",
+    "street_legal_lsv": null,
+    "price": {
+      "your_price_usd": null,
+      "research_price_usd": 5399,
+      "research_range_usd": "$3,999–$6,175",
+      "currency": "USD",
+      "status": "needs-your-price",
+      "research_price_type": "Market reference — golfcartsearch.com value range",
+      "source_url": "https://www.wintersrec.com/product-category/golf-carts/used-golf-carts/electric-used-golf-carts"
+    },
+    "categories": [
+      "/golf-carts/used/",
+      "/brands/ezgo/",
+      "/golf-carts/",
+      "/golf-carts/2-seater/",
+      "/golf-carts/electric/"
+    ],
+    "images": [
+      "/images/products/ezgo/used-ezgo-txt-electric.webp"
+    ],
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price from golfcartsearch.com EZ-GO TXT value page ($3,999–$6,175 range), median used."
+  },
+  {
+    "id": "used-yamaha-drive2-gas",
+    "url": "/golf-carts/used/yamaha-drive2-gas/",
+    "brand": "Yamaha",
+    "brand_slug": "yamaha",
+    "name": "Used 2019 Yamaha Drive2 – Gas",
+    "condition": "used",
+    "seats": 4,
+    "power": "gas",
+    "use": "personal",
+    "street_legal_lsv": null,
+    "price": {
+      "your_price_usd": null,
+      "research_price_usd": 7500,
+      "research_range_usd": "$7,375–$7,551",
+      "currency": "USD",
+      "status": "needs-your-price",
+      "research_price_type": "Market reference — golfcartlab.com used-value median",
+      "source_url": "https://www.wintersrec.com/product-category/golf-carts/used-golf-carts"
+    },
+    "categories": [
+      "/golf-carts/used/",
+      "/brands/yamaha/",
+      "/golf-carts/",
+      "/golf-carts/4-seater/",
+      "/golf-carts/gas/"
+    ],
+    "images": [
+      "/images/products/yamaha/used-yamaha-drive2-gas.webp"
+    ],
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price from golfcartlab.com/trycommonplace.com used-value median range ($7,375–$7,551)."
+  },
+  {
+    "id": "used-club-car-precedent-electric",
+    "url": "/golf-carts/used/club-car-precedent-electric/",
+    "brand": "Club Car",
+    "brand_slug": "club-car",
+    "name": "Used 2022 Club Car Precedent – Electric",
+    "condition": "used",
+    "seats": 4,
+    "power": "electric",
+    "use": "personal",
+    "street_legal_lsv": null,
+    "price": {
+      "your_price_usd": null,
+      "research_price_usd": 7259,
+      "research_range_usd": null,
+      "currency": "USD",
+      "status": "needs-your-price",
+      "research_price_type": "Market reference — Club Car Certified Pre-Owned starting price",
+      "source_url": "https://www.clubcar.com"
+    },
+    "categories": [
+      "/golf-carts/used/",
+      "/brands/club-car/",
+      "/golf-carts/",
+      "/golf-carts/4-seater/",
+      "/golf-carts/electric/"
+    ],
+    "images": [
+      "/images/products/club-car/used-club-car-precedent-electric.webp"
+    ],
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price from Club Car Certified Pre-Owned Electric Models page (Starting at $7,259)."
+  },
+  {
+    "id": "used-icon-i40l-electric",
+    "url": "/golf-carts/used/icon-i40l-electric/",
+    "brand": "ICON",
+    "brand_slug": "icon",
+    "name": "Used ICON i40L – Electric, Street-Legal LSV",
+    "condition": "used",
+    "seats": 4,
+    "power": "electric",
+    "use": "personal",
+    "street_legal_lsv": true,
+    "price": {
+      "your_price_usd": null,
+      "research_price_usd": 8995,
+      "research_range_usd": null,
+      "currency": "USD",
+      "status": "needs-your-price",
+      "research_price_type": "Market reference — atvtrader.com listing",
+      "source_url": "https://www.atvtrader.com"
+    },
+    "categories": [
+      "/golf-carts/used/",
+      "/brands/icon/",
+      "/golf-carts/",
+      "/golf-carts/4-seater/",
+      "/golf-carts/electric/",
+      "/golf-carts/street-legal/"
+    ],
+    "images": [
+      "/images/products/icon/used-icon-i40l-electric.webp"
+    ],
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: ICON EV manufacturer press photo (iconev.com product page), not a specific dealer unit. Price from atvtrader.com listing ($8,995)."
+  },
+  {
+    "id": "used-gem-e4-electric",
+    "url": "/golf-carts/used/gem-e4-electric/",
+    "brand": "GEM",
+    "brand_slug": "gem",
+    "name": "Used GEM e4 – Electric, Street-Legal LSV",
+    "condition": "used",
+    "seats": 4,
+    "power": "electric",
+    "use": "personal",
+    "street_legal_lsv": true,
+    "price": {
+      "your_price_usd": null,
+      "research_price_usd": 7500,
+      "research_range_usd": null,
+      "currency": "USD",
+      "status": "needs-your-price",
+      "research_price_type": "Market reference — total-ind.com used listing",
+      "source_url": "https://www.total-ind.com"
+    },
+    "categories": [
+      "/golf-carts/used/",
+      "/brands/gem/",
+      "/golf-carts/",
+      "/golf-carts/4-seater/",
+      "/golf-carts/electric/",
+      "/golf-carts/street-legal/"
+    ],
+    "images": [
+      "/images/products/gem/used-gem-e4-electric.webp"
+    ],
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Polaris GEM manufacturer studio photo (gemcar.com product page), not a specific dealer unit. Price from total-ind.com used listing (~$7,500)."
+  },
+  {
+    "id": "used-club-car-onward-electric",
+    "url": "/golf-carts/used/club-car-onward-electric/",
+    "brand": "Club Car",
+    "brand_slug": "club-car",
+    "name": "Used 2022 Club Car Onward – Electric",
+    "condition": "used",
+    "seats": 4,
+    "power": "electric",
+    "use": "personal",
+    "street_legal_lsv": null,
+    "price": {
+      "your_price_usd": null,
+      "research_price_usd": 7995,
+      "research_range_usd": null,
+      "currency": "USD",
+      "status": "needs-your-price",
+      "research_price_type": "Market reference — Winters Recreation listing",
+      "source_url": "https://www.wintersrec.com/product-category/golf-carts/used-golf-carts/electric-used-golf-carts"
+    },
+    "categories": [
+      "/golf-carts/used/",
+      "/brands/club-car/",
+      "/golf-carts/",
+      "/golf-carts/4-seater/",
+      "/golf-carts/electric/"
+    ],
+    "images": [
+      "/images/products/club-car/used-club-car-onward-electric.webp"
+    ],
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price: live Winters Recreation listing ($7,995) for this exact unit photographed."
   }
 ]

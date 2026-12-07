@@ -86,6 +86,11 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
             <span className="text-sm font-medium text-[#9A651D]">{priceStatusLabel(product.priceStatus)}</span>
           )}
         </div>
+        {!orderable && product.researchPriceUsd !== null && (
+          <p className="mt-1 text-[11px] text-[#7A8178]">
+            Market reference: ~{formatUsd(product.researchPriceUsd)}
+          </p>
+        )}
 
         <div className="mt-3 flex items-center gap-2">
           {orderable ? (
