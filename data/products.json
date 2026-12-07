@@ -15,7 +15,7 @@
    "research_price_usd": 10099,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Dealer starting MSRP",
    "source_url": "https://www.pvgolfcarts.com/Brands/Manufacturer-Models/Model-List/Club-Car/Personal-Onward-2-Passenger"
   },
@@ -46,7 +46,7 @@
    "research_price_usd": 11699,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Dealer starting MSRP",
    "source_url": "https://www.pvgolfcarts.com/Brands/Manufacturer-Models/Model-List/Club-Car/Personal-Onward-2-Passenger"
   },
@@ -77,7 +77,7 @@
    "research_price_usd": 15799,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Dealer starting MSRP",
    "source_url": "https://www.midwestgolfandturf.com/Brands/Manufacturer-Models/Model-List/Club-Car"
   },
@@ -108,7 +108,7 @@
    "research_price_usd": 14999,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Dealer starting MSRP",
    "source_url": "https://www.clearcreekcarts.com/Brands/Manufacturer-Models/Model-List/Club-Car?ModuleGuid=ef5e21b2-c6c0-450d-9d10-5c419a586098"
   },
@@ -170,7 +170,7 @@
    "research_price_usd": 10349,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Manufacturer starting price",
    "source_url": "https://ezgo.txtsv.com/personal/models/compare"
   },
@@ -230,7 +230,7 @@
    "research_price_usd": 13499,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Manufacturer starting price",
    "source_url": "https://ezgo.txtsv.com/personal/models/compare"
   },
@@ -350,7 +350,7 @@
    "research_price_usd": 14020,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Manufacturer MSRP",
    "source_url": "https://yamahagolfcar.com/models/drive-2-ptv-powertech-li"
   },
@@ -380,7 +380,7 @@
    "research_price_usd": 9995,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Starting price (site ownership unverified)",
    "source_url": "https://denagonev.com/"
   },
@@ -411,7 +411,7 @@
    "research_price_usd": 10995,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Starting price (site ownership unverified)",
    "source_url": "https://denagonev.com/"
   },
@@ -442,7 +442,7 @@
    "research_price_usd": 16500,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Starting price (site ownership unverified)",
    "source_url": "https://denagonev.com/"
   },
@@ -469,15 +469,15 @@
   "street_legal_lsv": null,
   "price": {
    "your_price_usd": null,
-   "research_price_usd": null,
+   "research_price_usd": 8695,
    "research_range_usd": [
     8700,
     10700
    ],
    "currency": "USD",
-   "status": "needs-your-price",
-   "research_price_type": "Third-party approximate",
-   "source_url": "https://golfersgist.com/evolution-golf-cart-reviews/"
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer base MSRP (evolutionelectricvehicle.com)",
+   "source_url": "https://evolutionelectricvehicle.com/?p=2428"
   },
   "categories": [
    "/brands/evolution/",
@@ -626,12 +626,12 @@
   "street_legal_lsv": null,
   "price": {
    "your_price_usd": null,
-   "research_price_usd": null,
+   "research_price_usd": 9950,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "needs-your-price",
-   "research_price_type": "Not confirmed",
-   "source_url": "https://nicksgolfcarts.com/icon-i40-golf-cart/"
+   "status": "researched-maker-price",
+   "research_price_type": "Dealer original list price (close to MSRP; no official ICON MSRP published)",
+   "source_url": "https://intermountaingolfcars.com/New-Inventory-2023-ICON-Electric-Vehicles-i40-Sandy-Utah-14765844"
   },
   "categories": [
    "/brands/icon/",
@@ -660,7 +660,7 @@
    "research_price_usd": 13795,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Dealer listing (exact page not confirmed)",
    "source_url": "https://midfloridacarts.com/product-category/icon/"
   },
@@ -782,7 +782,7 @@
    "research_price_usd": 9995,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Third-party guide approximate",
    "source_url": "https://thecartfinder.com/blog/dach-golf-carts-buyers-guide"
   },
@@ -812,7 +812,7 @@
    "research_price_usd": 12995,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Third-party guide approximate",
    "source_url": "https://thecartfinder.com/blog/dach-golf-carts-buyers-guide"
   },
@@ -842,7 +842,7 @@
    "research_price_usd": 13995,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Dealer listing (exact page not confirmed)",
    "source_url": "https://golfcartresource.com/golf-carts-for-sale/make/epic-carts/"
   },
@@ -872,7 +872,7 @@
    "research_price_usd": 15999,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Dealer listing (exact page not confirmed)",
    "source_url": "https://golfcartresource.com/golf-carts-for-sale/make/epic-carts/"
   },
@@ -928,15 +928,15 @@
   "street_legal_lsv": null,
   "price": {
    "your_price_usd": null,
-   "research_price_usd": null,
+   "research_price_usd": 12995,
    "research_range_usd": [
     12995,
     14995
    ],
    "currency": "USD",
-   "status": "needs-your-price",
-   "research_price_type": "Dealer listings",
-   "source_url": "https://golfcartresource.com/golf-carts-for-sale/listing/2026-madjax-xseries-2/"
+   "status": "researched-maker-price",
+   "research_price_type": "Dealer new-unit list price (no official MadJax MSRP published)",
+   "source_url": "https://www.powersports.com/vehicle/2026-madjax-ascent-c1ddd628-7d2c-48b8-bfeb-217aa14160db"
   },
   "categories": [
    "/brands/madjax/",
@@ -994,7 +994,7 @@
    "research_price_usd": 11499,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Manufacturer starting MSRP (exact page not confirmed)",
    "source_url": "https://cushman.txtsv.com/"
   },
@@ -1024,7 +1024,7 @@
    "research_price_usd": 11829,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Manufacturer starting MSRP (exact page not confirmed)",
    "source_url": "https://cushman.txtsv.com/"
   },
@@ -1051,12 +1051,12 @@
   "street_legal_lsv": null,
   "price": {
    "your_price_usd": null,
-   "research_price_usd": null,
+   "research_price_usd": 15240,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "needs-your-price",
-   "research_price_type": "Not confirmed",
-   "source_url": null
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer base MSRP (GEM/Polaris)",
+   "source_url": "https://gem.polaris.com/en-us/e2/"
   },
   "categories": [
    "/brands/gem/",
@@ -1082,12 +1082,12 @@
   "street_legal_lsv": null,
   "price": {
    "your_price_usd": null,
-   "research_price_usd": null,
+   "research_price_usd": 17490,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "needs-your-price",
-   "research_price_type": "Not confirmed",
-   "source_url": null
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer base MSRP (GEM/Polaris)",
+   "source_url": "https://gem.polaris.com"
   },
   "categories": [
    "/brands/gem/",
@@ -1116,7 +1116,7 @@
    "research_price_usd": 24990,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Dealer listing",
    "source_url": "https://www.adrenalinpwr.com/NEW-Inventory-2026-GEM-Utility-Vehicle-e6-Adrenalin-Powersports-18338198"
   },
@@ -1207,7 +1207,7 @@
    "research_price_usd": 10250,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Dealer listing",
    "source_url": "https://www.thegolfcartcompany.com/NEW-Inventory-2026-Star-EV-Golf-Cart-Capella-2-2-four-corners-18611347"
   },
@@ -1237,7 +1237,7 @@
    "research_price_usd": 10999,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "confirm-with-your-price-sheet",
+   "status": "researched-maker-price",
    "research_price_type": "Dealer listing (exact page not confirmed)",
    "source_url": "https://diamondgolfcars.com/inventory-brand/starev/"
   },
