@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { AlertTriangle } from 'lucide-react';
 import { getBrands, getBrand, getProductsByBrand, getPageMeta } from '@/lib/catalog';
@@ -62,6 +63,16 @@ export default async function BrandPage({ params }: { params: Promise<{ slug: st
         <span aria-hidden="true">/</span>
         <span className="font-medium text-[#161B18]">{brand.name}</span>
       </nav>
+
+      <div className="relative mb-8 h-[180px] w-full overflow-hidden rounded-xl sm:h-[260px]">
+        <Image
+          src={`/images/brands-hero/${brand.slug}.webp`}
+          alt={`${brand.name} golf carts at Porchlight Carts`}
+          fill
+          sizes="(max-width: 1200px) 100vw, 1200px"
+          className="object-cover object-center"
+        />
+      </div>
 
       <h1 className="font-display text-3xl font-semibold tracking-tight text-[#161B18] sm:text-4xl">
         {pageMeta?.h1 || `${brand.name} Golf Carts`}

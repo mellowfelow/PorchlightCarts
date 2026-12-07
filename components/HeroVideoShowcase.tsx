@@ -29,8 +29,8 @@ const SLIDES: HeroSlide[] = [
     code: '01',
     title: 'Golf Carts For Sale',
     caption: 'New golf carts from trusted manufacturers, shipped nationwide',
-    image: '/images/hero-porchlight-cart.jpg',
-    alt: 'Golf cart parked on a driveway at golden hour',
+    image: '/images/hero-homepage.webp',
+    alt: 'Porchlight Carts golf carts for sale across the USA',
   },
   {
     id: 1,
