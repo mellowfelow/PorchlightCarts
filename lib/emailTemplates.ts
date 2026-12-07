@@ -91,7 +91,7 @@ export function customerOrderConfirmationEmail(order: OrderRecord): {
     .map(
       (i) =>
         `<tr>
-          <td style="padding:8px 0;border-bottom:1px solid #eceae3;font-size:14px;color:#161b18;">${escapeHtml(i.name)}${i.selectedColor ? ` (${escapeHtml(i.selectedColor)})` : ''} × ${i.quantity}</td>
+          <td style="padding:8px 0;border-bottom:1px solid #eceae3;font-size:14px;color:#161b18;">${escapeHtml(i.name)} × ${i.quantity}</td>
           <td align="right" style="padding:8px 0;border-bottom:1px solid #eceae3;font-size:14px;font-weight:600;color:#161b18;">${escapeHtml(money(i.lineTotal))}</td>
         </tr>`
     )

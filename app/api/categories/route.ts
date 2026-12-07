@@ -1,10 +1,12 @@
 import { NextResponse } from 'next/server';
-import { CATEGORIES, PRODUCTS } from '@/lib/products';
+import { getBrands, getProductsByBrand, TAXONOMY } from '@/lib/catalog';
 
 export async function GET() {
-  const categories = CATEGORIES.map((cat) => ({
-    ...cat,
-    productCount: PRODUCTS.filter((p) => p.categorySlug === cat.slug).length,
+  const brands = getBrands().map((b) => ({
+    slug: b.slug,
+    name: b.name,
+    url: b.url,
+    productCount: getProductsByBrand(b.slug).length,
   }));
-  return NextResponse.json({ count: categories.length, categories });
+  return NextResponse.json({ navigation: TAXONOMY.navigation, brands });
 }

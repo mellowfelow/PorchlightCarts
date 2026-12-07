@@ -5,7 +5,7 @@
   "schema": "https://ucp.dev/schema/v1.json",
   "site": "https://porchlightcarts.com",
   "name": "Porchlight Carts",
-  "description": "Shop golf carts for sale across the USA. Street-legal LSVs, lifted 4- and 6-passenger electric carts, EFI gas carts, lithium kits & Pay-in-4 financing.",
+  "description": "Shop golf carts for sale across the USA. Street-legal LSVs, lifted 4- and 6-passenger electric carts, EFI gas carts, and lithium kits.",
   "services": [
     {
       "id": "product-catalog",

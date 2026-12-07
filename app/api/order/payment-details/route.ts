@@ -40,7 +40,6 @@ export async function GET(req: NextRequest) {
         name: i.name,
         quantity: i.quantity,
         lineTotal: i.lineTotal,
-        selectedColor: i.selectedColor,
       })),
       paymentDetails: order.paymentDetails
         ? {

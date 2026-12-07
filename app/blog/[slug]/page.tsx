@@ -1,9 +1,9 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { BLOG_POSTS, getBlogPostBySlug } from '@/lib/blog';
+import { getPageMeta } from '@/lib/catalog';
 import { SITE, getBaseUrl } from '@/lib/site';
 import JsonLd from '@/components/JsonLd';
 
@@ -19,57 +19,29 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getBlogPostBySlug(slug);
   if (!post) return { title: 'Article Not Found' };
+  const pageMeta = getPageMeta(`/blog/${slug}/`);
   return {
-    title: post.title,
-    description: post.excerpt,
+    title: pageMeta?.title || post.title,
+    description: pageMeta?.metaDescription || post.excerpt,
     alternates: { canonical: `/blog/${post.slug}/` },
-    openGraph: {
-      title: `${post.title} | ${SITE.name}`,
-      description: post.excerpt,
-      url: `/blog/${post.slug}/`,
-      type: 'article',
-      images: [{ url: post.image, alt: post.title }],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: `${post.title} | ${SITE.name}`,
-      description: post.excerpt,
-      images: [post.image],
-    },
   };
 }
 
-export default async function BlogPostPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const post = getBlogPostBySlug(slug);
   if (!post) notFound();
 
+  const pageMeta = getPageMeta(`/blog/${slug}/`);
   const baseUrl = getBaseUrl();
 
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: post.title,
+    headline: pageMeta?.h1 || post.title,
     description: post.excerpt,
-    image: `${baseUrl}${post.image}`,
-    datePublished: post.publishedAt,
-    author: {
-      '@type': 'Organization',
-      name: SITE.name,
-      url: `${baseUrl}/`,
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: SITE.name,
-      logo: {
-        '@type': 'ImageObject',
-        url: `${baseUrl}/logo.svg`,
-      },
-    },
+    author: { '@type': 'Organization', name: SITE.name, url: `${baseUrl}/` },
+    publisher: { '@type': 'Organization', name: SITE.name },
     mainEntityOfPage: `${baseUrl}/blog/${post.slug}/`,
   };
 
@@ -79,12 +51,7 @@ export default async function BlogPostPage({
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
       { '@type': 'ListItem', position: 2, name: 'Blog', item: `${baseUrl}/blog/` },
-      {
-        '@type': 'ListItem',
-        position: 3,
-        name: post.title,
-        item: `${baseUrl}/blog/${post.slug}/`,
-      },
+      { '@type': 'ListItem', position: 3, name: post.title, item: `${baseUrl}/blog/${post.slug}/` },
     ],
   };
 
@@ -94,34 +61,16 @@ export default async function BlogPostPage({
       <JsonLd data={breadcrumbSchema} />
 
       <Link href="/blog/" className="text-xs font-medium text-[#1B4332] hover:underline">
-        ← All Buyer Guides
+        ← All Guides
       </Link>
 
-      <div className="mt-5 flex items-center gap-2 text-xs text-[#525C55]">
-        <span className="font-medium text-[#1B4332]">{post.category}</span>
-        <span aria-hidden="true">·</span>
-        <span>{post.publishedAt}</span>
-        <span aria-hidden="true">·</span>
-        <span>{post.readTime}</span>
-      </div>
+      <div className="mt-5 text-xs font-medium text-[#1B4332]">{post.category}</div>
 
       <h1 className="font-display text-balance mt-2 text-3xl font-semibold leading-tight text-[#161B18] sm:text-4xl">
-        {post.title}
+        {pageMeta?.h1 || post.title}
       </h1>
 
       <p className="mt-4 text-base leading-relaxed text-[#525C55]">{post.excerpt}</p>
-
-      <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-xl border border-[#E5E3DB] bg-[#F4F3EE]">
-        <Image
-          src={post.image}
-          alt={post.title}
-          fill
-          priority
-          sizes="(max-width: 820px) 100vw, 820px"
-          referrerPolicy="no-referrer"
-          className="object-cover"
-        />
-      </div>
 
       <div className="mt-10 space-y-8">
         {post.sections.map((section) => (
@@ -142,22 +91,18 @@ export default async function BlogPostPage({
         <h3 className="font-display text-lg font-semibold text-[#161B18]">
           Ready to explore models in stock?
         </h3>
-        <p className="mt-1 text-sm text-[#525C55]">
-          Compare electric LSVs, lifted lithium cruisers, and EFI gas golf carts with instant US ZIP
-          freight estimates.
-        </p>
         <div className="mt-4 flex flex-wrap gap-3">
           <Link
-            href="/shop/"
+            href="/golf-carts/"
             className="rounded-md bg-[#1B4332] px-4 py-2.5 text-xs font-medium text-white hover:bg-[#143326]"
           >
             Shop Golf Carts
           </Link>
           <Link
-            href="/compare/"
+            href="/contact/"
             className="rounded-md border border-[#D5D2C8] bg-white px-4 py-2.5 text-xs font-medium text-[#161B18] hover:border-[#1B4332]"
           >
-            Compare Models
+            Contact Us
           </Link>
         </div>
       </div>

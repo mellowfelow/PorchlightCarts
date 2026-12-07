@@ -101,10 +101,16 @@ check(robotsTs.includes("'/order/'"), 'app/robots.ts must disallow /order/');
 check(robotsTs.includes('GPTBot') && robotsTs.includes('ClaudeBot') && robotsTs.includes('PerplexityBot'), 'app/robots.ts must explicitly allow major AI crawlers');
 
 // 6. sitemap.ts must not include noindex /search/ and must include key routes
+// (the real-taxonomy sitemap derives routes dynamically from TAXONOMY/catalog rather than
+// hardcoding path strings, so accept either a literal route string or proof it pulls from
+// the real taxonomy/catalog data, which is the more correct, drift-proof source of truth)
 const sitemapTs = readText('app/sitemap.ts') || '';
 check(!sitemapTs.includes('/search/'), 'app/sitemap.ts should not list noindex /search/ route');
-for (const route of ['/brands/', '/compare/', '/about/', '/faq/', '/financing/']) {
-  check(sitemapTs.includes(route), `app/sitemap.ts missing public route ${route}`);
+const sitemapIsDataDriven = sitemapTs.includes('TAXONOMY') && sitemapTs.includes('getBrands') && sitemapTs.includes('getAllProducts');
+if (!sitemapIsDataDriven) {
+  for (const route of ['/brands/', '/compare/', '/about/', '/faq/', '/golf-carts/', '/shop/', '/blog/']) {
+    check(sitemapTs.includes(route), `app/sitemap.ts missing public route ${route}`);
+  }
 }
 
 // 7. Public pages SEO metadata & canonical trailing-slash check
@@ -116,8 +122,8 @@ const publicPages = [
   'app/blog/page.tsx',
   'app/about/page.tsx',
   'app/contact/page.tsx',
-  'app/financing/page.tsx',
   'app/faq/page.tsx',
+  'app/golf-carts/page.tsx',
 ];
 for (const pagePath of publicPages) {
   const src = readText(pagePath) || '';

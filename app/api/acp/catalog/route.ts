@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { PRODUCTS } from '@/lib/products';
+import { getAllProducts } from '@/lib/catalog';
 import { SITE, getBaseUrl } from '@/lib/site';
 
 export async function GET() {
@@ -13,18 +13,15 @@ export async function GET() {
       currency: SITE.reply.currency.code,
       min_order: SITE.orderRules.minOrder,
     },
-    items: PRODUCTS.map((p) => ({
+    items: getAllProducts().map((p) => ({
       id: p.id,
-      sku: p.sku,
       title: p.name,
       brand: p.brand,
-      category: `${p.categoryName} > ${p.subcategoryName}`,
-      price: { amount: p.price, currency: 'USD' },
-      availability: p.inStock ? 'in_stock' : 'out_of_stock',
-      url: `${baseUrl}/shop/${p.categorySlug}/${p.slug}/`,
-      image_url: p.image ? `${baseUrl}${p.image}` : null,
-      weight_lbs: p.specs.weightLbs,
-      street_legal_lsv: p.specs.streetLegalLsv,
+      price: p.displayPriceUsd !== null ? { amount: p.displayPriceUsd, currency: 'USD' } : null,
+      availability: p.displayPriceUsd !== null ? 'in_stock' : 'contact_for_price',
+      url: `${baseUrl}${p.url}`,
+      image_url: p.images[0] ? `${baseUrl}${p.images[0]}` : null,
+      street_legal_lsv: p.streetLegalLsv,
     })),
   });
 }

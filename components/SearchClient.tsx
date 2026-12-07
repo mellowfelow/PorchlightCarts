@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { Search } from 'lucide-react';
-import { searchProducts } from '@/lib/products';
+import { searchProducts } from '@/lib/catalog';
 import ProductCard from './ProductCard';
 
 export default function SearchClient() {
@@ -20,7 +20,7 @@ export default function SearchClient() {
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search by model, brand, LSV, lithium, 6-passenger, or SKU..."
+          placeholder="Search by model, brand, LSV, lithium, or 6-passenger..."
           className="w-full rounded-lg border border-[#D5D2C8] bg-white py-3 pl-10 pr-4 text-sm text-[#161B18] focus:border-[#1B4332] focus:outline-none"
         />
       </div>

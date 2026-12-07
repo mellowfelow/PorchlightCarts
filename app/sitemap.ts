@@ -1,49 +1,46 @@
 import type { MetadataRoute } from 'next';
-import { BRANDS, CATEGORIES, PRODUCTS } from '@/lib/products';
+import { getAllProducts, getBrands, TAXONOMY } from '@/lib/catalog';
 import { BLOG_POSTS } from '@/lib/blog';
 import { getBaseUrl } from '@/lib/site';
+
+interface NavNode {
+  url?: string;
+  children?: NavNode[];
+}
+
+function flattenUrls(nodes: NavNode[]): string[] {
+  const out: string[] = [];
+  for (const node of nodes) {
+    if (node.url) out.push(node.url);
+    if (node.children) out.push(...flattenUrls(node.children));
+  }
+  return out;
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = getBaseUrl();
   const now = new Date();
 
-  const staticRoutes: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}/`,
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 1.0,
-      images: [`${baseUrl}/images/hero-porchlight-cart.jpg`],
-    },
-    { url: `${baseUrl}/shop/`, lastModified: now, changeFrequency: 'daily', priority: 0.95 },
-    {
-      url: `${baseUrl}/brands/`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.85,
-      images: BRANDS.map((b) => `${baseUrl}${b.logo}`),
-    },
-    { url: `${baseUrl}/compare/`, lastModified: now, changeFrequency: 'weekly', priority: 0.85 },
-    { url: `${baseUrl}/financing/`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/blog/`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/about/`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/faq/`, lastModified: now, changeFrequency: 'monthly', priority: 0.75 },
-    { url: `${baseUrl}/contact/`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
-  ];
-
-  const categoryRoutes: MetadataRoute.Sitemap = CATEGORIES.map((cat) => ({
-    url: `${baseUrl}/shop/${cat.slug}/`,
+  const navRoutes: MetadataRoute.Sitemap = flattenUrls(TAXONOMY.navigation as NavNode[]).map((url) => ({
+    url: `${baseUrl}${url}`,
     lastModified: now,
     changeFrequency: 'weekly',
-    priority: 0.9,
+    priority: url === '/' ? 1.0 : 0.8,
   }));
 
-  const productRoutes: MetadataRoute.Sitemap = PRODUCTS.map((p) => ({
-    url: `${baseUrl}/shop/${p.categorySlug}/${p.slug}/`,
+  const brandRoutes: MetadataRoute.Sitemap = getBrands().map((b) => ({
+    url: `${baseUrl}${b.url}`,
     lastModified: now,
     changeFrequency: 'weekly',
     priority: 0.85,
-    images: p.image ? [`${baseUrl}${p.image}`] : undefined,
+  }));
+
+  const productRoutes: MetadataRoute.Sitemap = getAllProducts().map((p) => ({
+    url: `${baseUrl}${p.url}`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.85,
+    images: p.images.length ? p.images.map((img) => `${baseUrl}${img}`) : undefined,
   }));
 
   const blogRoutes: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => ({
@@ -51,8 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
     changeFrequency: 'monthly',
     priority: 0.75,
-    images: [`${baseUrl}${post.image}`],
   }));
 
-  return [...staticRoutes, ...categoryRoutes, ...productRoutes, ...blogRoutes];
+  return [...navRoutes, ...brandRoutes, ...productRoutes, ...blogRoutes];
 }

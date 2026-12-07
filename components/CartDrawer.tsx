@@ -16,7 +16,7 @@ import {
   Truck,
   X,
 } from 'lucide-react';
-import { PRODUCTS } from '@/lib/products';
+import { getAllProducts } from '@/lib/catalog';
 import {
   calculateShipping,
   isValidUsZip,
@@ -64,7 +64,7 @@ export default function CartDrawer() {
   const enrichedItems = useMemo(() => {
     return cart
       .map((item) => {
-        const product = PRODUCTS.find((p) => p.id === item.productId);
+        const product = getAllProducts().find((p) => p.id === item.productId);
         return product ? { ...item, product } : null;
       })
       .filter((x): x is NonNullable<typeof x> => x !== null);
@@ -152,7 +152,6 @@ export default function CartDrawer() {
           items: enrichedItems.map((i) => ({
             productId: i.productId,
             quantity: i.quantity,
-            selectedColor: i.selectedColor,
           })),
         }),
       });
@@ -245,28 +244,21 @@ export default function CartDrawer() {
               {/* Item list */}
               <div className="divide-y divide-[#E5E3DB] rounded-lg border border-[#E5E3DB] bg-white">
                 {enrichedItems.map((item) => (
-                  <div
-                    key={`${item.productId}-${item.selectedColor || ''}`}
-                    className="flex items-start justify-between gap-4 p-4"
-                  >
+                  <div key={item.productId} className="flex items-start justify-between gap-4 p-4">
                     <div className="min-w-0 flex-1">
                       <Link
-                        href={`/shop/${item.product.categorySlug}/${item.product.slug}/`}
+                        href={item.product.url}
                         onClick={() => setCartOpen(false)}
                         className="text-sm font-semibold text-[#161B18] hover:text-[#1B4332]"
                       >
                         {item.product.name}
                       </Link>
-                      <div className="mt-0.5 text-xs text-[#525C55]">
-                        {item.selectedColor || item.product.brand} · {item.product.specs.weightLbs} lbs
-                      </div>
+                      <div className="mt-0.5 text-xs text-[#525C55]">{item.product.brand}</div>
                       <div className="mt-2.5 flex items-center gap-2">
                         <div className="inline-flex items-center rounded-md border border-[#E5E3DB]">
                           <button
                             type="button"
-                            onClick={() =>
-                              updateQuantity(item.productId, item.quantity - 1, item.selectedColor)
-                            }
+                            onClick={() => updateQuantity(item.productId, item.quantity - 1)}
                             aria-label="Decrease quantity"
                             className="px-2 py-1 text-[#525C55] hover:text-[#161B18] cursor-pointer"
                           >
@@ -277,9 +269,7 @@ export default function CartDrawer() {
                           </span>
                           <button
                             type="button"
-                            onClick={() =>
-                              updateQuantity(item.productId, item.quantity + 1, item.selectedColor)
-                            }
+                            onClick={() => updateQuantity(item.productId, item.quantity + 1)}
                             aria-label="Increase quantity"
                             className="px-2 py-1 text-[#525C55] hover:text-[#161B18] cursor-pointer"
                           >
@@ -289,7 +279,7 @@ export default function CartDrawer() {
 
                         <button
                           type="button"
-                          onClick={() => removeFromCart(item.productId, item.selectedColor)}
+                          onClick={() => removeFromCart(item.productId)}
                           aria-label={`Remove ${item.product.name}`}
                           className="p-1.5 text-[#7A837D] hover:text-red-700 cursor-pointer"
                         >
@@ -299,7 +289,7 @@ export default function CartDrawer() {
                     </div>
 
                     <div className="text-right font-mono text-sm font-semibold text-[#161B18] tabular-nums">
-                      {money(item.product.price * item.quantity)}
+                      {money((item.product.displayPriceUsd ?? 0) * item.quantity)}
                     </div>
                   </div>
                 ))}
@@ -686,14 +676,6 @@ export default function CartDrawer() {
                 <span>{shippingQuote.validZip ? 'Order Total' : 'Estimated Total'}</span>
                 <span className="font-mono">{money(estimatedTotal)}</span>
               </div>
-              {paymentMethod === 'pay-in-4' && (
-                <div className="flex justify-between text-[11px] text-[#525C55]">
-                  <span>Pay in 4 (25% due today)</span>
-                  <span className="font-mono font-semibold text-[#1B4332]">
-                    {money(estimatedTotal / 4)} × 4
-                  </span>
-                </div>
-              )}
             </div>
 
             {step === 'cart' ? (

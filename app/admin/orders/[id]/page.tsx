@@ -178,8 +178,7 @@ export default function AdminOrderDetailPage({
                   <div>
                     <div className="font-medium text-[#161B18]">{item.name}</div>
                     <div className="text-xs text-[#525C55]">
-                      SKU {item.sku} {item.selectedColor ? `· ${item.selectedColor}` : ''} · Qty{' '}
-                      {item.quantity}
+                      Qty {item.quantity}
                     </div>
                   </div>
                   <div className="font-mono font-semibold text-[#161B18] tabular-nums">

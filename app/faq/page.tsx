@@ -9,20 +9,19 @@ import { SITE, getBaseUrl } from '@/lib/site';
 export const metadata: Metadata = {
   title: 'Golf Cart Shipping & LSV FAQ',
   description:
-    'Answers on US golf cart freight shipping calculations, street-legal LSV requirements, Pay in 4 financing, 10% crypto discount, and payment methods.',
+    'Answers on US golf cart freight shipping, street-legal LSV requirements, 10% crypto discount, and payment methods.',
   alternates: { canonical: '/faq/' },
   openGraph: {
     title: `Golf Cart Shipping & LSV FAQ | ${SITE.name}`,
     description:
-      'Answers on US golf cart freight shipping calculations, street-legal LSV requirements, Pay in 4 financing, 10% crypto discount, and payment methods.',
+      'Answers on US golf cart freight shipping, street-legal LSV requirements, 10% crypto discount, and payment methods.',
     url: '/faq/',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: `Golf Cart Shipping & LSV FAQ | ${SITE.name}`,
-    description:
-      'Answers on US ZIP freight shipping, FMVSS 500 LSV compliance, Pay in 4 financing, and payment options.',
+    description: 'Answers on US freight shipping, FMVSS 500 LSV compliance, and payment options.',
   },
 };
 
@@ -69,8 +68,8 @@ export default function FaqPage() {
         Frequently Asked Questions
       </h1>
       <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#525C55]">
-        Everything you need to know about US ZIP freight calculations, FMVSS 500 street-legal
-        equipment, Pay in 4 installments, and accepted payment methods.
+        Everything you need to know about US freight shipping, FMVSS 500 street-legal equipment,
+        and accepted payment methods.
       </p>
 
       <div className="mt-8">

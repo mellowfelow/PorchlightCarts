@@ -6,7 +6,6 @@ import Image from 'next/image';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import {
   ArrowRight,
-  Calculator,
   ChevronLeft,
   ChevronRight,
   Pause,
@@ -28,34 +27,34 @@ const SLIDES: HeroSlide[] = [
   {
     id: 0,
     code: '01',
-    title: 'Coastal Driveway',
-    caption: 'Street-legal 4- & 6-passenger lithium carts rolled straight off insured carriers',
+    title: 'Golf Carts For Sale',
+    caption: 'New golf carts from trusted manufacturers, shipped nationwide',
     image: '/images/hero-porchlight-cart.jpg',
-    alt: 'Matte forest-green street-legal electric golf cart parked on a travertine driveway at golden hour',
+    alt: 'Golf cart parked on a driveway at golden hour',
   },
   {
     id: 1,
     code: '02',
-    title: 'Six-Seat Resort LSV',
-    caption: 'FMVSS 500 DOT lighting, 25 mph top speed & forward-facing family cabins',
+    title: 'Multiple Seat Sizes',
+    caption: '2, 4 and 6-passenger models available',
     image: '/images/editorial-resort-six.jpg',
-    alt: 'Pearl-white 6-passenger street-legal electric golf cart parked beside a coastal cedar clubhouse',
+    alt: 'Golf cart parked outside a clubhouse',
   },
   {
     id: 2,
     code: '03',
-    title: 'Lifted Estate & Trail',
-    caption: 'Factory suspension lifts, all-terrain tires & high-torque brushless AC motors',
+    title: 'Electric & Gas',
+    caption: 'Electric and gas-powered options across our lineup',
     image: '/images/editorial-lifted-trail.jpg',
-    alt: 'Custom lifted matte-bronze electric golf cart on a sunlit cypress-lined estate gravel driveway',
+    alt: 'Golf cart on a gravel driveway',
   },
   {
     id: 3,
     code: '04',
-    title: 'Marine Cabin Craft',
-    caption: 'Diamond-stitched seats, flush digital dash displays & brushed metallic trim',
+    title: 'Trusted Brands',
+    caption: 'Carrying models from established golf cart manufacturers',
     image: '/images/craftsmanship-detail.jpg',
-    alt: 'Saddle-tan diamond-stitched golf cart interior with touchscreen dashboard and brushed brass switches',
+    alt: 'Golf cart interior detail',
   },
 ];
 
@@ -152,9 +151,7 @@ export default function HeroVideoShowcase() {
             transition={{ duration: 0.5, delay: 0.14, ease: EASE_OUT_EXPO }}
             className="mt-5 max-w-xl text-base leading-relaxed text-[#D8E2DC] sm:text-[17px]"
           >
-            Street-legal Low-Speed Vehicles, factory-lifted lithium cruisers, and quiet EFI gas
-            carts — bench-inspected across 24 checkpoints and rolled off insured carriers at your
-            US ZIP code.
+            New golf carts from trusted manufacturers, shipped across the United States.
           </motion.p>
 
           <motion.div
@@ -164,7 +161,7 @@ export default function HeroVideoShowcase() {
             className="mt-8 flex flex-wrap items-center gap-3.5"
           >
             <Link
-              href="/shop/"
+              href="/golf-carts/"
               className="inline-flex items-center gap-2 rounded-md bg-[#E0B35C] px-6 py-3.5 text-sm font-semibold text-[#102119] shadow-sm transition-colors hover:bg-[#ECC578] whitespace-nowrap shrink-0"
             >
               <span>Shop Golf Carts</span>
@@ -186,16 +183,6 @@ export default function HeroVideoShowcase() {
             transition={{ duration: 0.45, delay: 0.28 }}
             className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#C6D4CD]"
           >
-            <Link
-              href="/financing/"
-              className="inline-flex items-center gap-1.5 transition-colors hover:text-[#E8C27A]"
-            >
-              <Calculator className="h-3.5 w-3.5 text-[#E8C27A]" />
-              <span>Pay in 4 Financing</span>
-            </Link>
-            <span aria-hidden="true" className="text-white/35">
-              ·
-            </span>
             <Link
               href="/search/"
               className="inline-flex items-center gap-1.5 transition-colors hover:text-[#E8C27A]"

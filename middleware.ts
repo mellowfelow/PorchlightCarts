@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { SITE, getBaseUrl } from './lib/site';
-import { BRANDS, CATEGORIES, PRODUCTS } from './lib/products';
+import { getAllProducts, getBrands } from './lib/catalog';
 
 /**
  * WebForge v11.1 (V5) — AI Agent Markdown Content Negotiation
@@ -45,18 +45,16 @@ export function middleware(req: NextRequest) {
     `- **Email:** ${SITE.contact.email}`,
     `- **Minimum Order:** $${SITE.orderRules.minOrder} USD`,
     `- **Crypto Discount:** ${SITE.orderRules.cryptoDiscountPercent}% automatic discount`,
-    `- **Financing:** Pay in 4 equal installments`,
-    '',
-    '## Categories',
-    ...CATEGORIES.map((c) => `- [${c.name}](${origin}/shop/${c.slug}/): ${c.description}`),
     '',
     '## Brands Carried',
-    ...BRANDS.map((b) => `- **${b.name}** (${b.origin}): ${b.specialty}`),
+    ...getBrands().map((b) => `- **${b.name}** — ${origin}${b.url}`),
     '',
     '## Inventory Highlights',
-    ...PRODUCTS.map(
+    ...getAllProducts().map(
       (p) =>
-        `- **${p.name}** (${p.brand}) — $${p.price.toLocaleString('en-US')} USD | ${p.specs.batteryOrEngine} | [View](${origin}/shop/${p.categorySlug}/${p.slug}/)`
+        `- **${p.name}** (${p.brand})${
+          p.displayPriceUsd !== null ? ` — $${p.displayPriceUsd.toLocaleString('en-US')} USD` : ' — contact for price'
+        } | [View](${origin}${p.url})`
     ),
     '',
     '## Machine-Readable Endpoints',

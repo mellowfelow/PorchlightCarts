@@ -93,17 +93,15 @@ export default function AboutPage() {
 
       <div className="mt-10 grid gap-6 border-t border-[#E5E3DB] pt-8 sm:grid-cols-3">
         <div>
-          <h2 className="text-sm font-semibold text-[#161B18]">Transparent Freight</h2>
+          <h2 className="text-sm font-semibold text-[#161B18]">Freight Shipping</h2>
           <p className="mt-2 text-xs leading-relaxed text-[#525C55]">
-            Auto-carrier rates scale predictably by vehicle wheelbase, weight, and your 5-digit US
-            ZIP code across all 50 states.
+            Freight is calculated and confirmed with you directly after order review.
           </p>
         </div>
         <div>
           <h2 className="text-sm font-semibold text-[#161B18]">Flexible Settlement</h2>
           <p className="mt-2 text-xs leading-relaxed text-[#525C55]">
-            Bank Transfer, Zelle, Apple Pay, Cash App, Chime, Pay in 4 Financing, or 10% off with
-            Cryptocurrency.
+            Bank Transfer, Zelle, Apple Pay, Cash App, Chime, or 10% off with Cryptocurrency.
           </p>
         </div>
         <div>

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
-import { PRODUCTS } from '@/lib/products';
+import { getAllProducts } from '@/lib/catalog';
 import { calculateShipping, isValidUsZip, normalizeUsZip } from '@/lib/shipping';
 import { SITE } from '@/lib/site';
 import { generateOrderNumber, paymentMethodParts } from '@/lib/order';
@@ -34,7 +34,6 @@ const OrderPayloadSchema = z.object({
       z.object({
         productId: z.string().trim().min(1),
         quantity: z.number().int().min(1).max(25),
-        selectedColor: z.string().trim().max(80).optional(),
       })
     )
     .min(1, 'Cart is empty'),
@@ -94,24 +93,22 @@ export async function POST(req: NextRequest) {
       let subtotal = 0;
 
       for (const reqItem of data.items) {
-        const product = PRODUCTS.find((p) => p.id === reqItem.productId);
-        if (!product) {
+        const product = getAllProducts().find((p) => p.id === reqItem.productId);
+        if (!product || product.displayPriceUsd === null) {
           return NextResponse.json(
-            { ok: false, error: `Product not found: ${reqItem.productId}` },
+            { ok: false, error: `Product not found or not yet priced: ${reqItem.productId}` },
             { status: 400 }
           );
         }
-        const lineTotal = product.price * reqItem.quantity;
+        const lineTotal = product.displayPriceUsd * reqItem.quantity;
         subtotal += lineTotal;
         verifiedItems.push({
           productId: product.id,
           slug: product.slug,
           name: product.name,
-          sku: product.sku,
           quantity: reqItem.quantity,
-          unitPrice: product.price,
+          unitPrice: product.displayPriceUsd,
           lineTotal,
-          selectedColor: reqItem.selectedColor,
         });
       }
 

@@ -44,7 +44,6 @@ export const metadata: Metadata = {
     'lifted golf carts',
     'lithium golf carts',
     'low speed vehicle LSV',
-    'golf cart financing pay in 4',
     'gas golf carts EFI',
   ],
   openGraph: {

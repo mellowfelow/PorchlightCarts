@@ -2,13 +2,15 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { SITE, getBaseUrl } from '@/lib/site';
 import { STORE_FAQS } from '@/lib/faqs';
-import { REVIEW_SUMMARY } from '@/lib/reviews';
+import { getPageMeta } from '@/lib/catalog';
 import JsonLd from '@/components/JsonLd';
 import HomeShowcaseClient from '@/components/HomeShowcaseClient';
 
+const pageMeta = getPageMeta('/');
+
 export const metadata: Metadata = {
-  title: `${SITE.name} — Golf Carts For Sale Nationwide (USA)`,
-  description: SITE.description,
+  title: pageMeta?.title || `${SITE.name} — Golf Carts For Sale Nationwide (USA)`,
+  description: pageMeta?.metaDescription || SITE.description,
   alternates: { canonical: '/' },
   openGraph: {
     title: `${SITE.name} — Golf Carts For Sale Nationwide (USA)`,
@@ -47,15 +49,12 @@ export default function HomePage() {
     name: SITE.name,
     description: SITE.description,
     url: `${baseUrl}/`,
-    logo: `${baseUrl}/logo.svg`,
     telephone: SITE.contact.phoneDisplay,
     email: SITE.contact.email,
     areaServed: {
       '@type': 'Country',
       name: 'United States',
     },
-    priceRange: '$$',
-    image: `${baseUrl}/images/hero-porchlight-cart.jpg`,
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: SITE.contact.phoneDisplay,
@@ -63,13 +62,6 @@ export default function HomePage() {
       contactType: 'sales',
       areaServed: 'US',
       availableLanguage: ['English'],
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: String(REVIEW_SUMMARY.score),
-      reviewCount: String(REVIEW_SUMMARY.totalReviews),
-      bestRating: '5',
-      worstRating: '1',
     },
   };
 

@@ -143,13 +143,6 @@ export default function Nav() {
               ))}
               <div className="my-2 border-t border-[#ECEAE3]" />
               <Link
-                href="/financing/"
-                onClick={() => setMobileOpen(false)}
-                className="rounded-md px-3 py-2 text-sm text-[#525C55] hover:bg-[#F2F1EC]"
-              >
-                Pay in 4 Financing
-              </Link>
-              <Link
                 href="/faq/"
                 onClick={() => setMobileOpen(false)}
                 className="rounded-md px-3 py-2 text-sm text-[#525C55] hover:bg-[#F2F1EC]"

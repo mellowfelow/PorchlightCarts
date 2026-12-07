@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { CATEGORIES, getProductBySlug, PRODUCTS, searchProducts } from '@/lib/products';
+import { getBrands, getProductBySlug, getAllProducts, searchProducts } from '@/lib/catalog';
 import { calculateShipping } from '@/lib/shipping';
-import { ALL_PLATFORMS, evaluateAccessoriesForPlatform } from '@/lib/compatibility';
 import { SITE } from '@/lib/site';
 
 const MCP_TOOLS = [
@@ -43,20 +42,6 @@ const MCP_TOOLS = [
         zip: { type: 'string', description: '5-digit US ZIP code' },
       },
       required: ['productId', 'zip'],
-    },
-  },
-  {
-    name: 'check_compatibility',
-    description: 'Check lithium battery conversion, 6-inch lift kit, and 4-passenger enclosure/soundbar compatibility for a golf cart model or existing platform.',
-    inputSchema: {
-      type: 'object',
-      properties: {
-        platformId: {
-          type: 'string',
-          description: 'Product ID or existing platform ID (e.g. plc-icon-i40l, plc-ezgo-liberty-lsv, own-clubcar-precedent-48v)',
-        },
-      },
-      required: ['platformId'],
     },
   },
 ];
@@ -132,7 +117,7 @@ export async function POST(req: NextRequest) {
           jsonrpc: '2.0',
           id,
           result: {
-            content: [{ type: 'text', text: JSON.stringify(CATEGORIES, null, 2) }],
+            content: [{ type: 'text', text: JSON.stringify(getBrands(), null, 2) }],
           },
         });
       }
@@ -141,7 +126,7 @@ export async function POST(req: NextRequest) {
         const quote = calculateShipping(
           [
             {
-              productId: String(args.productId || PRODUCTS[0].id),
+              productId: String(args.productId || getAllProducts()[0].id),
               quantity: Math.max(1, Number(args.quantity || 1)),
             },
           ],
@@ -152,40 +137,6 @@ export async function POST(req: NextRequest) {
           id,
           result: {
             content: [{ type: 'text', text: JSON.stringify(quote, null, 2) }],
-          },
-        });
-      }
-
-      if (toolName === 'check_compatibility') {
-        const pid = String(args.platformId || '');
-        const platform =
-          ALL_PLATFORMS.find((p) => p.id === pid || p.productId === pid) || ALL_PLATFORMS[0];
-        const results = evaluateAccessoriesForPlatform(platform);
-        return NextResponse.json({
-          jsonrpc: '2.0',
-          id,
-          result: {
-            content: [
-              {
-                type: 'text',
-                text: JSON.stringify(
-                  {
-                    platform,
-                    accessories: results.map((r) => ({
-                      accessoryId: r.accessory.id,
-                      name: r.accessory.name,
-                      price: r.accessory.price,
-                      status: r.status,
-                      verdictLabel: r.verdictLabel,
-                      summary: r.summary,
-                      technicalNotes: r.technicalNotes,
-                    })),
-                  },
-                  null,
-                  2
-                ),
-              },
-            ],
           },
         });
       }

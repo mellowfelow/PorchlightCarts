@@ -21,10 +21,11 @@ export const SITE = {
   slug: 'porchlight-carts',
   tagline: 'Street-Legal Electric & Custom Golf Carts, Delivered Nationwide',
   description:
-    'Shop golf carts for sale across the USA. Street-legal LSVs, lifted 4- and 6-passenger electric carts, EFI gas carts, lithium kits & Pay-in-4 financing.',
+    'Shop golf carts for sale across the USA. Street-legal LSVs, lifted 4- and 6-passenger electric carts, EFI gas carts, and lithium kits.',
   primaryKeyword: 'Golf Carts For Sale',
   indexNowKey: 'plc7e4b2a9d18c4f63a8b90e3d1c5f20a4',
 
+  // TODO(owner): placeholder contact info — replace with real phone/email once the owner provides them (Zoho not yet set up).
   contact: {
     email: 'sales@porchlightcarts.com',
     orderEmail: 'orders@porchlightcarts.com',
@@ -41,15 +42,15 @@ export const SITE = {
     minOrder: 200,
     cryptoDiscountPercent: 10,
     priceDisplayNote: 'Prices shown in USD excluding tax and calculated freight shipping.',
-    payIn4Enabled: true,
+    payIn4Enabled: false,
     payIn4Installments: 4,
   },
 
-  // Top-level navigation bar menu (includes Shop, Brands, Compare, Blog, About Us, Contact)
+  // Top-level navigation bar menu — mirrors data/taxonomy.json's real navigation
   menu: [
-    { label: 'Shop', href: '/shop/' },
+    { label: 'Golf Carts', href: '/golf-carts/' },
     { label: 'Brands', href: '/brands/' },
-    { label: 'Compare', href: '/compare/' },
+    { label: 'Parts & Accessories', href: '/shop/' },
     { label: 'Blog', href: '/blog/' },
     { label: 'About Us', href: '/about/' },
     { label: 'Contact', href: '/contact/' },
@@ -157,18 +158,17 @@ export const SITE = {
         id: 'pay-in-4',
         label: 'Pay in 4 Financing',
         shortLabel: 'Pay in 4',
-        description: 'Split your order into 4 equal interest-free installments (25% due today).',
-        available: true,
-        opening:
-          'Thank you for selecting Pay in 4 Financing with Porchlight Carts. Your first installment (25% of total) and scheduled plan details are ready below.',
-        closing:
-          'Complete the initial installment using the instructions above and confirm below so we can reserve your cart and schedule freight.',
+        description: 'Not yet available — a financing plan has not been set up.',
+        available: false,
+        maintenanceNote: 'Not yet available',
+        opening: '',
+        closing: '',
       },
       {
         id: 'credit-card',
         label: 'Credit / Debit Card',
         shortLabel: 'Credit Card',
-        description: 'Card processing is temporarily under scheduled maintenance. Please select Bank Transfer, Zelle, Apple Pay, Cash App, Chime, Pay in 4, or Crypto (10% off).',
+        description: 'Card processing is temporarily under scheduled maintenance. Please select Bank Transfer, Zelle, Apple Pay, Cash App, Chime, or Crypto (10% off).',
         available: false,
         maintenanceNote: 'Under maintenance',
         opening: '',

@@ -1,12 +1,11 @@
 'use client';
 
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
-import { PRODUCTS, type Product } from '@/lib/products';
+import { getAllProducts, type Product } from '@/lib/catalog';
 
 export interface CartItem {
   productId: string;
   quantity: number;
-  selectedColor?: string;
 }
 
 interface StoreContextValue {
@@ -15,9 +14,9 @@ interface StoreContextValue {
   cartSubtotal: number;
   cartOpen: boolean;
   setCartOpen: (open: boolean) => void;
-  addToCart: (productId: string, quantity?: number, selectedColor?: string) => void;
-  updateQuantity: (productId: string, quantity: number, selectedColor?: string) => void;
-  removeFromCart: (productId: string, selectedColor?: string) => void;
+  addToCart: (productId: string, quantity?: number) => void;
+  updateQuantity: (productId: string, quantity: number) => void;
+  removeFromCart: (productId: string) => void;
   clearCart: () => void;
   compareIds: string[];
   toggleCompare: (productId: string) => void;
@@ -93,58 +92,42 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, [toastMessage]);
 
   const addToCart = useCallback(
-    (productId: string, quantity = 1, selectedColor?: string) => {
-      const product = PRODUCTS.find((p) => p.id === productId);
-      if (!product) return;
-      const color = selectedColor || product.colors[0];
+    (productId: string, quantity = 1) => {
+      const product = getAllProducts().find((p) => p.id === productId);
+      if (!product || product.displayPriceUsd === null) return;
 
       setCart((prev) => {
-        const idx = prev.findIndex(
-          (i) => i.productId === productId && i.selectedColor === color
-        );
+        const idx = prev.findIndex((i) => i.productId === productId);
         if (idx >= 0) {
           const next = [...prev];
           next[idx] = { ...next[idx], quantity: next[idx].quantity + quantity };
           return next;
         }
-        return [...prev, { productId, quantity, selectedColor: color }];
+        return [...prev, { productId, quantity }];
       });
       showToast(`Added ${product.name} to cart`);
     },
     [showToast]
   );
 
-  const updateQuantity = useCallback(
-    (productId: string, quantity: number, selectedColor?: string) => {
-      setCart((prev) => {
-        if (quantity <= 0) {
-          return prev.filter(
-            (i) => !(i.productId === productId && i.selectedColor === selectedColor)
-          );
-        }
-        return prev.map((i) =>
-          i.productId === productId && i.selectedColor === selectedColor
-            ? { ...i, quantity }
-            : i
-        );
-      });
-    },
-    []
-  );
+  const updateQuantity = useCallback((productId: string, quantity: number) => {
+    setCart((prev) => {
+      if (quantity <= 0) {
+        return prev.filter((i) => i.productId !== productId);
+      }
+      return prev.map((i) => (i.productId === productId ? { ...i, quantity } : i));
+    });
+  }, []);
 
-  const removeFromCart = useCallback((productId: string, selectedColor?: string) => {
-    setCart((prev) =>
-      prev.filter(
-        (i) => !(i.productId === productId && i.selectedColor === selectedColor)
-      )
-    );
+  const removeFromCart = useCallback((productId: string) => {
+    setCart((prev) => prev.filter((i) => i.productId !== productId));
   }, []);
 
   const clearCart = useCallback(() => setCart([]), []);
 
   const toggleCompare = useCallback(
     (productId: string) => {
-      const product = PRODUCTS.find((p) => p.id === productId);
+      const product = getAllProducts().find((p) => p.id === productId);
       setCompareIds((prev) => {
         if (prev.includes(productId)) {
           showToast(`Removed ${product?.name || 'item'} from comparison`);
@@ -176,10 +159,10 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     let count = 0;
     let subtotal = 0;
     for (const item of cart) {
-      const p: Product | undefined = PRODUCTS.find((prod) => prod.id === item.productId);
-      if (!p) continue;
+      const p: Product | undefined = getAllProducts().find((prod) => prod.id === item.productId);
+      if (!p || p.displayPriceUsd === null) continue;
       count += item.quantity;
-      subtotal += p.price * item.quantity;
+      subtotal += p.displayPriceUsd * item.quantity;
     }
     return { cartCount: count, cartSubtotal: subtotal };
   }, [cart]);

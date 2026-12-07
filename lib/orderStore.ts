@@ -12,11 +12,9 @@ export interface OrderItemRecord {
   productId: string;
   slug: string;
   name: string;
-  sku: string;
   quantity: number;
   unitPrice: number;
   lineTotal: number;
-  selectedColor?: string;
 }
 
 export interface OrderRecord {

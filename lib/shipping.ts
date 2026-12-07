@@ -1,4 +1,4 @@
-import { PRODUCTS, type Product } from './products';
+import { getAllProducts } from './catalog';
 
 export interface ShippingCartItem {
   productId: string;
@@ -223,92 +223,22 @@ export function calculateShipping(items: ShippingCartItem[], rawZip: string): Sh
   const validZip = location !== null;
   const loc = location || DEFAULT_FALLBACK_LOCATION;
 
+  // Real product records have no shipping weight or freight class yet (data/products.json
+  // doesn't carry those fields) — quoting a per-item freight figure here would be invented.
+  // Show an honest "confirmed after order review" placeholder instead.
   const breakdown: ShippingLineBreakdown[] = [];
-  let totalWeightLbs = 0;
-  let totalShipping = 0;
-  let hasVehicle = false;
-  let vehicleCount = 0;
-  let multiCartSavings = 0;
-  let bundleSavings = 0;
-
+  const products = getAllProducts();
   for (const entry of items) {
-    const product: Product | undefined = PRODUCTS.find((p) => p.id === entry.productId);
+    const product = products.find((p) => p.id === entry.productId);
     if (!product || entry.quantity <= 0) continue;
-
-    const lineWeight = product.specs.weightLbs * entry.quantity;
-    totalWeightLbs += lineWeight;
-
-    let lineCost = 0;
-    let carrierTier = '';
-
-    if (product.shippingClass === 'cart-standard' || product.shippingClass === 'cart-extended') {
-      hasVehicle = true;
-      const base =
-        product.shippingClass === 'cart-extended'
-          ? loc.extendedCartBase
-          : loc.standardCartBase;
-      // Weight factor for heavy lifted/6-seater configurations over 900 lbs
-      const weightAdjustment = Math.max(0, Math.round((product.specs.weightLbs - 900) * 0.12));
-      const perCart = base + weightAdjustment + loc.oceanSurchargeCart;
-
-      // Multi-cart carrier consolidation saves 15% on 2nd+ cart on the same trailer
-      let unitsCost = 0;
-      for (let i = 0; i < entry.quantity; i++) {
-        vehicleCount += 1;
-        if (vehicleCount > 1) {
-          const discounted = Math.round(perCart * 0.85);
-          multiCartSavings += perCart - discounted;
-          unitsCost += discounted;
-        } else {
-          unitsCost += perCart;
-        }
-      }
-      lineCost = unitsCost;
-      carrierTier =
-        product.shippingClass === 'cart-extended'
-          ? loc.isNonContiguous
-            ? 'Port-to-Door Ocean & Carrier (6-Seater)'
-            : 'Insured Auto Carrier (Extended 6-Seater)'
-          : loc.isNonContiguous
-          ? 'Port-to-Door Ocean & Carrier (Standard)'
-          : 'Insured Auto Carrier (Standard Cart)';
-    } else if (product.shippingClass === 'accessory-ltl') {
-      const perUnit =
-        Math.round(loc.ltlBase + Math.max(0, product.specs.weightLbs - 75) * 0.45) +
-        loc.oceanSurchargeLtl;
-      lineCost = perUnit * entry.quantity;
-      carrierTier = 'Liftgate LTL Freight (Hazmat/Heavy)';
-    } else {
-      // Parcel ground rate by published weight tier & destination zone multiplier
-      const unitParcel =
-        Math.round((22 + product.specs.weightLbs * 0.85) * loc.parcelMultiplier) +
-        loc.oceanSurchargeParcel;
-      lineCost = unitParcel * entry.quantity;
-      carrierTier = 'Ground Parcel (Insured)';
-    }
-
-    totalShipping += lineCost;
     breakdown.push({
       productId: product.id,
       name: product.name,
       quantity: entry.quantity,
-      weightLbs: lineWeight,
-      carrierTier,
-      cost: lineCost,
+      weightLbs: 0,
+      carrierTier: 'Freight calculated after order review',
+      cost: 0,
     });
-  }
-
-  // If accessories ship alongside a golf cart, bundle parcel accessories inside the cart delivery at 50% off parcel freight
-  if (hasVehicle) {
-    for (const line of breakdown) {
-      if (line.carrierTier.startsWith('Ground Parcel')) {
-        const discount = Math.round(line.cost * 0.5);
-        line.cost -= discount;
-        line.carrierTier = 'Bundled with Cart Carrier (-50%)';
-        bundleSavings += discount;
-        totalShipping -= discount;
-      }
-    }
   }
 
   return {
@@ -319,18 +249,12 @@ export function calculateShipping(items: ShippingCartItem[], rawZip: string): Sh
     regionLabel: validZip ? `${loc.stateName} · ${loc.corridorLabel}` : loc.corridorLabel,
     zone: loc.zone,
     isNonContiguous: loc.isNonContiguous,
-    totalWeightLbs,
-    totalShipping: Math.max(0, totalShipping),
-    bundleSavings,
-    multiCartSavings,
-    estimatedTransit: hasVehicle ? loc.transitCart : loc.transitParcel,
-    carrierSummary: hasVehicle
-      ? loc.isNonContiguous
-        ? 'Insured Port-to-Door Ocean & Auto Freight'
-        : 'Insured Door-to-Driveway Auto Carrier Freight'
-      : totalWeightLbs >= 70
-      ? 'Liftgate LTL Freight Delivery'
-      : 'Insured Ground Parcel Delivery',
+    totalWeightLbs: 0,
+    totalShipping: 0,
+    bundleSavings: 0,
+    multiCartSavings: 0,
+    estimatedTransit: 'Confirmed after order review',
+    carrierSummary: 'Freight calculated and confirmed after order review',
     breakdown,
   };
 }

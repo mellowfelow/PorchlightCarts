@@ -72,9 +72,8 @@ export default function ComparePage() {
           Compare Golf Carts &amp; Check Compatibility
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-[#525C55]">
-          Compare up to three carts side-by-side across battery chemistry, street-legal LSV gear,
-          and Pay-in-4 pricing — then verify lithium battery, lift kit, and enclosure fitment for
-          any cart.
+          Compare up to three carts side-by-side across brand, seats, power, intended use, and
+          street-legal LSV status.
         </p>
       </div>
 

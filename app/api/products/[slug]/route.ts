@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getProductBySlug } from '@/lib/products';
+import { getProductBySlug } from '@/lib/catalog';
 
 export async function GET(
   _req: NextRequest,

@@ -40,7 +40,7 @@ const FORMAT_SCAFFOLDS: Array<{ id: string; label: string; template: string }> =
   },
   {
     id: 'link',
-    label: 'Pay-in-4 Link',
+    label: 'Payment Link',
     template: 'Payment Link: https://',
   },
 ];

@@ -26,7 +26,7 @@ interface PublicOrderPayment {
     label: string;
   };
   zip: string;
-  items: Array<{ name: string; quantity: number; lineTotal: number; selectedColor?: string }>;
+  items: Array<{ name: string; quantity: number; lineTotal: number }>;
   paymentDetails: {
     parsedFields: Array<{ label: string; value: string }>;
     customNote?: string;
@@ -237,7 +237,7 @@ function PaymentDetailsInner() {
             {order.items.map((i, idx) => (
               <div key={idx} className="flex justify-between text-[#3F4742]">
                 <span>
-                  {i.name} {i.selectedColor ? `(${i.selectedColor})` : ''} × {i.quantity}
+                  {i.name} × {i.quantity}
                 </span>
                 <span className="font-mono font-medium text-[#161B18]">{money(i.lineTotal)}</span>
               </div>

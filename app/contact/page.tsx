@@ -124,9 +124,9 @@ export default function ContactPage() {
           <div className="rounded-xl border border-[#E5E3DB] bg-[#F2F1EC] p-6 text-xs leading-relaxed text-[#525C55]">
             <div className="font-semibold text-[#161B18]">Payment Methods Accepted</div>
             <p className="mt-2">
-              Bank Transfer (ACH/Wire), Apple Pay, Chime, Zelle, Cash App, Pay in 4 Financing, and
-              Cryptocurrency (automatic 10% discount). Credit/debit card processing is currently
-              under scheduled maintenance.
+              Bank Transfer (ACH/Wire), Apple Pay, Chime, Zelle, Cash App, and Cryptocurrency
+              (automatic 10% discount). Credit/debit card processing is currently under scheduled
+              maintenance.
             </p>
           </div>
         </div>
