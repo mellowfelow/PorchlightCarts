@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { AlertTriangle, Check, MessageCircle, Scale, ShoppingBag } from 'lucide-react';
 import type { Brand, Product } from '@/lib/catalog';
-import { formatUsd, priceStatusLabel } from '@/lib/catalog';
+import { formatUsd, priceStatusLabel, getBrands } from '@/lib/catalog';
 import { waGeneralChatLink } from '@/lib/whatsapp';
 import { useStore } from './StoreProvider';
 import ProductVisual from './ProductVisual';
@@ -13,13 +13,23 @@ export default function ProductDetailClient({ product, brand }: { product: Produ
   const { addToCart, setCartOpen, compareIds, toggleCompare } = useStore();
   const isCompared = compareIds.includes(product.id);
   const orderable = product.displayPriceUsd !== null;
+  const isAccessory = product.productType === 'accessory';
 
   const facts: Array<[string, string]> = [];
   if (product.seats) facts.push(['Seats', String(product.seats)]);
   if (product.power) facts.push(['Power', product.power.replace('-', ' ')]);
   if (product.use) facts.push(['Use', product.use.replace('-', ' ')]);
-  facts.push(['Condition', product.condition === 'new' ? 'New' : 'Used']);
+  if (!isAccessory) facts.push(['Condition', product.condition === 'new' ? 'New' : 'Used']);
   if (product.streetLegalLsv === true) facts.push(['Street-Legal LSV', 'Yes — maker-certified']);
+  if (product.specs) {
+    for (const [label, value] of Object.entries(product.specs)) facts.push([label, value]);
+  }
+
+  const allBrands = isAccessory ? getBrands() : [];
+  const fitBrands = isAccessory
+    ? allBrands.filter((b) => (product.compatibleBrands ?? []).includes(b.slug))
+    : [];
+  const isUniversalFit = isAccessory && fitBrands.length === allBrands.length && allBrands.length > 0;
 
   return (
     <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
@@ -39,10 +49,40 @@ export default function ProductDetailClient({ product, brand }: { product: Produ
                 </div>
               ))}
             </dl>
-            <p className="mt-4 text-[11px] text-[#7A837D]">
-              Full technical specifications (range, top speed, battery, warranty) are being confirmed with the
-              manufacturer — contact us for the current spec sheet.
-            </p>
+            {!isAccessory && (
+              <p className="mt-4 text-[11px] text-[#7A837D]">
+                Full technical specifications (range, top speed, battery, warranty) are being confirmed with the
+                manufacturer — contact us for the current spec sheet.
+              </p>
+            )}
+          </div>
+        )}
+
+        {isAccessory && fitBrands.length > 0 && (
+          <div className="mt-6 rounded-lg border border-[#E5E3DB] bg-white p-6">
+            <h2 className="text-base font-semibold text-[#161B18]">Fits</h2>
+            {isUniversalFit ? (
+              <p className="mt-2 text-sm text-[#525C55]">
+                Universal fit — compatible with all cart makes we carry. Confirm your exact model/year at checkout.
+              </p>
+            ) : (
+              <>
+                <div className="mt-3 flex flex-wrap gap-1.5">
+                  {fitBrands.map((b) => (
+                    <Link
+                      key={b.slug}
+                      href={`/shop/fits/${b.slug}/`}
+                      className="rounded-full border border-[#D5D2C8] bg-[#FCFCF9] px-2.5 py-1 text-[11px] font-medium text-[#1B4332] hover:border-[#1B4332]"
+                    >
+                      {b.name}
+                    </Link>
+                  ))}
+                </div>
+                <p className="mt-3 text-[11px] text-[#7A837D]">
+                  Fitment can vary by model year — confirm your exact cart model with us before ordering.
+                </p>
+              </>
+            )}
           </div>
         )}
       </div>
@@ -50,9 +90,13 @@ export default function ProductDetailClient({ product, brand }: { product: Produ
       <div className="lg:col-span-5 lg:sticky lg:top-20">
         <div className="rounded-xl border border-[#E5E3DB] bg-white p-6">
           <div className="flex flex-wrap items-center gap-2 text-xs text-[#525C55]">
-            <Link href={`/brands/${product.brandSlug}/`} className="font-medium text-[#1B4332] hover:underline">
-              {product.brand}
-            </Link>
+            {brand ? (
+              <Link href={`/brands/${product.brandSlug}/`} className="font-medium text-[#1B4332] hover:underline">
+                {product.brand}
+              </Link>
+            ) : (
+              <span className="font-medium text-[#1B4332]">{product.brand}</span>
+            )}
           </div>
 
           <h1 className="font-display mt-2 text-2xl font-semibold leading-tight text-[#161B18] sm:text-3xl">

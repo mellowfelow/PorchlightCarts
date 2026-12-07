@@ -34,6 +34,12 @@ export interface RawProduct {
   categories: string[];
   images: string[];
   internal_note?: string;
+  /** 'vehicle' (default, omit for existing golf-cart records) or 'accessory' for Parts & Accessories SKUs. */
+  product_type?: 'vehicle' | 'accessory';
+  /** Cart-make brand slugs (from data/taxonomy.json filters.brand) this accessory fits. null = not applicable (vehicles). */
+  compatible_brands?: string[] | null;
+  /** Free-form key/value spec sheet (voltage, dimensions, weight, fitment note) shown on the detail page. */
+  specs?: Record<string, string> | null;
 }
 
 export interface Product {
@@ -57,6 +63,9 @@ export interface Product {
   researchPriceType: string | null;
   categories: string[];
   images: string[];
+  productType: 'vehicle' | 'accessory';
+  compatibleBrands: string[] | null;
+  specs: Record<string, string> | null;
 }
 
 export interface Brand {
@@ -183,6 +192,9 @@ function toProduct(raw: RawProduct): Product {
     researchPriceType: raw.price.research_price_type ?? null,
     categories: raw.categories ?? [],
     images: raw.images ?? [],
+    productType: raw.product_type ?? 'vehicle',
+    compatibleBrands: raw.compatible_brands ?? null,
+    specs: raw.specs ?? null,
   };
 }
 
@@ -206,6 +218,13 @@ export function getProductsByBrand(brandSlug: string): Product[] {
 export function getProductsByCategoryUrl(categoryUrl: string): Product[] {
   const normalized = categoryUrl.endsWith('/') ? categoryUrl : `${categoryUrl}/`;
   return getAllProducts().filter((p) => p.categories.includes(normalized));
+}
+
+/** Accessory products (product_type: 'accessory') whose compatible_brands includes this cart-make brand slug. */
+export function getAccessoriesCompatibleWithBrand(brandSlug: string): Product[] {
+  return getAllProducts().filter(
+    (p) => p.productType === 'accessory' && (p.compatibleBrands ?? []).includes(brandSlug)
+  );
 }
 
 export interface ProductFilters {

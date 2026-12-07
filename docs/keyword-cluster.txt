@@ -1,10 +1,26 @@
-# keyword-cluster.txt: US golf cart shop
-# Place in docs/. Never in public/. Columns: status, keyword, URL, intent, tier, words, schema
-[UNUSED]	how much is a golf cart	/blog/golf-cart-prices/	Informational	T1	1500w	Article + FAQPage
-[UNUSED]	are golf carts street legal	/blog/street-legal-golf-cart-rules/	Informational	T1	3000w	Article + FAQPage
-[UNUSED]	do golf carts have titles	/blog/golf-cart-license-title-vin/	Informational	T1	1200w	Article + FAQPage
-[UNUSED]	how much does a golf cart weigh	/blog/golf-cart-size-weight/	Informational	T1	1000w	Article + FAQPage
-[UNUSED]	how long do golf cart batteries last	/blog/golf-cart-battery-guide/	Informational	T1	3000w	Article + FAQPage
-[UNUSED]	are denago golf carts good	/blog/denago-golf-cart-buyer-checks/	Commercial	T1	900w	Article
-[UNUSED]	how fast does a golf cart go	/blog/how-fast-do-golf-carts-go/	Informational	T1	900w	Article + FAQPage
-[UNUSED]	do you need insurance on a golf cart	/blog/golf-cart-insurance/	Informational	T1	1000w	Article + FAQPage
+PORCHLIGHT CARTS — KEYWORD CLUSTERS (Parts & Accessories) — flat format for build reference
+Source: Semrush Keyword Magic Tool, US db, refreshed 2026-12-07
+Format: URL | PRIMARY KEYWORD | SECONDARY KEYWORDS | TIER | CLUSTER VOL
+
+/shop/ | golf cart accessories | golf cart accessories near me, best golf cart accessories, accessories for golf carts | T2 | 51890
+/shop/batteries/lithium/ | lithium golf cart batteries | golf cart lithium battery, 48v lithium golf cart battery, lithium battery for golf cart, lithium golf cart batteries 48v conversion kit | T1 | 78550
+/shop/chargers/ | golf cart battery charger | club car golf cart battery charger, 36 volt golf cart battery charger, ezgo golf cart battery charger, 48 volt golf cart battery charger | T1 | 35930
+/shop/wheels-tires/ | golf cart wheels and tires | golf cart tires and wheels, golf cart wheels and tires combo, 12 inch golf cart wheels and tires combo | T1 | 19830
+/shop/lift-kits/ | golf cart lift kit | golf cart lift kits, yamaha golf cart lift kit, ezgo golf cart lift kit, golf cart lift kits club car | T1 | 23450
+/shop/seats/ | golf cart seat covers | golf cart back seat, golf cart rear seat, golf cart seats, golf cart seat belts | T1 | 11800
+/shop/covers-enclosures/ | golf cart enclosure | golf cart enclosures, enclosure for golf cart, golf cart rain enclosure, sunbrella golf cart enclosures | T2 | 17690
+/shop/windshields-mirrors/ | golf cart windshield | windshields for golf carts, golf cart windshield replacement, yamaha golf cart windshield, ezgo golf cart windshield | T1 | 15140
+/shop/comfort/ | golf cart heater | electric golf cart heater, golf cart propane heater, mr heater golf cart heater | T1 | 21280
+/shop/light-kits/ | golf cart led lights | golf cart led light kit, led light kit for golf cart, led golf cart lights | T1 | 6010
+/shop/interior-audio/ | golf cart speakers | speakers on golf cart, bluetooth speakers for golf cart, golf cart bluetooth speakers | T1 | 9880
+/shop/fits/ezgo/ | ezgo golf cart accessories | ez go golf cart accessories, golf cart accessories for ezgo, accessories for ezgo golf cart | T2 | 2180
+/shop/fits/yamaha/ | yamaha golf cart accessories | yamaha golf cart accessories catalog, golf cart accessories for yamaha, accessories for yamaha golf carts | T2 | 1830
+/shop/fits/club-car/ | club car golf cart accessories | club car accessories golf cart, accessories for club car golf carts | T2 | 1350
+/shop/fits/evolution/ | evolution golf cart accessories | advanced ev golf cart accessories | T1 | 1440
+/shop/fits/denago/ | denago golf cart accessories | | T1 | 1000
+/shop/fits/icon/ | icon golf cart accessories | | T1 | 480 (NEW — see product-gaps.md)
+/shop/fits/kandi/ | kandi golf cart accessories | | T1 | 390 (NEW — see product-gaps.md)
+/shop/fits/bintelli/ | bintelli golf cart accessories | | T1 | 170 (NEW — see product-gaps.md)
+/shop/fits/dach/ | dach golf cart accessories | dach apollo golf cart accessories | T1 | 280 (NEW — see product-gaps.md)
+
+NOTE: "golf cart seats" cluster volume above (11800) is accessory-intent only, filtered out of vehicle-seat-count volume (2/4/6/8-seater golf cart searches, which belong to /golf-carts/2-seater/ etc. and are excluded here). See keyword-map.md Cluster 6 for the full filtering note.

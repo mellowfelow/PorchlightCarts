@@ -2,10 +2,33 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getPageMeta } from '@/lib/catalog';
+import {
+  getAllProducts,
+  getProductByUrl,
+  getProductsByCategoryUrl,
+  getAccessoriesCompatibleWithBrand,
+  getBrand,
+  getBrands,
+  getPageMeta,
+} from '@/lib/catalog';
+import { getBaseUrl as siteBaseUrl } from '@/lib/site';
+import JsonLd from '@/components/JsonLd';
+import ProductDetailClient from '@/components/ProductDetailClient';
+import ProductGridPage from '@/components/ProductGridPage';
 
 function urlFromSlug(slug: string[]): string {
   return `/shop/${slug.join('/')}/`;
+}
+
+export function generateStaticParams() {
+  const productParams = getAllProducts()
+    .filter((p) => p.url.startsWith('/shop/'))
+    .map((p) => ({ slug: p.url.split('/').filter(Boolean).slice(1) }));
+
+  const categoryParams = getBrands()
+    .map((b) => ({ slug: ['fits', b.slug] }));
+
+  return [...productParams, ...categoryParams];
 }
 
 export async function generateMetadata({
@@ -15,6 +38,25 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const url = urlFromSlug(slug);
+
+  const product = getProductByUrl(url);
+  if (product) {
+    return {
+      title: `${product.name} | Porchlight Carts`,
+      alternates: { canonical: product.url },
+    };
+  }
+
+  if (slug[0] === 'fits' && slug[1]) {
+    const brand = getBrand(slug[1]);
+    if (brand) {
+      return {
+        title: `Accessories That Fit ${brand.name} Golf Carts | Porchlight Carts`,
+        alternates: { canonical: url },
+      };
+    }
+  }
+
   const pageMeta = getPageMeta(url);
   if (!pageMeta) return {};
   return {
@@ -24,36 +66,121 @@ export async function generateMetadata({
   };
 }
 
-export default async function ShopCategoryPage({ params }: { params: Promise<{ slug: string[] }> }) {
+export default async function ShopCatchAllPage({ params }: { params: Promise<{ slug: string[] }> }) {
   const { slug } = await params;
   const url = urlFromSlug(slug);
+  const baseUrl = siteBaseUrl();
+
+  // 1. Individual accessory product page.
+  const product = getProductByUrl(url);
+  if (product) {
+    const brand = getBrand(product.brandSlug);
+    const breadcrumbSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+        { '@type': 'ListItem', position: 2, name: 'Parts & Accessories', item: `${baseUrl}/shop/` },
+        { '@type': 'ListItem', position: 3, name: product.name, item: `${baseUrl}${product.url}` },
+      ],
+    };
+    const productSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: product.name,
+      brand: { '@type': 'Brand', name: product.brand },
+      ...(product.displayPriceUsd !== null
+        ? {
+            offers: {
+              '@type': 'Offer',
+              priceCurrency: 'USD',
+              price: product.displayPriceUsd,
+              availability: 'https://schema.org/InStock',
+            },
+          }
+        : {}),
+    };
+
+    return (
+      <div className="mx-auto max-w-[1300px] px-4 py-12 sm:px-6">
+        <JsonLd data={breadcrumbSchema} />
+        <JsonLd data={productSchema} />
+
+        <nav aria-label="Breadcrumb" className="mb-5 flex items-center gap-2 text-xs text-[#525C55]">
+          <Link href="/" className="hover:text-[#161B18]">
+            Home
+          </Link>
+          <span aria-hidden="true">/</span>
+          <Link href="/shop/" className="hover:text-[#161B18]">
+            Parts &amp; Accessories
+          </Link>
+          <span aria-hidden="true">/</span>
+          <span className="font-medium text-[#161B18]">{product.name}</span>
+        </nav>
+
+        <ProductDetailClient product={product} brand={brand} />
+      </div>
+    );
+  }
+
+  // 2. "Shop by Cart Make" fitment hub, e.g. /shop/fits/icon/ — cross-cuts every category by compatibility.
+  if (slug[0] === 'fits' && slug.length === 2) {
+    const brand = getBrand(slug[1]);
+    if (!brand) notFound();
+    const products = getAccessoriesCompatibleWithBrand(brand.slug);
+    const pageMeta = getPageMeta(url);
+
+    return (
+      <div>
+        <div className="mx-auto max-w-5xl px-4 pt-10 sm:px-6">
+          <nav aria-label="Breadcrumb" className="mb-5 flex items-center gap-2 text-xs text-[#525C55]">
+            <Link href="/" className="hover:text-[#161B18]">
+              Home
+            </Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/shop/" className="hover:text-[#161B18]">
+              Parts &amp; Accessories
+            </Link>
+            <span aria-hidden="true">/</span>
+            <span className="font-medium text-[#161B18]">Fits {brand.name}</span>
+          </nav>
+        </div>
+        <ProductGridPage
+          pageMeta={pageMeta}
+          fallbackH1={`Accessories That Fit ${brand.name} Golf Carts`}
+          products={products}
+          emptyMessage={`We haven't sourced ${brand.name} accessories yet.`}
+        />
+      </div>
+    );
+  }
+
+  // 3. Regular category page, e.g. /shop/batteries/lithium/.
   const pageMeta = getPageMeta(url);
   if (!pageMeta) notFound();
+  const products = getProductsByCategoryUrl(url);
 
   return (
-    <div className="mx-auto max-w-[800px] px-4 py-16 sm:px-6">
-      <nav aria-label="Breadcrumb" className="mb-5 flex items-center gap-2 text-xs text-[#525C55]">
-        <Link href="/" className="hover:text-[#161B18]">
-          Home
-        </Link>
-        <span aria-hidden="true">/</span>
-        <Link href="/shop/" className="hover:text-[#161B18]">
-          Parts &amp; Accessories
-        </Link>
-        <span aria-hidden="true">/</span>
-        <span className="font-medium text-[#161B18]">{pageMeta.name}</span>
-      </nav>
-
-      <h1 className="font-display text-3xl font-semibold tracking-tight text-[#161B18] sm:text-4xl">
-        {pageMeta.h1}
-      </h1>
-      <p className="mt-4 text-sm leading-relaxed text-[#525C55]">
-        We haven&apos;t sourced {pageMeta.name.toLowerCase()} yet — this category is coming soon.{' '}
-        <Link href="/contact/" className="font-medium text-[#1B4332] hover:underline">
-          Contact us
-        </Link>{' '}
-        if you&apos;re looking for one now.
-      </p>
+    <div>
+      <div className="mx-auto max-w-5xl px-4 pt-10 sm:px-6">
+        <nav aria-label="Breadcrumb" className="mb-5 flex items-center gap-2 text-xs text-[#525C55]">
+          <Link href="/" className="hover:text-[#161B18]">
+            Home
+          </Link>
+          <span aria-hidden="true">/</span>
+          <Link href="/shop/" className="hover:text-[#161B18]">
+            Parts &amp; Accessories
+          </Link>
+          <span aria-hidden="true">/</span>
+          <span className="font-medium text-[#161B18]">{pageMeta.name}</span>
+        </nav>
+      </div>
+      <ProductGridPage
+        pageMeta={pageMeta}
+        fallbackH1={pageMeta.name}
+        products={products}
+        emptyMessage={`We haven't sourced ${pageMeta.name.toLowerCase()} yet — this category is coming soon.`}
+      />
     </div>
   );
 }

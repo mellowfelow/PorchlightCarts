@@ -240,6 +240,51 @@
        "label": "Fits Denago",
        "url": "/shop/fits/denago/",
        "primary_keyword": "denago golf cart accessories"
+      },
+      {
+       "label": "Fits ICON",
+       "url": "/shop/fits/icon/",
+       "primary_keyword": "icon golf cart accessories"
+      },
+      {
+       "label": "Fits Kandi",
+       "url": "/shop/fits/kandi/",
+       "primary_keyword": "kandi golf cart accessories"
+      },
+      {
+       "label": "Fits DACH",
+       "url": "/shop/fits/dach/",
+       "primary_keyword": "dach golf cart accessories"
+      },
+      {
+       "label": "Fits Bintelli",
+       "url": "/shop/fits/bintelli/",
+       "primary_keyword": "bintelli golf cart accessories"
+      },
+      {
+       "label": "Fits Epic",
+       "url": "/shop/fits/epic/",
+       "primary_keyword": "epic golf cart accessories"
+      },
+      {
+       "label": "Fits Star EV",
+       "url": "/shop/fits/star-ev/",
+       "primary_keyword": null
+      },
+      {
+       "label": "Fits Cushman",
+       "url": "/shop/fits/cushman/",
+       "primary_keyword": null
+      },
+      {
+       "label": "Fits Tomberlin",
+       "url": "/shop/fits/tomberlin/",
+       "primary_keyword": null
+      },
+      {
+       "label": "Fits GEM",
+       "url": "/shop/fits/gem/",
+       "primary_keyword": null
       }
      ]
     }

@@ -57,6 +57,31 @@ Generated 2026-12-01. With no live site, every page is a gap: 15 brand pages and
 ## Competitor and brand opportunities
 Comparison posts can use stocked brand names, based on facts you can source. Accessory-maker searches seen: SteelEng, MadJax, Classic Accessories, MGI.
 
+## 2026-12-07 update — Shop-by-Make brand compatibility gap (Semrush refresh)
+
+Taxonomy audit (`data/taxonomy.json`) confirms `/shop/fits/` currently covers only **5 of the site's 15 real brands** (Club Car, E-Z-GO, Yamaha, Evolution, Denago — matching `data/products.json`'s 15 distinct brands: Bintelli, Club Car, Cushman, DACH, Denago, E-Z-GO, Epic, Evolution, GEM, ICON, Kandi, MadJax, Star EV, Tomberlin, Yamaha). Fresh Semrush data (refreshed 2026-12-07) on the "golf cart accessories" seed surfaces distinct, real search volume for 4 of the 10 missing brands — these are genuine page-worthy gaps, not just a data-completeness nicety:
+
+| Brand | New `/shop/fits/` page | Primary keyword | Vol | KD | Priority |
+|---|---|---|---|---|---|
+| ICON | `/shop/fits/icon/` | icon golf cart accessories | 480 | 4 | **T1 — build now** |
+| Kandi | `/shop/fits/kandi/` | kandi golf cart accessories | 390 | 3 | **T1 — build now** |
+| DACH | `/shop/fits/dach/` | dach golf cart accessories (+ dach apollo variant, 110 vol) | 170+110 | 0/9 | **T1 — build now** |
+| Bintelli | `/shop/fits/bintelli/` | bintelli golf cart accessories | 170 | 7 | **T1 — build now** |
+| Epic | `/shop/fits/epic/` | epic golf cart accessories | 260 | 0 | T2 — build, lower urgency |
+| Star EV | `/shop/fits/star-ev/` | — no distinct volume surfaced this pull | — | — | T3 — build for compatibility-filter completeness only, no dedicated SEO push |
+| Cushman | `/shop/fits/cushman/` | — no distinct volume surfaced this pull | — | — | T3 — same as above |
+| Tomberlin | `/shop/fits/tomberlin/` | — no distinct volume surfaced this pull | — | — | T3 — same as above |
+| GEM | `/shop/fits/gem/` | — no distinct volume surfaced this pull | — | — | T3 — same as above |
+| MadJax | not applicable | MadJax is itself a parts/accessories brand (appeared as a modifier, "madjax golf cart accessories," Vol 210 KD 18), not a cart-make needing a fitment page | — | — | — |
+
+**Recommendation:** Expand "Shop by Cart Make" from 5 to 9 brand pages now (add ICON, Kandi, DACH, Bintelli — all T1, all real measured demand), and add the remaining 4 brands (Epic, Star EV, Cushman, Tomberlin, GEM) as lower-priority fitment pages so every product's compatibility data model covers all 15 brands even where dedicated SEO content isn't yet justified by volume. This also unblocks the standing instruction to "ensure all the parts and accessories are compatible to all the products on the website" — every accessory SKU's fitment field should be able to reference any of the 15 brands, not just the 5 with pages today.
+
+**Compatibility data model note:** since `data/products.json` has no accessory products yet, when Parts & Accessories SKUs are built out each should carry a `compatible_brands: []` field listing the subset of the 15 brand slugs it fits (mirroring `filters.brand` in `data/taxonomy.json`), rather than relying solely on which `/shop/fits/` page it's linked from — a battery or lift kit is commonly cross-brand-compatible, and the taxonomy's brand pages are a navigation/SEO convenience, not the fitment source of truth.
+
+## 2026-12-07 update — Missing product line: rear seat / flip kits
+
+The `/shop/seats/` keyword cluster (see `keyword-map.md` Cluster 6) surfaces real, filtered (non-vehicle-config) demand for **golf cart rear seat / back seat kits** — "golf cart back seat" (1,900 vol, KD 12) and "golf cart rear seat" (1,900 vol, KD 12), combined ~3,800 volume at an easy difficulty. This reads as demand for a kit that adds a rear-facing flip seat to a 2-seat cart (converting it to effectively 4-seat), not just seat-cover replacement fabric. No such product type exists yet in `data/products.json` (seating-category items aren't populated). Flag as a genuine product-gap for whoever sources the first Parts & Accessories SKUs: a rear seat/flip kit (per major brand: Club Car, E-Z-GO, Yamaha at minimum, where aftermarket kits commonly exist) should be an early addition to `/shop/seats/`, not just seat covers.
+
 ## llms.txt priority map
 - **P1:** `/`, `/golf-carts/street-legal/`, `/shop/`, `/blog/street-legal-golf-cart-rules/`
 - **P2:** cart and accessory category pages, brand pages with verified data
