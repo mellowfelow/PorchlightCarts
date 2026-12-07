@@ -156,26 +156,16 @@ check(fs.existsSync(path.join(root, 'docs/keyword-map.md')), 'docs/keyword-map.m
 check(!fs.existsSync(path.join(root, 'public/PROJECT.md')), 'PROJECT.md must never be in public/');
 check(!fs.existsSync(path.join(root, 'public/keyword-map.md')), 'keyword-map.md must never be in public/');
 
-// 11. Product & Brand logo images exist in public/images/
-const requiredImages = [
-  'public/images/hero-porchlight-cart.jpg',
-  'public/images/cart-icon-i40l.jpg',
-  'public/images/cart-evolution-d5-6.jpg',
-  'public/images/cart-clubcar-onward.jpg',
-  'public/images/cart-ezgo-liberty-lsv.jpg',
-  'public/images/cart-yamaha-drive2-gas.jpg',
-  'public/images/cart-icon-i60l-6p.jpg',
-  'public/images/cart-evolution-classic4.jpg',
-  'public/images/cart-yamaha-concierge4.jpg',
-  'public/images/brands/icon-ev.svg',
-  'public/images/brands/evolution.svg',
-  'public/images/brands/club-car.svg',
-  'public/images/brands/ez-go.svg',
-  'public/images/brands/yamaha.svg',
-  'public/images/brands/porchlight-parts.svg',
-];
+// 11. Homepage/catalog hero + every real product's image file actually exist in public/
+const requiredImages = ['public/images/hero-homepage.webp', 'public/images/hero-golf-carts.webp'];
 for (const img of requiredImages) {
   check(fs.existsSync(path.join(root, img)), `Missing image asset: ${img}`);
+}
+const realProducts = JSON.parse(fs.readFileSync(path.join(root, 'data/products.json'), 'utf8'));
+for (const p of realProducts) {
+  for (const imgPath of p.images ?? []) {
+    check(fs.existsSync(path.join(root, 'public', imgPath)), `Missing product image asset for ${p.id}: ${imgPath}`);
+  }
 }
 
 if (errors.length > 0) {

@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     url: `${baseUrl}/`,
     images: [
       {
-        url: '/images/hero-porchlight-cart.jpg',
+        url: '/images/hero-homepage.webp',
         width: 1408,
         height: 768,
         alt: `${SITE.name} street-legal electric golf cart`,
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `${SITE.name} — Golf Carts For Sale Nationwide (USA)`,
     description: SITE.description,
-    images: ['/images/hero-porchlight-cart.jpg'],
+    images: ['/images/hero-homepage.webp'],
   },
   verification: {
     google: process.env.NEXT_PUBLIC_GSC_VERIFICATION || undefined,

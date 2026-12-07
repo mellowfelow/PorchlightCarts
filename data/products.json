@@ -25,7 +25,9 @@
    "/golf-carts/2-seater/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/club-car/club-car-onward-2-passenger-standard-electric.webp"
+  ],
   "internal_note": "2027 listing"
  },
  {
@@ -54,7 +56,9 @@
    "/golf-carts/4-seater/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/club-car/club-car-onward-4-passenger-standard-lifted-electric.webp"
+  ],
   "internal_note": "2027 listing"
  },
  {
@@ -83,7 +87,9 @@
    "/golf-carts/6-seater/",
    "/golf-carts/gas/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/club-car/club-car-onward-6-passenger-standard-gas.webp"
+  ],
   "internal_note": "2027 listing"
  },
  {
@@ -113,7 +119,9 @@
    "/golf-carts/electric/",
    "/golf-carts/street-legal/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/club-car/club-car-onward-4-forward-lsv-standard-hp-lithium.webp"
+  ],
   "internal_note": "Dealer pages conflict on some trims"
  },
  {
@@ -141,7 +149,9 @@
    "/golf-carts/",
    "/golf-carts/2-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/ezgo/e-z-go-2027-rxv-2.webp"
+  ],
   "internal_note": null
  },
  {
@@ -169,7 +179,9 @@
    "/golf-carts/",
    "/golf-carts/4-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/ezgo/e-z-go-2027-rxv-4.webp"
+  ],
   "internal_note": "Another page on same site shows 10594 for RXV 4 Valor"
  },
  {
@@ -197,7 +209,9 @@
    "/golf-carts/",
    "/golf-carts/4-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/ezgo/e-z-go-2027-liberty-4.webp"
+  ],
   "internal_note": "LSV version reported at 15999"
  },
  {
@@ -225,7 +239,9 @@
    "/golf-carts/",
    "/golf-carts/4-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/ezgo/e-z-go-2027-liberty-4f.webp"
+  ],
   "internal_note": "Purchase page shows 16699; variant unclear"
  },
  {
@@ -253,7 +269,9 @@
    "/golf-carts/",
    "/golf-carts/6-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/ezgo/e-z-go-2027-express-6.webp"
+  ],
   "internal_note": null
  },
  {
@@ -281,7 +299,9 @@
    "/golf-carts/",
    "/golf-carts/gas/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/yamaha/yamaha-2027-drive2-ptv-quietech-efi.webp"
+  ],
   "internal_note": null
  },
  {
@@ -309,7 +329,9 @@
    "/golf-carts/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/yamaha/yamaha-2027-drive2-ptv-powertech-ac.webp"
+  ],
   "internal_note": null
  },
  {
@@ -337,7 +359,9 @@
    "/golf-carts/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/yamaha/yamaha-2027-drive2-ptv-powertech-li.webp"
+  ],
   "internal_note": "Homepage shows a conflicting 10549"
  },
  {
@@ -366,7 +390,9 @@
    "/golf-carts/electric/",
    "/golf-carts/street-legal/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/denago/denago-nomad-nomad-xl.webp"
+  ],
   "internal_note": "Check recall 26V-381"
  },
  {
@@ -395,7 +421,9 @@
    "/golf-carts/electric/",
    "/golf-carts/street-legal/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/denago/denago-rover-xl.webp"
+  ],
   "internal_note": "Check recall 26V-381"
  },
  {
@@ -423,7 +451,9 @@
    "/golf-carts/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/denago/denago-city.webp"
+  ],
   "internal_note": null
  },
  {
@@ -455,7 +485,9 @@
    "/golf-carts/4-seater/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/evolution/evolution-d5-ranger-4.webp"
+  ],
   "internal_note": "Sources conflict; confirm LSV status"
  },
  {
@@ -486,7 +518,9 @@
    "/golf-carts/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/evolution/evolution-d-max-series.webp"
+  ],
   "internal_note": "Sources conflict"
  },
  {
@@ -514,7 +548,9 @@
    "/golf-carts/",
    "/golf-carts/4-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/kandi/kandi-kruiser-4pro-fwd.webp"
+  ],
   "internal_note": "Model year not stated"
  },
  {
@@ -542,7 +578,9 @@
    "/golf-carts/",
    "/golf-carts/6-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/kandi/kandi-kruiser-6pro.webp"
+  ],
   "internal_note": "Model year not stated"
  },
  {
@@ -570,7 +608,9 @@
    "/golf-carts/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/kandi/kandi-innovator-e10k.webp"
+  ],
   "internal_note": "Model year not stated"
  },
  {
@@ -599,7 +639,9 @@
    "/golf-carts/4-seater/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/icon/icon-i40.webp"
+  ],
   "internal_note": "Guides report differing prices by trim; open Customs case"
  },
  {
@@ -628,7 +670,9 @@
    "/golf-carts/6-seater/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/icon/icon-i60lx.webp"
+  ],
   "internal_note": "Verify; open Customs case"
  },
  {
@@ -657,7 +701,9 @@
    "/golf-carts/4-seater/",
    "/golf-carts/street-legal/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/bintelli/bintelli-2027-beyond-4-seater.webp"
+  ],
   "internal_note": "Before tag/title/doc fees"
  },
  {
@@ -685,7 +731,9 @@
    "/golf-carts/",
    "/golf-carts/4-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/bintelli/bintelli-2027-nexus-gen2-4-seater.webp"
+  ],
   "internal_note": null
  },
  {
@@ -713,7 +761,9 @@
    "/golf-carts/",
    "/golf-carts/6-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/bintelli/bintelli-2027-nexus-gen2-6-seater.webp"
+  ],
   "internal_note": null
  },
  {
@@ -741,7 +791,9 @@
    "/golf-carts/",
    "/golf-carts/4-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/dach/dach-falcon-2-2.webp"
+  ],
   "internal_note": null
  },
  {
@@ -769,7 +821,9 @@
    "/golf-carts/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/dach/dach-apollo.webp"
+  ],
   "internal_note": "Apollo 4+2 reported at 14580"
  },
  {
@@ -797,7 +851,9 @@
    "/golf-carts/",
    "/golf-carts/4-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/epic/epic-e40fx.webp"
+  ],
   "internal_note": "Guide estimates 12995"
  },
  {
@@ -825,7 +881,9 @@
    "/golf-carts/",
    "/golf-carts/6-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/epic/epic-e60fx.webp"
+  ],
   "internal_note": "Some dealers 15995"
  },
  {
@@ -852,7 +910,9 @@
    "/brands/madjax/",
    "/golf-carts/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/madjax/madjax-xseries.webp"
+  ],
   "internal_note": null
  },
  {
@@ -882,7 +942,9 @@
    "/brands/madjax/",
    "/golf-carts/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/madjax/madjax-ascent.webp"
+  ],
   "internal_note": "Exact pages per price not confirmed"
  },
  {
@@ -911,7 +973,9 @@
    "/golf-carts/4-seater/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/cushman/cushman-shuttle-2-2-elite-lithium.webp"
+  ],
   "internal_note": null
  },
  {
@@ -939,7 +1003,9 @@
    "/golf-carts/",
    "/golf-carts/utility/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/cushman/cushman-hauler-800.webp"
+  ],
   "internal_note": null
  },
  {
@@ -967,7 +1033,9 @@
    "/golf-carts/",
    "/golf-carts/utility/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/cushman/cushman-hauler-800x.webp"
+  ],
   "internal_note": null
  },
  {
@@ -996,7 +1064,9 @@
    "/golf-carts/2-seater/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/gem/gem-e2.webp"
+  ],
   "internal_note": "No current price found"
  },
  {
@@ -1025,7 +1095,9 @@
    "/golf-carts/4-seater/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/gem/gem-e4.webp"
+  ],
   "internal_note": "No current price found"
  },
  {
@@ -1054,7 +1126,9 @@
    "/golf-carts/6-seater/",
    "/golf-carts/electric/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/gem/gem-e6.webp"
+  ],
   "internal_note": null
  },
  {
@@ -1082,7 +1156,9 @@
    "/golf-carts/",
    "/golf-carts/2-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/tomberlin/tomberlin-e-merge-e2.webp"
+  ],
   "internal_note": "Sources conflict: aggregator 13000-20000 for E-Merge range; a dealer cites upper 20s to low 30s thousands"
  },
  {
@@ -1110,7 +1186,9 @@
    "/golf-carts/",
    "/golf-carts/4-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/tomberlin/tomberlin-e-merge-e4.webp"
+  ],
   "internal_note": "Sources conflict"
  },
  {
@@ -1138,7 +1216,9 @@
    "/golf-carts/",
    "/golf-carts/4-seater/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/star-ev/star-ev-capella-2-2.webp"
+  ],
   "internal_note": "Prices vary widely"
  },
  {
@@ -1165,7 +1245,9 @@
    "/brands/star-ev/",
    "/golf-carts/"
   ],
-  "images": [],
+  "images": [
+   "/images/products/star-ev/star-ev-sirius.webp"
+  ],
   "internal_note": "Other dealer shows 14499 street legal"
  }
 ]

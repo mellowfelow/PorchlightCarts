@@ -4,16 +4,31 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { AnimatePresence, motion, useScroll, useSpring } from 'motion/react';
-import { Menu, ShoppingBag, X } from 'lucide-react';
+import { ChevronDown, Menu, ShoppingBag, X } from 'lucide-react';
 import { SITE } from '@/lib/site';
 import { useStore } from './StoreProvider';
 import BrandLogo from './BrandLogo';
+
+interface MenuLeaf {
+  label: string;
+  href: string;
+}
+interface MenuGroup {
+  label: string;
+  href?: string;
+  children: Array<MenuLeaf | MenuGroup>;
+}
+type MenuNode = MenuLeaf | MenuGroup;
+
+function hasChildren(item: MenuNode): item is MenuGroup {
+  return 'children' in item && Array.isArray((item as MenuGroup).children);
+}
 
 /**
  * Top Bar Contract:
  * Exactly 3 zones separated by clean horizontal spacing:
  * Zone 1: Single brand lockup (lantern emblem + single-line wordmark)
- * Zone 2: Top-level menu (Shop, Brands, Compare, Blog, About Us, Contact)
+ * Zone 2: Top-level menu (Shop dropdown, Parts & Accessories, Blog, About Us, Contact)
  * Zone 3: 1 primary action (Cart button)
  */
 export default function Nav() {
@@ -40,15 +55,78 @@ export default function Nav() {
           <BrandLogo variant="dark" size="md" />
         </Link>
 
-        {/* Zone 2: Top-level navigation (Shop, Brands, Compare, Blog, About Us, Contact) */}
+        {/* Zone 2: Top-level navigation (Shop dropdown, Parts & Accessories, Blog, About Us, Contact) */}
         <nav
           aria-label="Primary navigation"
           className="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-medium text-[#525C55]"
         >
-          {SITE.menu.map((item) => {
-            const prefix = item.href.replace(/\/$/, '');
+          {(SITE.menu as unknown as MenuNode[]).map((item) => {
+            const href = 'href' in item ? item.href : undefined;
+            const prefix = href?.replace(/\/$/, '') ?? '';
             const active =
-              pathname === item.href || Boolean(pathname && pathname.startsWith(prefix));
+              (!!href && pathname === href) || Boolean(href && pathname && pathname.startsWith(prefix));
+
+            if (hasChildren(item)) {
+              return (
+                <div key={item.label} className="group relative py-1">
+                  <Link
+                    href={item.href ?? '#'}
+                    className={`relative flex items-center gap-1 whitespace-nowrap shrink-0 transition-colors hover:text-[#161B18] ${
+                      active ? 'text-[#161B18]' : ''
+                    }`}
+                  >
+                    {item.label}
+                    <ChevronDown className="h-3 w-3 transition-transform group-hover:rotate-180" />
+                    {active ? (
+                      <motion.span
+                        layoutId="nav-active-underline"
+                        transition={{ type: 'spring', stiffness: 420, damping: 34 }}
+                        aria-hidden="true"
+                        className="absolute inset-x-0 -bottom-[20px] h-[2px] bg-[#1B4332]"
+                      />
+                    ) : (
+                      <span
+                        aria-hidden="true"
+                        className="absolute inset-x-0 -bottom-[20px] h-[2px] origin-left scale-x-0 bg-[#C89446] transition-transform duration-200 ease-out group-hover:scale-x-100"
+                      />
+                    )}
+                  </Link>
+
+                  {/* Dropdown */}
+                  <div className="invisible absolute left-1/2 top-full z-50 w-64 -translate-x-1/2 pt-3 opacity-0 transition-[opacity,visibility] duration-150 group-hover:visible group-hover:opacity-100">
+                    <div className="rounded-lg border border-[#E5E3DB] bg-white p-2 shadow-lg">
+                      {item.children.map((child) => (
+                        <div key={child.label}>
+                          {hasChildren(child) ? (
+                            <div className="px-3 pt-2.5 pb-1 text-[11px] font-semibold uppercase tracking-wide text-[#9CA39C]">
+                              {child.label}
+                            </div>
+                          ) : (
+                            <Link
+                              href={child.href}
+                              className="block rounded-md px-3 py-2 text-sm text-[#161B18] hover:bg-[#F2F1EC]"
+                            >
+                              {child.label}
+                            </Link>
+                          )}
+                          {hasChildren(child) &&
+                            child.children.map((grandchild) => (
+                              <Link
+                                key={grandchild.label}
+                                href={(grandchild as MenuLeaf).href}
+                                className="block rounded-md px-3 py-2 pl-5 text-sm text-[#161B18] hover:bg-[#F2F1EC]"
+                              >
+                                {grandchild.label}
+                              </Link>
+                            ))}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              );
+            }
+
             return (
               <Link
                 key={item.href}
@@ -131,16 +209,58 @@ export default function Nav() {
             className="border-t border-[#E5E3DB] bg-white px-4 py-4 shadow-md md:hidden"
           >
             <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
-              {SITE.menu.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  onClick={() => setMobileOpen(false)}
-                  className="rounded-md px-3 py-2.5 text-sm font-medium text-[#161B18] hover:bg-[#F2F1EC]"
-                >
-                  {item.label}
-                </Link>
-              ))}
+              {(SITE.menu as unknown as MenuNode[]).map((item) =>
+                hasChildren(item) ? (
+                  <div key={item.label} className="py-1">
+                    <Link
+                      href={item.href ?? '#'}
+                      onClick={() => setMobileOpen(false)}
+                      className="block rounded-md px-3 py-2.5 text-sm font-semibold text-[#161B18] hover:bg-[#F2F1EC]"
+                    >
+                      {item.label}
+                    </Link>
+                    <div className="ml-2 flex flex-col gap-0.5 border-l border-[#ECEAE3] pl-3">
+                      {item.children.map((child) =>
+                        hasChildren(child) ? (
+                          <div key={child.label}>
+                            <div className="px-3 pt-2 pb-0.5 text-[11px] font-semibold uppercase tracking-wide text-[#9CA39C]">
+                              {child.label}
+                            </div>
+                            {child.children.map((grandchild) => (
+                              <Link
+                                key={grandchild.label}
+                                href={(grandchild as MenuLeaf).href}
+                                onClick={() => setMobileOpen(false)}
+                                className="block rounded-md px-3 py-2 pl-5 text-sm text-[#525C55] hover:bg-[#F2F1EC]"
+                              >
+                                {grandchild.label}
+                              </Link>
+                            ))}
+                          </div>
+                        ) : (
+                          <Link
+                            key={child.href}
+                            href={child.href}
+                            onClick={() => setMobileOpen(false)}
+                            className="block rounded-md px-3 py-2 text-sm text-[#525C55] hover:bg-[#F2F1EC]"
+                          >
+                            {child.label}
+                          </Link>
+                        )
+                      )}
+                    </div>
+                  </div>
+                ) : (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setMobileOpen(false)}
+                    className="rounded-md px-3 py-2.5 text-sm font-medium text-[#161B18] hover:bg-[#F2F1EC]"
+                  >
+                    {item.label}
+                  </Link>
+                )
+              )}
               <div className="my-2 border-t border-[#ECEAE3]" />
               <Link
                 href="/faq/"

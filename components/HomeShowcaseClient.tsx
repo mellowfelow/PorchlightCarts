@@ -3,8 +3,8 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { motion, useReducedMotion, AnimatePresence } from 'motion/react';
-import { ArrowRight, MessageCircle, Phone } from 'lucide-react';
-import { getAllProducts, getBrands } from '@/lib/catalog';
+import { ArrowRight, Fuel, MessageCircle, Phone, RotateCcw, ShieldCheck, Sparkles, Wrench, Zap } from 'lucide-react';
+import { getAllProducts, getBrands, getProductsByCategoryUrl } from '@/lib/catalog';
 import { BLOG_POSTS } from '@/lib/blog';
 import { STORE_FAQS } from '@/lib/faqs';
 import { SITE } from '@/lib/site';
@@ -15,6 +15,15 @@ import FaqAccordion from './FaqAccordion';
 
 const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
+const CATEGORY_CARDS = [
+  { label: 'New Golf Carts', href: '/golf-carts/', icon: Sparkles },
+  { label: 'Used Golf Carts', href: '/golf-carts/used/', icon: RotateCcw },
+  { label: 'Street-Legal (LSV)', href: '/golf-carts/street-legal/', icon: ShieldCheck },
+  { label: 'Utility', href: '/golf-carts/utility/', icon: Wrench },
+  { label: 'Electric', href: '/golf-carts/electric/', icon: Zap },
+  { label: 'Gas', href: '/golf-carts/gas/', icon: Fuel },
+];
+
 export default function HomeShowcaseClient() {
   const prefersReducedMotion = useReducedMotion();
   const products = useMemo(() => getAllProducts(), []);
@@ -23,10 +32,63 @@ export default function HomeShowcaseClient() {
 
   const featured = products.slice(0, visibleCount);
   const marqueeBrands = useMemo(() => [...brands, ...brands], [brands]);
+  const categoryCounts = useMemo(
+    () => CATEGORY_CARDS.map((c) => getProductsByCategoryUrl(c.href).length),
+    []
+  );
 
   return (
     <>
       <HeroVideoShowcase />
+
+      <section className="bg-white">
+        <div className="mx-auto max-w-[1280px] px-4 py-14 sm:px-6 lg:py-16">
+          <motion.div
+            initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.25 }}
+            transition={{ duration: 0.45, ease: EASE_OUT_EXPO }}
+          >
+            <p className="text-xs font-semibold text-[#1B4332]">Shop By Category</p>
+            <h2 className="font-display text-balance mt-1.5 text-3xl font-semibold tracking-tight text-[#161B18] sm:text-4xl">
+              Find Your Cart
+            </h2>
+          </motion.div>
+
+          <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:gap-5">
+            {CATEGORY_CARDS.map((category, i) => {
+              const Icon = category.icon;
+              const count = categoryCounts[i];
+              return (
+                <motion.div
+                  key={category.href}
+                  initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.25 }}
+                  transition={{ duration: 0.4, ease: EASE_OUT_EXPO, delay: i * 0.05 }}
+                >
+                  <Link
+                    href={category.href}
+                    className="group flex h-full flex-col items-start gap-3 rounded-xl border border-[#E5E3DB] bg-[#FAFAF7] p-5 transition-colors hover:border-[#1B4332]/30 hover:bg-white"
+                  >
+                    <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-[#1B4332]/10 text-[#1B4332]">
+                      <Icon className="h-5 w-5" />
+                    </span>
+                    <span className="font-display text-base font-semibold tracking-tight text-[#161B18] group-hover:text-[#1B4332]">
+                      {category.label}
+                    </span>
+                    {count > 0 && (
+                      <span className="text-xs text-[#767F77]">
+                        {count} model{count === 1 ? '' : 's'}
+                      </span>
+                    )}
+                  </Link>
+                </motion.div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
 
       <section className="bg-[#FAFAF7]">
         <div className="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 lg:py-20">
