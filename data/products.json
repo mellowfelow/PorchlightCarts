@@ -1263,7 +1263,7 @@
    "research_price_usd": 4595,
    "research_range_usd": "$4,495–$9,990 (gas EFI, by year/condition)",
    "currency": "USD",
-   "status": "needs-your-price",
+   "status": "researched-maker-price",
    "research_price_type": "Market reference — live PowerSports.com listing (2022 Tempo Gas EFI)",
    "source_url": "https://www.powersports.com/Vehicle/2022-Club+Car-Tempo-b8c85743-9229-4101-8b25-7e8c6a2f26de"
   },
@@ -1295,7 +1295,7 @@
    "research_price_usd": 6199,
    "research_range_usd": "$5,098–$6,199",
    "currency": "USD",
-   "status": "needs-your-price",
+   "status": "researched-maker-price",
    "research_price_type": "Market reference — live Autotrader listings (2019 E-Z-GO TXT)",
    "source_url": "https://motorcycles.autotrader.com/motorcycles-for-sale/2019-e_z_go-txt-for-sale"
   },
@@ -1327,7 +1327,7 @@
    "research_price_usd": 4499,
    "research_range_usd": "$3,999–$4,699 (personal/fleet gas EFI)",
    "currency": "USD",
-   "status": "needs-your-price",
+   "status": "researched-maker-price",
    "research_price_type": "Market reference — live PowerSports.com listing (2021 Drive2 PTV Gas EFI)",
    "source_url": "https://www.powersports.com/vehicle/2021-yamaha-drive+2+-+ptv-219aece7-88db-4da9-972c-2fac0486caa0"
   },
@@ -1359,7 +1359,7 @@
    "research_price_usd": 5300,
    "research_range_usd": "$3,200–$7,375",
    "currency": "USD",
-   "status": "needs-your-price",
+   "status": "researched-maker-price",
    "research_price_type": "Market reference — live Boom & Bucket listing (2021 Precedent Electric)",
    "source_url": "https://www.boomandbucket.com/for-sale/2021-club-car-precedent-service-trucks/a8938009"
   },
@@ -1391,7 +1391,7 @@
    "research_price_usd": 7650,
    "research_range_usd": "$5,808–$8,785",
    "currency": "USD",
-   "status": "needs-your-price",
+   "status": "researched-maker-price",
    "research_price_type": "Market reference — live Botero Carts listing (2023 i40L LSV)",
    "source_url": "https://boterocarts.com/listing/used-2023-electric-icon-i40l-gallatin-tn-34169/"
   },
@@ -1424,7 +1424,7 @@
    "research_price_usd": 5998,
    "research_range_usd": "$5,998–$11,950",
    "currency": "USD",
-   "status": "needs-your-price",
+   "status": "researched-maker-price",
    "research_price_type": "Market reference — live PowerSports.com listing (2014 GEM e4)",
    "source_url": "https://www.powersports.com/vehicle/2014-gem-e4-316ae374-f23f-4b1c-8bc5-6741318766d2"
   },
@@ -1457,7 +1457,7 @@
    "research_price_usd": 7995,
    "research_range_usd": null,
    "currency": "USD",
-   "status": "needs-your-price",
+   "status": "researched-maker-price",
    "research_price_type": "Market reference — live Winters Recreation listing (this exact unit)",
    "source_url": "https://www.wintersrec.com/product/2022-club-car-onward-electric-golf-cart-midnight-silver-2"
   },
