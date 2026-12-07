@@ -1,0 +1,1171 @@
+[
+ {
+  "id": "club-car-onward-2-passenger-standard-electric",
+  "url": "/golf-carts/club-car/onward-2-passenger-standard-electric/",
+  "brand": "Club Car",
+  "brand_slug": "club-car",
+  "name": "Onward 2 Passenger Standard Electric",
+  "condition": "new",
+  "seats": 2,
+  "power": "electric",
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 10099,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Dealer starting MSRP",
+   "source_url": "https://www.pvgolfcarts.com/Brands/Manufacturer-Models/Model-List/Club-Car/Personal-Onward-2-Passenger"
+  },
+  "categories": [
+   "/brands/club-car/",
+   "/golf-carts/",
+   "/golf-carts/2-seater/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "2027 listing"
+ },
+ {
+  "id": "club-car-onward-4-passenger-standard-lifted-electric",
+  "url": "/golf-carts/club-car/onward-4-passenger-standard-lifted-electric/",
+  "brand": "Club Car",
+  "brand_slug": "club-car",
+  "name": "Onward 4 Passenger Standard Lifted Electric",
+  "condition": "new",
+  "seats": 4,
+  "power": "electric",
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 11699,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Dealer starting MSRP",
+   "source_url": "https://www.pvgolfcarts.com/Brands/Manufacturer-Models/Model-List/Club-Car/Personal-Onward-2-Passenger"
+  },
+  "categories": [
+   "/brands/club-car/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "2027 listing"
+ },
+ {
+  "id": "club-car-onward-6-passenger-standard-gas",
+  "url": "/golf-carts/club-car/onward-6-passenger-standard-gas/",
+  "brand": "Club Car",
+  "brand_slug": "club-car",
+  "name": "Onward 6 Passenger Standard Gas",
+  "condition": "new",
+  "seats": 6,
+  "power": "gas",
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 15799,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Dealer starting MSRP",
+   "source_url": "https://www.midwestgolfandturf.com/Brands/Manufacturer-Models/Model-List/Club-Car"
+  },
+  "categories": [
+   "/brands/club-car/",
+   "/golf-carts/",
+   "/golf-carts/6-seater/",
+   "/golf-carts/gas/"
+  ],
+  "images": [],
+  "internal_note": "2027 listing"
+ },
+ {
+  "id": "club-car-onward-4-forward-lsv-standard-hp-lithium",
+  "url": "/golf-carts/club-car/onward-4-forward-lsv-standard-hp-lithium/",
+  "brand": "Club Car",
+  "brand_slug": "club-car",
+  "name": "Onward 4 Forward LSV Standard HP Lithium",
+  "condition": "new",
+  "seats": 4,
+  "power": "electric-lithium",
+  "use": null,
+  "street_legal_lsv": true,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 14999,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Dealer starting MSRP",
+   "source_url": "https://www.clearcreekcarts.com/Brands/Manufacturer-Models/Model-List/Club-Car?ModuleGuid=ef5e21b2-c6c0-450d-9d10-5c419a586098"
+  },
+  "categories": [
+   "/brands/club-car/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/",
+   "/golf-carts/electric/",
+   "/golf-carts/street-legal/"
+  ],
+  "images": [],
+  "internal_note": "Dealer pages conflict on some trims"
+ },
+ {
+  "id": "e-z-go-2027-rxv-2",
+  "url": "/golf-carts/ezgo/2027-rxv-2/",
+  "brand": "E-Z-GO",
+  "brand_slug": "ezgo",
+  "name": "2027 RXV 2",
+  "condition": "new",
+  "seats": 2,
+  "power": null,
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 9274,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer starting price",
+   "source_url": "https://ezgo.txtsv.com/personal/models/compare"
+  },
+  "categories": [
+   "/brands/ezgo/",
+   "/golf-carts/",
+   "/golf-carts/2-seater/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "e-z-go-2027-rxv-4",
+  "url": "/golf-carts/ezgo/2027-rxv-4/",
+  "brand": "E-Z-GO",
+  "brand_slug": "ezgo",
+  "name": "2027 RXV 4",
+  "condition": "new",
+  "seats": 4,
+  "power": null,
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 10349,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Manufacturer starting price",
+   "source_url": "https://ezgo.txtsv.com/personal/models/compare"
+  },
+  "categories": [
+   "/brands/ezgo/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/"
+  ],
+  "images": [],
+  "internal_note": "Another page on same site shows 10594 for RXV 4 Valor"
+ },
+ {
+  "id": "e-z-go-2027-liberty-4",
+  "url": "/golf-carts/ezgo/2027-liberty-4/",
+  "brand": "E-Z-GO",
+  "brand_slug": "ezgo",
+  "name": "2027 Liberty 4",
+  "condition": "new",
+  "seats": 4,
+  "power": null,
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 11999,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer starting price",
+   "source_url": "https://ezgo.txtsv.com/personal/models/compare"
+  },
+  "categories": [
+   "/brands/ezgo/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/"
+  ],
+  "images": [],
+  "internal_note": "LSV version reported at 15999"
+ },
+ {
+  "id": "e-z-go-2027-liberty-4f",
+  "url": "/golf-carts/ezgo/2027-liberty-4f/",
+  "brand": "E-Z-GO",
+  "brand_slug": "ezgo",
+  "name": "2027 Liberty 4F",
+  "condition": "new",
+  "seats": 4,
+  "power": null,
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 13499,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Manufacturer starting price",
+   "source_url": "https://ezgo.txtsv.com/personal/models/compare"
+  },
+  "categories": [
+   "/brands/ezgo/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/"
+  ],
+  "images": [],
+  "internal_note": "Purchase page shows 16699; variant unclear"
+ },
+ {
+  "id": "e-z-go-2027-express-6",
+  "url": "/golf-carts/ezgo/2027-express-6/",
+  "brand": "E-Z-GO",
+  "brand_slug": "ezgo",
+  "name": "2027 Express 6",
+  "condition": "new",
+  "seats": 6,
+  "power": null,
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 12149,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer starting price",
+   "source_url": "https://ezgo.txtsv.com/personal/models/compare"
+  },
+  "categories": [
+   "/brands/ezgo/",
+   "/golf-carts/",
+   "/golf-carts/6-seater/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "yamaha-2027-drive2-ptv-quietech-efi",
+  "url": "/golf-carts/yamaha/2027-drive2-ptv-quietech-efi/",
+  "brand": "Yamaha",
+  "brand_slug": "yamaha",
+  "name": "2027 Drive2 PTV QuieTech EFI",
+  "condition": "new",
+  "seats": null,
+  "power": "gas",
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 9899,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer MSRP",
+   "source_url": "https://yamahagolfcar.com/models/drive-2-ptv-quietech-efi"
+  },
+  "categories": [
+   "/brands/yamaha/",
+   "/golf-carts/",
+   "/golf-carts/gas/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "yamaha-2027-drive2-ptv-powertech-ac",
+  "url": "/golf-carts/yamaha/2027-drive2-ptv-powertech-ac/",
+  "brand": "Yamaha",
+  "brand_slug": "yamaha",
+  "name": "2027 Drive2 PTV PowerTech AC",
+  "condition": "new",
+  "seats": null,
+  "power": "electric-agm",
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 10549,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer MSRP",
+   "source_url": "https://yamahagolfcar.com/models/drive-2-ptv-powertech-ac"
+  },
+  "categories": [
+   "/brands/yamaha/",
+   "/golf-carts/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "yamaha-2027-drive2-ptv-powertech-li",
+  "url": "/golf-carts/yamaha/2027-drive2-ptv-powertech-li/",
+  "brand": "Yamaha",
+  "brand_slug": "yamaha",
+  "name": "2027 Drive2 PTV PowerTech Li",
+  "condition": "new",
+  "seats": null,
+  "power": "electric-lithium",
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 14020,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Manufacturer MSRP",
+   "source_url": "https://yamahagolfcar.com/models/drive-2-ptv-powertech-li"
+  },
+  "categories": [
+   "/brands/yamaha/",
+   "/golf-carts/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "Homepage shows a conflicting 10549"
+ },
+ {
+  "id": "denago-nomad-nomad-xl",
+  "url": "/golf-carts/denago/nomad-nomad-xl/",
+  "brand": "Denago",
+  "brand_slug": "denago",
+  "name": "Nomad / Nomad XL",
+  "condition": "new",
+  "seats": null,
+  "power": "electric",
+  "use": null,
+  "street_legal_lsv": true,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 9995,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Starting price (site ownership unverified)",
+   "source_url": "https://denagonev.com/"
+  },
+  "categories": [
+   "/brands/denago/",
+   "/golf-carts/",
+   "/golf-carts/electric/",
+   "/golf-carts/street-legal/"
+  ],
+  "images": [],
+  "internal_note": "Check recall 26V-381"
+ },
+ {
+  "id": "denago-rover-xl",
+  "url": "/golf-carts/denago/rover-xl/",
+  "brand": "Denago",
+  "brand_slug": "denago",
+  "name": "Rover XL",
+  "condition": "new",
+  "seats": null,
+  "power": "electric",
+  "use": null,
+  "street_legal_lsv": true,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 10995,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Starting price (site ownership unverified)",
+   "source_url": "https://denagonev.com/"
+  },
+  "categories": [
+   "/brands/denago/",
+   "/golf-carts/",
+   "/golf-carts/electric/",
+   "/golf-carts/street-legal/"
+  ],
+  "images": [],
+  "internal_note": "Check recall 26V-381"
+ },
+ {
+  "id": "denago-city",
+  "url": "/golf-carts/denago/city/",
+  "brand": "Denago",
+  "brand_slug": "denago",
+  "name": "City",
+  "condition": "new",
+  "seats": null,
+  "power": "electric",
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 16500,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Starting price (site ownership unverified)",
+   "source_url": "https://denagonev.com/"
+  },
+  "categories": [
+   "/brands/denago/",
+   "/golf-carts/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "evolution-d5-ranger-4",
+  "url": "/golf-carts/evolution/d5-ranger-4/",
+  "brand": "Evolution",
+  "brand_slug": "evolution",
+  "name": "D5 Ranger 4",
+  "condition": "new",
+  "seats": 4,
+  "power": "electric",
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": null,
+   "research_range_usd": [
+    8700,
+    10700
+   ],
+   "currency": "USD",
+   "status": "needs-your-price",
+   "research_price_type": "Third-party approximate",
+   "source_url": "https://golfersgist.com/evolution-golf-cart-reviews/"
+  },
+  "categories": [
+   "/brands/evolution/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "Sources conflict; confirm LSV status"
+ },
+ {
+  "id": "evolution-d-max-series",
+  "url": "/golf-carts/evolution/d-max-series/",
+  "brand": "Evolution",
+  "brand_slug": "evolution",
+  "name": "D-Max series",
+  "condition": "new",
+  "seats": null,
+  "power": "electric",
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": null,
+   "research_range_usd": [
+    13595,
+    17595
+   ],
+   "currency": "USD",
+   "status": "needs-your-price",
+   "research_price_type": "Third-party reported MSRP",
+   "source_url": "https://thecartfinder.com/2026/03/01/thinking-about-an-evolution-golf-cart-read-this-first/"
+  },
+  "categories": [
+   "/brands/evolution/",
+   "/golf-carts/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "Sources conflict"
+ },
+ {
+  "id": "kandi-kruiser-4pro-fwd",
+  "url": "/golf-carts/kandi/kruiser-4pro-fwd/",
+  "brand": "Kandi",
+  "brand_slug": "kandi",
+  "name": "Kruiser 4Pro Fwd",
+  "condition": "new",
+  "seats": 4,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 10999,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer starting MSRP",
+   "source_url": "https://www.kandiamerica.com/vehicles"
+  },
+  "categories": [
+   "/brands/kandi/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/"
+  ],
+  "images": [],
+  "internal_note": "Model year not stated"
+ },
+ {
+  "id": "kandi-kruiser-6pro",
+  "url": "/golf-carts/kandi/kruiser-6pro/",
+  "brand": "Kandi",
+  "brand_slug": "kandi",
+  "name": "Kruiser 6Pro",
+  "condition": "new",
+  "seats": 6,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 13999,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer starting MSRP",
+   "source_url": "https://www.kandiamerica.com/vehicles"
+  },
+  "categories": [
+   "/brands/kandi/",
+   "/golf-carts/",
+   "/golf-carts/6-seater/"
+  ],
+  "images": [],
+  "internal_note": "Model year not stated"
+ },
+ {
+  "id": "kandi-innovator-e10k",
+  "url": "/golf-carts/kandi/innovator-e10k/",
+  "brand": "Kandi",
+  "brand_slug": "kandi",
+  "name": "Innovator e10k",
+  "condition": "new",
+  "seats": null,
+  "power": "electric",
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 15999,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer starting MSRP",
+   "source_url": "https://www.kandiamerica.com/vehicles"
+  },
+  "categories": [
+   "/brands/kandi/",
+   "/golf-carts/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "Model year not stated"
+ },
+ {
+  "id": "icon-i40",
+  "url": "/golf-carts/icon/i40/",
+  "brand": "ICON",
+  "brand_slug": "icon",
+  "name": "i40",
+  "condition": "new",
+  "seats": 4,
+  "power": "electric",
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": null,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "needs-your-price",
+   "research_price_type": "Not confirmed",
+   "source_url": "https://nicksgolfcarts.com/icon-i40-golf-cart/"
+  },
+  "categories": [
+   "/brands/icon/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "Guides report differing prices by trim; open Customs case"
+ },
+ {
+  "id": "icon-i60lx",
+  "url": "/golf-carts/icon/i60lx/",
+  "brand": "ICON",
+  "brand_slug": "icon",
+  "name": "i60LX",
+  "condition": "new",
+  "seats": 6,
+  "power": "electric",
+  "use": "personal",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 13795,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Dealer listing (exact page not confirmed)",
+   "source_url": "https://midfloridacarts.com/product-category/icon/"
+  },
+  "categories": [
+   "/brands/icon/",
+   "/golf-carts/",
+   "/golf-carts/6-seater/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "Verify; open Customs case"
+ },
+ {
+  "id": "bintelli-2027-beyond-4-seater",
+  "url": "/golf-carts/bintelli/2027-beyond-4-seater/",
+  "brand": "Bintelli",
+  "brand_slug": "bintelli",
+  "name": "2027 Beyond 4 Seater",
+  "condition": "new",
+  "seats": 4,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": true,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 13495,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Brand golf cart site",
+   "source_url": "https://www.bintelligolfcarts.com/golf-carts/bintelli-2027-beyond-black-4-seater/"
+  },
+  "categories": [
+   "/brands/bintelli/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/",
+   "/golf-carts/street-legal/"
+  ],
+  "images": [],
+  "internal_note": "Before tag/title/doc fees"
+ },
+ {
+  "id": "bintelli-2027-nexus-gen2-4-seater",
+  "url": "/golf-carts/bintelli/2027-nexus-gen2-4-seater/",
+  "brand": "Bintelli",
+  "brand_slug": "bintelli",
+  "name": "2027 Nexus Gen2 4 Seater",
+  "condition": "new",
+  "seats": 4,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 16995,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Brand golf cart site",
+   "source_url": "https://www.bintelligolfcarts.com/nexus/"
+  },
+  "categories": [
+   "/brands/bintelli/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "bintelli-2027-nexus-gen2-6-seater",
+  "url": "/golf-carts/bintelli/2027-nexus-gen2-6-seater/",
+  "brand": "Bintelli",
+  "brand_slug": "bintelli",
+  "name": "2027 Nexus Gen2 6 Seater",
+  "condition": "new",
+  "seats": 6,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 17995,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Brand golf cart site",
+   "source_url": "https://www.bintelligolfcarts.com/nexus/"
+  },
+  "categories": [
+   "/brands/bintelli/",
+   "/golf-carts/",
+   "/golf-carts/6-seater/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "dach-falcon-2-2",
+  "url": "/golf-carts/dach/falcon-2-2/",
+  "brand": "DACH",
+  "brand_slug": "dach",
+  "name": "Falcon 2+2",
+  "condition": "new",
+  "seats": 4,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 9995,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Third-party guide approximate",
+   "source_url": "https://thecartfinder.com/blog/dach-golf-carts-buyers-guide"
+  },
+  "categories": [
+   "/brands/dach/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "dach-apollo",
+  "url": "/golf-carts/dach/apollo/",
+  "brand": "DACH",
+  "brand_slug": "dach",
+  "name": "Apollo",
+  "condition": "new",
+  "seats": null,
+  "power": "electric-lithium",
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 12995,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Third-party guide approximate",
+   "source_url": "https://thecartfinder.com/blog/dach-golf-carts-buyers-guide"
+  },
+  "categories": [
+   "/brands/dach/",
+   "/golf-carts/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "Apollo 4+2 reported at 14580"
+ },
+ {
+  "id": "epic-e40fx",
+  "url": "/golf-carts/epic/e40fx/",
+  "brand": "Epic",
+  "brand_slug": "epic",
+  "name": "E40FX",
+  "condition": "new",
+  "seats": 4,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 13995,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Dealer listing (exact page not confirmed)",
+   "source_url": "https://golfcartresource.com/golf-carts-for-sale/make/epic-carts/"
+  },
+  "categories": [
+   "/brands/epic/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/"
+  ],
+  "images": [],
+  "internal_note": "Guide estimates 12995"
+ },
+ {
+  "id": "epic-e60fx",
+  "url": "/golf-carts/epic/e60fx/",
+  "brand": "Epic",
+  "brand_slug": "epic",
+  "name": "E60FX",
+  "condition": "new",
+  "seats": 6,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 15999,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Dealer listing (exact page not confirmed)",
+   "source_url": "https://golfcartresource.com/golf-carts-for-sale/make/epic-carts/"
+  },
+  "categories": [
+   "/brands/epic/",
+   "/golf-carts/",
+   "/golf-carts/6-seater/"
+  ],
+  "images": [],
+  "internal_note": "Some dealers 15995"
+ },
+ {
+  "id": "madjax-xseries",
+  "url": "/golf-carts/madjax/xseries/",
+  "brand": "MadJax",
+  "brand_slug": "madjax",
+  "name": "XSeries",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 12495,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer starting price",
+   "source_url": "https://madjax.com/xseries/"
+  },
+  "categories": [
+   "/brands/madjax/",
+   "/golf-carts/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "madjax-ascent",
+  "url": "/golf-carts/madjax/ascent/",
+  "brand": "MadJax",
+  "brand_slug": "madjax",
+  "name": "Ascent",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": null,
+   "research_range_usd": [
+    12995,
+    14995
+   ],
+   "currency": "USD",
+   "status": "needs-your-price",
+   "research_price_type": "Dealer listings",
+   "source_url": "https://golfcartresource.com/golf-carts-for-sale/listing/2026-madjax-xseries-2/"
+  },
+  "categories": [
+   "/brands/madjax/",
+   "/golf-carts/"
+  ],
+  "images": [],
+  "internal_note": "Exact pages per price not confirmed"
+ },
+ {
+  "id": "cushman-shuttle-2-2-elite-lithium",
+  "url": "/golf-carts/cushman/shuttle-2-2-elite-lithium/",
+  "brand": "Cushman",
+  "brand_slug": "cushman",
+  "name": "Shuttle 2+2 ELiTE Lithium",
+  "condition": "new",
+  "seats": 4,
+  "power": "electric-lithium",
+  "use": "commercial-shuttle",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 12619,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Manufacturer base MSRP",
+   "source_url": "https://cushman.txtsv.com/commercial/vehicles/personnel-transport/shuttle-22"
+  },
+  "categories": [
+   "/brands/cushman/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "cushman-hauler-800",
+  "url": "/golf-carts/cushman/hauler-800/",
+  "brand": "Cushman",
+  "brand_slug": "cushman",
+  "name": "Hauler 800",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": "utility",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 11499,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Manufacturer starting MSRP (exact page not confirmed)",
+   "source_url": "https://cushman.txtsv.com/"
+  },
+  "categories": [
+   "/brands/cushman/",
+   "/golf-carts/",
+   "/golf-carts/utility/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "cushman-hauler-800x",
+  "url": "/golf-carts/cushman/hauler-800x/",
+  "brand": "Cushman",
+  "brand_slug": "cushman",
+  "name": "Hauler 800X",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": "utility",
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 11829,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Manufacturer starting MSRP (exact page not confirmed)",
+   "source_url": "https://cushman.txtsv.com/"
+  },
+  "categories": [
+   "/brands/cushman/",
+   "/golf-carts/",
+   "/golf-carts/utility/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "gem-e2",
+  "url": "/golf-carts/gem/e2/",
+  "brand": "GEM",
+  "brand_slug": "gem",
+  "name": "e2",
+  "condition": "new",
+  "seats": 2,
+  "power": "electric",
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": null,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "needs-your-price",
+   "research_price_type": "Not confirmed",
+   "source_url": null
+  },
+  "categories": [
+   "/brands/gem/",
+   "/golf-carts/",
+   "/golf-carts/2-seater/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "No current price found"
+ },
+ {
+  "id": "gem-e4",
+  "url": "/golf-carts/gem/e4/",
+  "brand": "GEM",
+  "brand_slug": "gem",
+  "name": "e4",
+  "condition": "new",
+  "seats": 4,
+  "power": "electric",
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": null,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "needs-your-price",
+   "research_price_type": "Not confirmed",
+   "source_url": null
+  },
+  "categories": [
+   "/brands/gem/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": "No current price found"
+ },
+ {
+  "id": "gem-e6",
+  "url": "/golf-carts/gem/e6/",
+  "brand": "GEM",
+  "brand_slug": "gem",
+  "name": "e6",
+  "condition": "new",
+  "seats": 6,
+  "power": "electric",
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 24990,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Dealer listing",
+   "source_url": "https://www.adrenalinpwr.com/NEW-Inventory-2026-GEM-Utility-Vehicle-e6-Adrenalin-Powersports-18338198"
+  },
+  "categories": [
+   "/brands/gem/",
+   "/golf-carts/",
+   "/golf-carts/6-seater/",
+   "/golf-carts/electric/"
+  ],
+  "images": [],
+  "internal_note": null
+ },
+ {
+  "id": "tomberlin-e-merge-e2",
+  "url": "/golf-carts/tomberlin/e-merge-e2/",
+  "brand": "Tomberlin",
+  "brand_slug": "tomberlin",
+  "name": "E-Merge E2",
+  "condition": "new",
+  "seats": 2,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": null,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "needs-your-price",
+   "research_price_type": "Not confirmed",
+   "source_url": "https://golfcartmsrp.com/tomberlin-msrp"
+  },
+  "categories": [
+   "/brands/tomberlin/",
+   "/golf-carts/",
+   "/golf-carts/2-seater/"
+  ],
+  "images": [],
+  "internal_note": "Sources conflict: aggregator 13000-20000 for E-Merge range; a dealer cites upper 20s to low 30s thousands"
+ },
+ {
+  "id": "tomberlin-e-merge-e4",
+  "url": "/golf-carts/tomberlin/e-merge-e4/",
+  "brand": "Tomberlin",
+  "brand_slug": "tomberlin",
+  "name": "E-Merge E4",
+  "condition": "new",
+  "seats": 4,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": null,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "needs-your-price",
+   "research_price_type": "Not confirmed",
+   "source_url": "https://golfcartmsrp.com/tomberlin-msrp"
+  },
+  "categories": [
+   "/brands/tomberlin/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/"
+  ],
+  "images": [],
+  "internal_note": "Sources conflict"
+ },
+ {
+  "id": "star-ev-capella-2-2",
+  "url": "/golf-carts/star-ev/capella-2-2/",
+  "brand": "Star EV",
+  "brand_slug": "star-ev",
+  "name": "Capella 2+2",
+  "condition": "new",
+  "seats": 4,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 10250,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Dealer listing",
+   "source_url": "https://www.thegolfcartcompany.com/NEW-Inventory-2026-Star-EV-Golf-Cart-Capella-2-2-four-corners-18611347"
+  },
+  "categories": [
+   "/brands/star-ev/",
+   "/golf-carts/",
+   "/golf-carts/4-seater/"
+  ],
+  "images": [],
+  "internal_note": "Prices vary widely"
+ },
+ {
+  "id": "star-ev-sirius",
+  "url": "/golf-carts/star-ev/sirius/",
+  "brand": "Star EV",
+  "brand_slug": "star-ev",
+  "name": "Sirius",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 10999,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "confirm-with-your-price-sheet",
+   "research_price_type": "Dealer listing (exact page not confirmed)",
+   "source_url": "https://diamondgolfcars.com/inventory-brand/starev/"
+  },
+  "categories": [
+   "/brands/star-ev/",
+   "/golf-carts/"
+  ],
+  "images": [],
+  "internal_note": "Other dealer shows 14499 street legal"
+ }
+]

@@ -1,0 +1,42 @@
+brand,product,seats,power,category,your_price_usd,price_usd,price_type,source_url,note
+Club Car,Onward 2 Passenger Standard Electric,2,Electric,Personal,,10099,Dealer starting MSRP,https://www.pvgolfcarts.com/Brands/Manufacturer-Models/Model-List/Club-Car/Personal-Onward-2-Passenger,2027 listing
+Club Car,Onward 4 Passenger Standard Lifted Electric,4,Electric,Personal,,11699,Dealer starting MSRP,https://www.pvgolfcarts.com/Brands/Manufacturer-Models/Model-List/Club-Car/Personal-Onward-2-Passenger,2027 listing
+Club Car,Onward 6 Passenger Standard Gas,6,Gas,Personal,,15799,Dealer starting MSRP,https://www.midwestgolfandturf.com/Brands/Manufacturer-Models/Model-List/Club-Car,2027 listing
+Club Car,Onward 4 Forward LSV Standard HP Lithium,4,Lithium,Street-Legal,,14999,Dealer starting MSRP,https://www.clearcreekcarts.com/Brands/Manufacturer-Models/Model-List/Club-Car?ModuleGuid=ef5e21b2-c6c0-450d-9d10-5c419a586098,Dealer pages conflict on some trims
+E-Z-GO,2027 RXV 2,2,Verify,Personal,,9274,Manufacturer starting price,https://ezgo.txtsv.com/personal/models/compare,
+E-Z-GO,2027 RXV 4,4,Verify,Personal,,10349,Manufacturer starting price,https://ezgo.txtsv.com/personal/models/compare,Another page on same site shows 10594 for RXV 4 Valor
+E-Z-GO,2027 Liberty 4,4,Verify,Personal,,11999,Manufacturer starting price,https://ezgo.txtsv.com/personal/models/compare,LSV version reported at 15999
+E-Z-GO,2027 Liberty 4F,4,Verify,Personal,,13499,Manufacturer starting price,https://ezgo.txtsv.com/personal/models/compare,Purchase page shows 16699; variant unclear
+E-Z-GO,2027 Express 6,6,Verify,Personal,,12149,Manufacturer starting price,https://ezgo.txtsv.com/personal/models/compare,
+Yamaha,2027 Drive2 PTV QuieTech EFI,Verify,Gas,Personal,,9899,Manufacturer MSRP,https://yamahagolfcar.com/models/drive-2-ptv-quietech-efi,
+Yamaha,2027 Drive2 PTV PowerTech AC,Verify,Electric AGM,Personal,,10549,Manufacturer MSRP,https://yamahagolfcar.com/models/drive-2-ptv-powertech-ac,
+Yamaha,2027 Drive2 PTV PowerTech Li,Verify,Lithium,Personal,,14020,Manufacturer MSRP,https://yamahagolfcar.com/models/drive-2-ptv-powertech-li,Homepage shows a conflicting 10549
+Denago,Nomad / Nomad XL,Verify,Electric,Verify,,9995,Starting price (site ownership unverified),https://denagonev.com/,Check recall 26V-381
+Denago,Rover XL,Verify,Electric,Verify,,10995,Starting price (site ownership unverified),https://denagonev.com/,Check recall 26V-381
+Denago,City,Verify,Electric,Verify,,16500,Starting price (site ownership unverified),https://denagonev.com/,
+Evolution,D5 Ranger 4,4,Electric,Verify,,8700-10700,Third-party approximate,https://golfersgist.com/evolution-golf-cart-reviews/,Sources conflict; confirm LSV status
+Evolution,D-Max series,Verify,Electric,Verify,,13595-17595,Third-party reported MSRP,https://thecartfinder.com/2026/03/01/thinking-about-an-evolution-golf-cart-read-this-first/,Sources conflict
+Kandi,Kruiser 4Pro Fwd,4,Verify,Verify,,10999,Manufacturer starting MSRP,https://www.kandiamerica.com/vehicles,Model year not stated
+Kandi,Kruiser 6Pro,6,Verify,Verify,,13999,Manufacturer starting MSRP,https://www.kandiamerica.com/vehicles,Model year not stated
+Kandi,Innovator e10k,Verify,Electric,Verify,,15999,Manufacturer starting MSRP,https://www.kandiamerica.com/vehicles,Model year not stated
+ICON,i40,4,Electric,Personal,,,Not confirmed,https://nicksgolfcarts.com/icon-i40-golf-cart/,Guides report differing prices by trim; open Customs case
+ICON,i60LX,6,Electric,Personal,,13795,Dealer listing (exact page not confirmed),https://midfloridacarts.com/product-category/icon/,Verify; open Customs case
+Bintelli,2027 Beyond 4 Seater,4,Verify,Street-Legal,,13495,Brand golf cart site,https://www.bintelligolfcarts.com/golf-carts/bintelli-2027-beyond-black-4-seater/,Before tag/title/doc fees
+Bintelli,2027 Nexus Gen2 4 Seater,4,Verify,Verify,,16995,Brand golf cart site,https://www.bintelligolfcarts.com/nexus/,
+Bintelli,2027 Nexus Gen2 6 Seater,6,Verify,Verify,,17995,Brand golf cart site,https://www.bintelligolfcarts.com/nexus/,
+DACH,Falcon 2+2,4,Verify,Verify,,9995,Third-party guide approximate,https://thecartfinder.com/blog/dach-golf-carts-buyers-guide,
+DACH,Apollo,Verify,Lithium,Verify,,12995,Third-party guide approximate,https://thecartfinder.com/blog/dach-golf-carts-buyers-guide,Apollo 4+2 reported at 14580
+Epic,E40FX,4,Verify,Verify,,13995,Dealer listing (exact page not confirmed),https://golfcartresource.com/golf-carts-for-sale/make/epic-carts/,Guide estimates 12995
+Epic,E60FX,6,Verify,Verify,,15999,Dealer listing (exact page not confirmed),https://golfcartresource.com/golf-carts-for-sale/make/epic-carts/,Some dealers 15995
+MadJax,XSeries,Verify,Verify,Verify,,12495,Manufacturer starting price,https://madjax.com/xseries/,
+MadJax,Ascent,Verify,Verify,Verify,,12995-14995,Dealer listings,https://golfcartresource.com/golf-carts-for-sale/listing/2026-madjax-xseries-2/,Exact pages per price not confirmed
+Cushman,Shuttle 2+2 ELiTE Lithium,4,Lithium,Commercial Shuttle,,12619,Manufacturer base MSRP,https://cushman.txtsv.com/commercial/vehicles/personnel-transport/shuttle-22,
+Cushman,Hauler 800,Verify,Verify,Utility,,11499,Manufacturer starting MSRP (exact page not confirmed),https://cushman.txtsv.com/,
+Cushman,Hauler 800X,Verify,Verify,Utility,,11829,Manufacturer starting MSRP (exact page not confirmed),https://cushman.txtsv.com/,
+GEM,e2,2,Electric,Verify,,,Not confirmed,,No current price found
+GEM,e4,4,Electric,Verify,,,Not confirmed,,No current price found
+GEM,e6,6,Electric,Verify,,24990,Dealer listing,https://www.adrenalinpwr.com/NEW-Inventory-2026-GEM-Utility-Vehicle-e6-Adrenalin-Powersports-18338198,
+Tomberlin,E-Merge E2,2,Verify,Verify,,,Not confirmed,https://golfcartmsrp.com/tomberlin-msrp,Sources conflict: aggregator 13000-20000 for E-Merge range; a dealer cites upper 20s to low 30s thousands
+Tomberlin,E-Merge E4,4,Verify,Verify,,,Not confirmed,https://golfcartmsrp.com/tomberlin-msrp,Sources conflict
+Star EV,Capella 2+2,4,Verify,Verify,,10250,Dealer listing,https://www.thegolfcartcompany.com/NEW-Inventory-2026-Star-EV-Golf-Cart-Capella-2-2-four-corners-18611347,Prices vary widely
+Star EV,Sirius,Verify,Verify,Verify,,10999,Dealer listing (exact page not confirmed),https://diamondgolfcars.com/inventory-brand/starev/,Other dealer shows 14499 street legal

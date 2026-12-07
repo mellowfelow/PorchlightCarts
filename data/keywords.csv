@@ -1,0 +1,227 @@
+cluster,url,page_type,intent,keyword,volume,kd,tier,role,refreshed
+Carts for sale,/,Homepage,Transactional,golf carts for sale,49500,26,T2,Primary,yes
+Carts for sale,/,Homepage,Transactional,golf cart for sale,22200,36,T2,Secondary,yes
+Carts for sale,/,Homepage,Transactional,golf cart,90500,29,T2,Secondary,yes
+Carts for sale,/,Homepage,Transactional,cheap golf carts for sale,1300,17,T1,Secondary,yes
+Carts for sale,/,Homepage,Transactional,golf carts for sale nearby,1000,23,T1,Secondary,yes
+Carts for sale,/,Homepage,Transactional,golf carts,27100,57,Above limit,Secondary (above engine KD limit),yes
+Carts for sale,/,Homepage,Transactional,golf cart store,4400,65,Above limit,Secondary (above engine KD limit),yes
+Carts for sale,/,Homepage,Transactional,golf carts near me,8100,62,Above limit,Secondary (above engine KD limit),yes
+Carts for sale,/,Homepage,Transactional,golf cart shop,590,50,T3,Secondary (above engine KD limit),yes
+New carts (shop all new),/golf-carts/,Category,Transactional,new golf carts for sale,2400,25,T1,Primary,yes
+New carts (shop all new),/golf-carts/,Category,Transactional,new golf carts for sale near me,1000,20,T1,Secondary,yes
+New carts (shop all new),/golf-carts/,Category,Transactional,golf cart for sale new,720,12,T1,Secondary,yes
+New carts (shop all new),/golf-carts/,Category,Transactional,new golf cart for sale,480,17,T1,Secondary,yes
+New carts (shop all new),/golf-carts/,Category,Transactional,golf carts new for sale,480,4,T1,Secondary,yes
+2-seaters,/golf-carts/2-seater/,Category,Transactional,2 seater golf cart,880,19,T1,Primary,yes
+2-seaters,/golf-carts/2-seater/,Category,Transactional,2 seater golf cart for sale,390,4,T1,Secondary,yes
+2-seaters,/golf-carts/2-seater/,Category,Transactional,2 passenger golf carts for sale,480,4,T1,Secondary,yes
+2-seaters,/golf-carts/2-seater/,Category,Transactional,2 seat golf cart,480,17,T1,Secondary,no
+Utility carts,/golf-carts/utility/,Category,Transactional,utility golf carts for sale,1300,13,T1,Primary,yes
+Utility carts,/golf-carts/utility/,Category,Transactional,utility golf cart,1300,24,T1,Secondary,yes
+Utility carts,/golf-carts/utility/,Category,Transactional,utility golf carts,1300,40,T2,Secondary,yes
+Utility carts,/golf-carts/utility/,Category,Transactional,utility golf carts for sale near me,480,26,T2,Secondary,yes
+About,/about/,Company,Navigational,golf cart dealer,4400,50,T3,Secondary (above engine KD limit),yes
+About,/about/,Company,Navigational,golf cart dealers,6600,60,Above limit,Secondary (above engine KD limit),yes
+Contact,/contact/,Company,Navigational,golf cart sales near me,9900,39,T2,Primary,yes
+Contact,/contact/,Company,Navigational,golf cart dealers near me,9900,49,T3,Secondary (above engine KD limit),yes
+Contact,/contact/,Company,Navigational,golf cart dealer near me,4400,48,T3,Secondary (above engine KD limit),yes
+Electric carts,/golf-carts/electric/,Category,Transactional,electric golf carts for sale,6600,18,T1,Primary,yes
+Electric carts,/golf-carts/electric/,Category,Transactional,golf carts for sale electric,2400,34,T2,Secondary,yes
+Electric carts,/golf-carts/electric/,Category,Transactional,electric golf cart for sale,1300,33,T2,Secondary,yes
+Electric carts,/golf-carts/electric/,Category,Transactional,lithium golf carts for sale,590,0,T1,Secondary,yes
+Electric carts,/golf-carts/electric/,Category,Transactional,electric golf cart,9900,42,T3,Secondary (above engine KD limit),yes
+Electric carts,/golf-carts/electric/,Category,Transactional,electric golf carts,9900,49,T3,Secondary (above engine KD limit),yes
+Street-legal carts,/golf-carts/street-legal/,Category,Transactional,street legal golf cart,6600,18,T1,Primary,yes
+Street-legal carts,/golf-carts/street-legal/,Category,Transactional,street legal golf carts,5400,15,T1,Secondary,yes
+Street-legal carts,/golf-carts/street-legal/,Category,Transactional,street legal golf carts for sale,1900,11,T1,Secondary,yes
+Street-legal carts,/golf-carts/street-legal/,Category,Transactional,street legal golf carts for sale near me,590,5,T1,Secondary,yes
+Gas carts,/golf-carts/gas/,Category,Transactional,gas golf cart,4400,22,T1,Primary,yes
+Gas carts,/golf-carts/gas/,Category,Transactional,gas golf carts for sale,3600,36,T2,Secondary,yes
+Gas carts,/golf-carts/gas/,Category,Transactional,gas golf carts for sale near me,1900,20,T1,Secondary,yes
+Gas carts,/golf-carts/gas/,Category,Transactional,gas powered golf carts for sale,1300,7,T1,Secondary,yes
+Gas carts,/golf-carts/gas/,Category,Transactional,gas golf cart for sale,1300,5,T1,Secondary,yes
+Gas carts,/golf-carts/gas/,Category,Transactional,gasoline golf carts for sale,480,10,T1,Secondary,yes
+Gas carts,/golf-carts/gas/,Category,Transactional,new gas golf carts for sale,480,20,T1,LSI,yes
+6-seaters,/golf-carts/6-seater/,Category,Transactional,6 seater golf cart,6600,16,T1,Primary,yes
+6-seaters,/golf-carts/6-seater/,Category,Transactional,6 seater golf cart for sale,1600,2,T1,Secondary,yes
+6-seaters,/golf-carts/6-seater/,Category,Transactional,6 passenger golf carts for sale,880,1,T1,Secondary,yes
+6-seaters,/golf-carts/6-seater/,Category,Transactional,6 person golf cart for sale,480,3,T1,Secondary,yes
+6-seaters,/golf-carts/6-seater/,Category,Transactional,6 seat golf cart for sale,480,4,T1,Secondary,yes
+4-seaters,/golf-carts/4-seater/,Category,Transactional,4 seater golf cart,3600,20,T1,Primary,yes
+4-seaters,/golf-carts/4-seater/,Category,Transactional,4 seater golf carts for sale,1300,6,T1,Secondary,yes
+4-seaters,/golf-carts/4-seater/,Category,Transactional,4 passenger golf carts for sale,720,13,T1,Secondary,yes
+4-seaters,/golf-carts/4-seater/,Category,Transactional,4 seater golf cart for sale,720,13,T1,Secondary,yes
+4-seaters,/golf-carts/4-seater/,Category,Transactional,4 seat golf carts for sale,590,13,T1,Secondary,yes
+4-seaters,/golf-carts/4-seater/,Category,Transactional,4 person golf carts for sale,390,5,T1,Secondary,yes
+Used carts,/golf-carts/used/,Category,Transactional,used golf carts for sale,18100,12,T1,Primary,yes
+Used carts,/golf-carts/used/,Category,Transactional,used golf carts,9900,8,T1,Secondary,yes
+Used carts,/golf-carts/used/,Category,Transactional,used golf cart,6600,16,T1,Secondary,yes
+Used carts,/golf-carts/used/,Category,Transactional,used golf carts for sale near me,6600,3,T1,Secondary,yes
+Used carts,/golf-carts/used/,Category,Transactional,used golf cart for sale,2900,18,T1,Secondary,yes
+Used carts,/golf-carts/used/,Category,Transactional,used golf cart for sale near me,2400,25,T1,Secondary,yes
+Used carts,/golf-carts/used/,Category,Transactional,used golf carts near me for sale,1900,15,T1,LSI,yes
+Used carts,/golf-carts/used/,Category,Transactional,used electric golf carts for sale,1000,11,T1,LSI,yes
+Used carts,/golf-carts/used/,Category,Transactional,used gas golf carts for sale,1000,5,T1,LSI,yes
+Used carts,/golf-carts/used/,Category,Transactional,used club car golf carts for sale,880,8,T1,LSI,yes
+Club Car,/brands/club-car/,Brand,Navigational,club car golf cart,14800,28,T2,Primary,yes
+Club Car,/brands/club-car/,Brand,Navigational,club car golf carts,9900,24,T1,Secondary,yes
+Club Car,/brands/club-car/,Brand,Navigational,club car golf carts for sale,5400,21,T1,Secondary,yes
+Club Car,/brands/club-car/,Brand,Navigational,club car golf cart for sale,720,18,T1,Secondary,yes
+Club Car,/brands/club-car/,Brand,Navigational,club car golf carts for sale near me,880,29,T2,Secondary,yes
+E-Z-GO,/brands/ezgo/,Brand,Navigational,ezgo golf cart,12100,25,T1,Primary,yes
+E-Z-GO,/brands/ezgo/,Brand,Navigational,ezgo golf carts,9900,13,T1,Secondary,yes
+E-Z-GO,/brands/ezgo/,Brand,Navigational,ez go golf cart,6600,15,T1,Secondary,yes
+E-Z-GO,/brands/ezgo/,Brand,Navigational,ez go golf carts,4400,23,T1,Secondary,yes
+E-Z-GO,/brands/ezgo/,Brand,Navigational,ez go golf carts for sale,1300,8,T1,Secondary,yes
+E-Z-GO,/brands/ezgo/,Brand,Navigational,ezgo golf cart for sale,880,8,T1,Secondary,yes
+E-Z-GO,/brands/ezgo/,Brand,Navigational,ez go golf carts for sale near me,590,7,T1,LSI,yes
+E-Z-GO,/brands/ezgo/,Brand,Navigational,golf cart ez go,5400,43,T3,Secondary (above engine KD limit),yes
+Yamaha,/brands/yamaha/,Brand,Navigational,yamaha golf cart,8100,26,T2,Primary,yes
+Yamaha,/brands/yamaha/,Brand,Navigational,yamaha golf carts,6600,8,T1,Secondary,yes
+Yamaha,/brands/yamaha/,Brand,Navigational,yamaha golf carts for sale,4400,15,T1,Secondary,yes
+Yamaha,/brands/yamaha/,Brand,Navigational,for sale yamaha golf cart,4400,10,T1,Secondary,yes
+Yamaha,/brands/yamaha/,Brand,Navigational,yamaha golf cart for sale,1300,14,T1,Secondary,yes
+Yamaha,/brands/yamaha/,Brand,Navigational,yamaha gas golf cart for sale,590,11,T1,Secondary,yes
+Yamaha,/brands/yamaha/,Brand,Navigational,yamaha golf carts for sale near me,480,3,T1,LSI,yes
+Denago,/brands/denago/,Brand,Navigational,denago golf carts,9900,8,T1,Primary,yes
+Denago,/brands/denago/,Brand,Navigational,denago golf cart,6600,12,T1,Secondary,yes
+Denago,/brands/denago/,Brand,Navigational,denago golf carts for sale,480,2,T1,Secondary,yes
+Denago,/brands/denago/,Brand,Navigational,denago golf cart reviews,2400,21,T1,Secondary,yes
+Evolution,/brands/evolution/,Brand,Navigational,evolution golf carts,14800,31,T2,Primary,yes
+Evolution,/brands/evolution/,Brand,Navigational,evolution golf cart,4400,3,T1,Secondary,yes
+Evolution,/brands/evolution/,Brand,Navigational,evolution golf carts for sale,1900,24,T1,Secondary,yes
+Evolution,/brands/evolution/,Brand,Navigational,evolution golf cart for sale,720,2,T1,Secondary,yes
+Evolution,/brands/evolution/,Brand,Navigational,evolution golf carts for sale near me,590,26,T2,Secondary,yes
+ICON,/brands/icon/,Brand,Navigational,icon golf carts,6600,35,T2,Primary,yes
+ICON,/brands/icon/,Brand,Navigational,icon golf carts for sale,1600,14,T1,Secondary,yes
+ICON,/brands/icon/,Brand,Navigational,icon golf cart,2900,50,T3,Secondary (above engine KD limit),yes
+Bintelli,/brands/bintelli/,Brand,Navigational,bintelli golf carts,4400,19,T1,Primary,yes
+Bintelli,/brands/bintelli/,Brand,Navigational,bintelli golf cart,2400,31,T2,Secondary,yes
+Bintelli,/brands/bintelli/,Brand,Navigational,bintelli golf carts for sale,480,5,T1,Secondary,yes
+Bintelli,/brands/bintelli/,Brand,Navigational,bintelli golf cart reviews,590,8,T1,Secondary,no
+Kandi,/brands/kandi/,Brand,Navigational,kandi golf cart,3600,16,T1,Primary,yes
+Kandi,/brands/kandi/,Brand,Navigational,kandi golf carts,2900,19,T1,Secondary,yes
+Kandi,/brands/kandi/,Brand,Navigational,kandi golf cart reviews,1000,24,T1,Secondary,yes
+Kandi,/brands/kandi/,Brand,Navigational,kandi kruiser golf cart,260,14,T1,Secondary,yes
+DACH,/brands/dach/,Brand,Navigational,dach golf carts,3600,17,T1,Primary,yes
+DACH,/brands/dach/,Brand,Navigational,dach golf cart,1900,14,T1,Secondary,yes
+DACH,/brands/dach/,Brand,Navigational,dach apollo golf cart,880,15,T1,Secondary,no
+Epic,/brands/epic/,Brand,Navigational,epic golf cart,1900,8,T1,Primary,yes
+Epic,/brands/epic/,Brand,Navigational,epic golf carts for sale,1000,2,T1,Secondary,yes
+Epic,/brands/epic/,Brand,Navigational,epic golf carts,4400,13,T1,Secondary,no
+MadJax,/brands/madjax/,Brand,Navigational,madjax golf cart,1900,12,T1,Primary,yes
+MadJax,/brands/madjax/,Brand,Navigational,madjax golf carts,1000,22,T1,Secondary,no
+MadJax,/brands/madjax/,Brand,Navigational,madjax ascent golf cart,260,9,T1,Secondary,yes
+Cushman,/brands/cushman/,Brand,Navigational,cushman golf cart,1600,14,T1,Primary,yes
+Cushman,/brands/cushman/,Brand,Navigational,cushman golf carts for sale,1000,5,T1,Secondary,yes
+Cushman,/brands/cushman/,Brand,Navigational,cushman golf carts,880,5,T1,Secondary,yes
+GEM,/brands/gem/,Brand,Navigational,gem golf cart,1600,14,T1,Primary,yes
+GEM,/brands/gem/,Brand,Navigational,gem golf carts,880,21,T1,Secondary,yes
+GEM,/brands/gem/,Brand,Navigational,gem golf cart for sale,260,5,T1,Secondary,yes
+Tomberlin,/brands/tomberlin/,Brand,Navigational,tomberlin golf cart,1000,2,T1,Primary,yes
+Tomberlin,/brands/tomberlin/,Brand,Navigational,tomberlin golf carts for sale,480,12,T1,Secondary,yes
+Tomberlin,/brands/tomberlin/,Brand,Navigational,tomberlin golf carts,720,5,T1,Secondary,yes
+Star EV,/brands/star-ev/,Brand,Navigational,star ev golf cart,880,6,T1,Primary,yes
+Star EV,/brands/star-ev/,Brand,Navigational,star ev golf carts,590,7,T1,Secondary,yes
+Star EV,/brands/star-ev/,Brand,Navigational,star ev golf carts for sale,320,5,T1,Secondary,yes
+Accessories hub,/shop/,Category,Commercial,golf cart accessories,12100,37,T2,Primary,yes
+Accessories hub,/shop/,Category,Commercial,golf cart accessories for sale,390,6,T1,Secondary,yes
+Accessories hub,/shop/,Category,Commercial,golf cart accessory,320,30,T2,Secondary,yes
+Accessories hub,/shop/,Category,Commercial,best golf cart accessories,320,16,T1,Secondary,yes
+Accessories hub,/shop/,Category,Commercial,cool golf cart accessories,260,20,T1,Secondary,yes
+Accessories hub,/shop/,Category,Commercial,accessories for golf carts,590,41,T3,Secondary (above engine KD limit),yes
+Accessories hub,/shop/,Category,Commercial,golf cart parts,8100,79,Above limit,Secondary (above engine KD limit),yes
+Accessories hub,/shop/,Category,Commercial,golf cart parts and accessories,880,60,Above limit,Secondary (above engine KD limit),yes
+Accessories hub,/shop/,Category,Commercial,golf carts accessories,480,42,T3,Secondary (above engine KD limit),yes
+Accessories hub,/shop/,Category,Commercial,custom golf cart accessories,260,42,T3,Secondary (above engine KD limit),yes
+Lithium batteries,/shop/batteries/lithium/,Category,Commercial,lithium golf cart batteries,6600,18,T1,Primary,yes
+Lithium batteries,/shop/batteries/lithium/,Category,Commercial,golf cart lithium battery,2900,22,T1,Secondary,yes
+Lithium batteries,/shop/batteries/lithium/,Category,Commercial,golf cart batteries,22200,43,T3,Secondary (above engine KD limit),yes
+Lithium batteries,/shop/batteries/lithium/,Category,Commercial,golf cart battery,6600,41,T3,Secondary (above engine KD limit),yes
+Chargers,/shop/chargers/,Category,Commercial,golf cart battery charger,5400,15,T1,Primary,yes
+Chargers,/shop/chargers/,Category,Commercial,golf cart charger,3600,12,T1,Secondary,yes
+Chargers,/shop/chargers/,Category,Commercial,36 volt golf cart charger,1300,12,T1,Secondary,yes
+Chargers,/shop/chargers/,Category,Commercial,club car golf cart charger,1000,3,T1,Secondary,yes
+Wheels and tires,/shop/wheels-tires/,Category,Commercial,golf cart tires,9900,29,T2,Primary,yes
+Wheels and tires,/shop/wheels-tires/,Category,Commercial,golf cart wheels and tires,4400,20,T1,Secondary,yes
+Wheels and tires,/shop/wheels-tires/,Category,Commercial,golf cart wheels,4400,17,T1,Secondary,yes
+Wheels and tires,/shop/wheels-tires/,Category,Commercial,golf cart rims,4400,21,T1,Secondary,yes
+Lift kits,/shop/lift-kits/,Category,Commercial,golf cart lift kits,4400,11,T1,Primary,yes
+Lift kits,/shop/lift-kits/,Category,Commercial,golf cart lift kit,2900,11,T1,Secondary,yes
+Lift kits,/shop/lift-kits/,Category,Commercial,yamaha golf cart lift kit,880,4,T1,Secondary,yes
+Lift kits,/shop/lift-kits/,Category,Commercial,ezgo golf cart lift kit,590,8,T1,Secondary,no
+Seats,/shop/seats/,Category,Commercial,golf cart seat covers,5400,8,T1,Primary,yes
+Seats,/shop/seats/,Category,Commercial,golf cart rear seat,1900,4,T1,Secondary,yes
+Seats,/shop/seats/,Category,Commercial,yamaha golf cart seat cover,210,2,T1,Secondary,no
+Covers and enclosures,/shop/covers-enclosures/,Category,Commercial,golf cart cover,4400,17,T1,Primary,yes
+Covers and enclosures,/shop/covers-enclosures/,Category,Commercial,golf cart covers,3600,20,T1,Secondary,yes
+Covers and enclosures,/shop/covers-enclosures/,Category,Commercial,golf cart enclosure,720,26,T2,Secondary,yes
+Covers and enclosures,/shop/covers-enclosures/,Category,Commercial,golf cart enclosures,1600,13,T1,Secondary,yes
+Windshields and mirrors,/shop/windshields-mirrors/,Category,Commercial,golf cart windshield,1900,17,T1,Primary,yes
+Windshields and mirrors,/shop/windshields-mirrors/,Category,Commercial,golf cart mirrors,1300,14,T1,Secondary,yes
+Windshields and mirrors,/shop/windshields-mirrors/,Category,Commercial,windshields for golf carts,590,5,T1,Secondary,yes
+Windshields and mirrors,/shop/windshields-mirrors/,Category,Commercial,golf cart rear view mirror,880,12,T1,Secondary,yes
+Windshields and mirrors,/shop/windshields-mirrors/,Category,Commercial,golf cart side mirrors,480,9,T1,Secondary,yes
+Audio and interior,/shop/interior-audio/,Category,Commercial,golf cart speakers,2400,10,T1,Primary,yes
+Audio and interior,/shop/interior-audio/,Category,Commercial,golf cart steering wheel,1300,2,T1,Secondary,yes
+Audio and interior,/shop/interior-audio/,Category,Commercial,bluetooth speakers for golf cart,480,14,T1,Secondary,yes
+Audio and interior,/shop/interior-audio/,Category,Commercial,steering wheel for golf cart,590,2,T1,Secondary,yes
+Audio and interior,/shop/interior-audio/,Category,Commercial,golf cart steering wheel cover,480,14,T1,Secondary,yes
+Heating and cooling,/shop/comfort/,Category,Commercial,golf cart heater,3600,15,T1,Primary,yes
+Heating and cooling,/shop/comfort/,Category,Commercial,a/c for golf cart,1300,8,T1,Secondary,yes
+Heating and cooling,/shop/comfort/,Category,Commercial,electric golf cart heater,480,3,T1,Secondary,yes
+Heating and cooling,/shop/comfort/,Category,Commercial,golf cart propane heater,720,17,T1,Secondary,no
+Light kits,/shop/light-kits/,Category,Commercial,golf cart light kit,720,11,T1,Primary,yes
+Light kits,/shop/light-kits/,Category,Commercial,golf cart led light kit,590,20,T1,Secondary,yes
+Light kits,/shop/light-kits/,Category,Commercial,golf cart light kits,480,7,T1,Secondary,yes
+Fits E-Z-GO,/shop/fits/ezgo/,Category,Commercial,ezgo golf cart parts,3600,12,T1,Primary,yes
+Fits E-Z-GO,/shop/fits/ezgo/,Category,Commercial,ezgo golf cart accessories,1300,26,T2,Secondary,yes
+Fits E-Z-GO,/shop/fits/ezgo/,Category,Commercial,ez go golf cart accessories,880,19,T1,Secondary,yes
+Fits E-Z-GO,/shop/fits/ezgo/,Category,Commercial,golf cart accessories ezgo,210,16,T1,Secondary,yes
+Fits E-Z-GO,/shop/fits/ezgo/,Category,Commercial,e-z-go golf cart accessories,170,24,T1,Secondary,yes
+Fits Yamaha,/shop/fits/yamaha/,Category,Commercial,yamaha golf cart accessories,1300,21,T1,Primary,yes
+Fits Yamaha,/shop/fits/yamaha/,Category,Commercial,golf cart accessories for yamaha,390,13,T1,Secondary,yes
+Fits Yamaha,/shop/fits/yamaha/,Category,Commercial,golf cart accessories yamaha,260,16,T1,Secondary,yes
+Fits Club Car,/shop/fits/club-car/,Category,Commercial,club car golf cart accessories,1000,16,T1,Primary,yes
+Fits Club Car,/shop/fits/club-car/,Category,Commercial,golf cart accessories for club car,260,24,T1,Secondary,yes
+Fits Club Car,/shop/fits/club-car/,Category,Commercial,golf cart accessories club car,260,21,T1,Secondary,yes
+Fits Evolution,/shop/fits/evolution/,Category,Commercial,evolution golf cart accessories,1300,13,T1,Primary,yes
+Fits Evolution,/shop/fits/evolution/,Category,Commercial,evolution golf carts accessories,90,13,T1,Secondary,yes
+Fits Evolution,/shop/fits/evolution/,Category,Commercial,evolution d5 golf cart accessories,70,0,T1,Secondary,yes
+Fits Denago,/shop/fits/denago/,Category,Commercial,denago golf cart accessories,1000,8,T1,Primary,yes
+Fits Denago,/shop/fits/denago/,Category,Commercial,denago golf carts accessories,90,0,T1,Secondary,yes
+Fits Denago,/shop/fits/denago/,Category,Commercial,denago golf cart accessories catalog,70,5,T1,Secondary,yes
+Price guide,/blog/golf-cart-prices/,Blog,Question,how much is a golf cart,3600,20,T1,Primary,yes
+Price guide,/blog/golf-cart-prices/,Blog,Question,how much does a golf cart cost,1900,16,T1,Secondary,yes
+Price guide,/blog/golf-cart-prices/,Blog,Question,how much are golf carts,1600,17,T1,Secondary,yes
+Price guide,/blog/golf-cart-prices/,Blog,Question,how much is a used golf cart,390,9,T1,Secondary,yes
+Price guide,/blog/golf-cart-prices/,Blog,Question,how much does golf cart cost,320,14,T1,Secondary,yes
+Street-legal guide,/blog/street-legal-golf-cart-rules/,Blog,Question,are golf carts street legal,1000,20,T1,Primary,yes
+Street-legal guide,/blog/street-legal-golf-cart-rules/,Blog,Question,what makes a golf cart street legal,720,10,T1,Secondary,yes
+Street-legal guide,/blog/street-legal-golf-cart-rules/,Blog,Question,can a golf cart be street legal,590,0,T1,Secondary,yes
+Street-legal guide,/blog/street-legal-golf-cart-rules/,Blog,Question,how to make a golf cart street legal,390,0,T1,Secondary,yes
+Street-legal guide,/blog/street-legal-golf-cart-rules/,Blog,Question,can you drive golf carts on the road,320,4,T1,Secondary,yes
+Street-legal guide,/blog/street-legal-golf-cart-rules/,Blog,Question,are golf carts street legal in florida,320,6,T1,Secondary,yes
+"License, title, VIN",/blog/golf-cart-license-title-vin/,Blog,Question,do golf carts have titles,1600,20,T1,Primary,yes
+"License, title, VIN",/blog/golf-cart-license-title-vin/,Blog,Question,do golf carts have a title,1000,16,T1,Secondary,yes
+"License, title, VIN",/blog/golf-cart-license-title-vin/,Blog,Question,do you need license to drive a golf cart,720,2,T1,Secondary,yes
+"License, title, VIN",/blog/golf-cart-license-title-vin/,Blog,Question,how old to drive a golf cart,390,0,T1,Secondary,yes
+"License, title, VIN",/blog/golf-cart-license-title-vin/,Blog,Question,do golf carts have vin numbers,320,0,T1,Secondary,yes
+Battery guide,/blog/golf-cart-battery-guide/,Blog,Question,how long do golf cart batteries last,1300,10,T1,Primary,yes
+Battery guide,/blog/golf-cart-battery-guide/,Blog,Question,how much are golf cart batteries,1000,25,T1,Secondary,yes
+Battery guide,/blog/golf-cart-battery-guide/,Blog,Question,how to test golf cart batteries,480,3,T1,Secondary,yes
+Battery guide,/blog/golf-cart-battery-guide/,Blog,Question,how much do golf cart batteries cost,390,2,T1,Secondary,yes
+Battery guide,/blog/golf-cart-battery-guide/,Blog,Question,how to charge golf cart batteries,320,9,T1,Secondary,yes
+Battery guide,/blog/golf-cart-battery-guide/,Blog,Question,how long does it take a golf cart to charge,320,1,T1,Secondary,yes
+Size and weight,/blog/golf-cart-size-weight/,Blog,Question,how much does a golf cart weigh,1600,7,T1,Primary,yes
+Size and weight,/blog/golf-cart-size-weight/,Blog,Question,how wide is a golf cart,1000,1,T1,Secondary,yes
+Size and weight,/blog/golf-cart-size-weight/,Blog,Question,how long is a golf cart,590,5,T1,Secondary,yes
+Size and weight,/blog/golf-cart-size-weight/,Blog,Question,how big is a golf cart,390,1,T1,Secondary,yes
+Speed,/blog/how-fast-do-golf-carts-go/,Blog,Question,how fast does a golf cart go,720,1,T1,Primary,yes
+Speed,/blog/how-fast-do-golf-carts-go/,Blog,Question,how fast is a golf cart,320,21,T1,Secondary,yes
+Speed,/blog/how-fast-do-golf-carts-go/,Blog,Question,how fast can golf carts go,260,9,T1,Secondary,yes
+Insurance,/blog/golf-cart-insurance/,Blog,Question,do you need insurance on a golf cart,590,15,T1,Primary,yes
+Insurance,/blog/golf-cart-insurance/,Blog,Question,do golf carts need insurance,390,37,T2,Secondary,yes
+Insurance,/blog/golf-cart-insurance/,Blog,Question,do i need golf cart insurance,390,26,T2,Secondary,yes
+Insurance,/blog/golf-cart-insurance/,Blog,Question,golf cart insurance,4400,44,T3,Secondary (above engine KD limit),yes

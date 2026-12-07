@@ -1,0 +1,2234 @@
+[
+ {
+  "url": "/",
+  "name": "Carts for sale",
+  "type": "Homepage",
+  "intent": "Transactional",
+  "title": "Golf Carts For Sale | Porchlight Carts",
+  "h1": "Golf Carts For Sale: Compare Models",
+  "meta_description": "Golf Carts For Sale: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+  "schema": "Organization",
+  "primary_keyword": "golf carts for sale",
+  "keywords": [
+   {
+    "keyword": "golf carts for sale",
+    "volume": 49500,
+    "kd": 26,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart for sale",
+    "volume": 22200,
+    "kd": 36,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart",
+    "volume": 90500,
+    "kd": 29,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "cheap golf carts for sale",
+    "volume": 1300,
+    "kd": 17,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf carts for sale nearby",
+    "volume": 1000,
+    "kd": 23,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf carts",
+    "volume": 27100,
+    "kd": 57,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart store",
+    "volume": 4400,
+    "kd": 65,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf carts near me",
+    "volume": 8100,
+    "kd": 62,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart shop",
+    "volume": 590,
+    "kd": 50,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/golf-carts/",
+  "name": "New carts (shop all new)",
+  "type": "Category",
+  "intent": "Transactional",
+  "title": "New Golf Carts For Sale | Porchlight Carts",
+  "h1": "New Golf Carts For Sale: Compare Models",
+  "meta_description": "New Golf Carts For Sale: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "new golf carts for sale",
+  "keywords": [
+   {
+    "keyword": "new golf carts for sale",
+    "volume": 2400,
+    "kd": 25,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "new golf carts for sale near me",
+    "volume": 1000,
+    "kd": 20,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart for sale new",
+    "volume": 720,
+    "kd": 12,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "new golf cart for sale",
+    "volume": 480,
+    "kd": 17,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf carts new for sale",
+    "volume": 480,
+    "kd": 4,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/golf-carts/2-seater/",
+  "name": "2-seaters",
+  "type": "Category",
+  "intent": "Transactional",
+  "title": "2 Seater Golf Cart | Porchlight Carts",
+  "h1": "2 Seater Golf Cart: Compare Models",
+  "meta_description": "2 Seater Golf Cart: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "2 seater golf cart",
+  "keywords": [
+   {
+    "keyword": "2 seater golf cart",
+    "volume": 880,
+    "kd": 19,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "2 seater golf cart for sale",
+    "volume": 390,
+    "kd": 4,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "2 passenger golf carts for sale",
+    "volume": 480,
+    "kd": 4,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "2 seat golf cart",
+    "volume": 480,
+    "kd": 17,
+    "role": "Secondary",
+    "refreshed": "no"
+   }
+  ]
+ },
+ {
+  "url": "/golf-carts/utility/",
+  "name": "Utility carts",
+  "type": "Category",
+  "intent": "Transactional",
+  "title": "Utility Golf Carts For Sale | Porchlight Carts",
+  "h1": "Utility Golf Carts For Sale: Compare Models",
+  "meta_description": "Utility Golf Carts For Sale: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "utility golf carts for sale",
+  "keywords": [
+   {
+    "keyword": "utility golf carts for sale",
+    "volume": 1300,
+    "kd": 13,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "utility golf cart",
+    "volume": 1300,
+    "kd": 24,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "utility golf carts",
+    "volume": 1300,
+    "kd": 40,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "utility golf carts for sale near me",
+    "volume": 480,
+    "kd": 26,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/about/",
+  "name": "About",
+  "type": "Company",
+  "intent": "Navigational",
+  "title": "About Porchlight Carts",
+  "h1": "About Porchlight Carts",
+  "meta_description": "About Porchlight Carts, a golf cart dealer for US buyers of new and used carts. See who we are, what we sell and how to reach our team today.",
+  "schema": "Organization",
+  "primary_keyword": null,
+  "keywords": [
+   {
+    "keyword": "golf cart dealer",
+    "volume": 4400,
+    "kd": 50,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart dealers",
+    "volume": 6600,
+    "kd": 60,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/contact/",
+  "name": "Contact",
+  "type": "Company",
+  "intent": "Navigational",
+  "title": "Contact Porchlight Carts",
+  "h1": "Contact Porchlight Carts",
+  "meta_description": "Contact Porchlight Carts with golf cart sales questions about new and used carts, prices, availability and support. Send our team a message today.",
+  "schema": "Organization",
+  "primary_keyword": "golf cart sales near me",
+  "keywords": [
+   {
+    "keyword": "golf cart sales near me",
+    "volume": 9900,
+    "kd": 39,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart dealers near me",
+    "volume": 9900,
+    "kd": 49,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart dealer near me",
+    "volume": 4400,
+    "kd": 48,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/golf-carts/electric/",
+  "name": "Electric carts",
+  "type": "Category",
+  "intent": "Transactional",
+  "title": "Electric Golf Carts For Sale | Porchlight Carts",
+  "h1": "Electric Golf Carts For Sale: Compare Models",
+  "meta_description": "Electric Golf Carts For Sale: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "electric golf carts for sale",
+  "keywords": [
+   {
+    "keyword": "electric golf carts for sale",
+    "volume": 6600,
+    "kd": 18,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf carts for sale electric",
+    "volume": 2400,
+    "kd": 34,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "electric golf cart for sale",
+    "volume": 1300,
+    "kd": 33,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "lithium golf carts for sale",
+    "volume": 590,
+    "kd": 0,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "electric golf cart",
+    "volume": 9900,
+    "kd": 42,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "electric golf carts",
+    "volume": 9900,
+    "kd": 49,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/golf-carts/street-legal/",
+  "name": "Street-legal carts",
+  "type": "Category",
+  "intent": "Transactional",
+  "title": "Street Legal Golf Cart | Porchlight Carts",
+  "h1": "Street Legal Golf Cart: Compare Models",
+  "meta_description": "Street Legal Golf Cart: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "street legal golf cart",
+  "keywords": [
+   {
+    "keyword": "street legal golf cart",
+    "volume": 6600,
+    "kd": 18,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "street legal golf carts",
+    "volume": 5400,
+    "kd": 15,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "street legal golf carts for sale",
+    "volume": 1900,
+    "kd": 11,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "street legal golf carts for sale near me",
+    "volume": 590,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/golf-carts/gas/",
+  "name": "Gas carts",
+  "type": "Category",
+  "intent": "Transactional",
+  "title": "Gas Golf Cart | Porchlight Carts",
+  "h1": "Gas Golf Cart: Compare Models",
+  "meta_description": "Gas Golf Cart: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "gas golf cart",
+  "keywords": [
+   {
+    "keyword": "gas golf cart",
+    "volume": 4400,
+    "kd": 22,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "gas golf carts for sale",
+    "volume": 3600,
+    "kd": 36,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "gas golf carts for sale near me",
+    "volume": 1900,
+    "kd": 20,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "gas powered golf carts for sale",
+    "volume": 1300,
+    "kd": 7,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "gas golf cart for sale",
+    "volume": 1300,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "gasoline golf carts for sale",
+    "volume": 480,
+    "kd": 10,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "new gas golf carts for sale",
+    "volume": 480,
+    "kd": 20,
+    "role": "LSI",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/golf-carts/6-seater/",
+  "name": "6-seaters",
+  "type": "Category",
+  "intent": "Transactional",
+  "title": "6 Seater Golf Cart | Porchlight Carts",
+  "h1": "6 Seater Golf Cart: Compare Models",
+  "meta_description": "6 Seater Golf Cart: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "6 seater golf cart",
+  "keywords": [
+   {
+    "keyword": "6 seater golf cart",
+    "volume": 6600,
+    "kd": 16,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "6 seater golf cart for sale",
+    "volume": 1600,
+    "kd": 2,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "6 passenger golf carts for sale",
+    "volume": 880,
+    "kd": 1,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "6 person golf cart for sale",
+    "volume": 480,
+    "kd": 3,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "6 seat golf cart for sale",
+    "volume": 480,
+    "kd": 4,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/golf-carts/4-seater/",
+  "name": "4-seaters",
+  "type": "Category",
+  "intent": "Transactional",
+  "title": "4 Seater Golf Cart | Porchlight Carts",
+  "h1": "4 Seater Golf Cart: Compare Models",
+  "meta_description": "4 Seater Golf Cart: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "4 seater golf cart",
+  "keywords": [
+   {
+    "keyword": "4 seater golf cart",
+    "volume": 3600,
+    "kd": 20,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "4 seater golf carts for sale",
+    "volume": 1300,
+    "kd": 6,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "4 passenger golf carts for sale",
+    "volume": 720,
+    "kd": 13,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "4 seater golf cart for sale",
+    "volume": 720,
+    "kd": 13,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "4 seat golf carts for sale",
+    "volume": 590,
+    "kd": 13,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "4 person golf carts for sale",
+    "volume": 390,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/golf-carts/used/",
+  "name": "Used carts",
+  "type": "Category",
+  "intent": "Transactional",
+  "title": "Used Golf Carts For Sale | Porchlight Carts",
+  "h1": "Used Golf Carts For Sale: Compare Models",
+  "meta_description": "Used Golf Carts For Sale: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "used golf carts for sale",
+  "keywords": [
+   {
+    "keyword": "used golf carts for sale",
+    "volume": 18100,
+    "kd": 12,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "used golf carts",
+    "volume": 9900,
+    "kd": 8,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "used golf cart",
+    "volume": 6600,
+    "kd": 16,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "used golf carts for sale near me",
+    "volume": 6600,
+    "kd": 3,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "used golf cart for sale",
+    "volume": 2900,
+    "kd": 18,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "used golf cart for sale near me",
+    "volume": 2400,
+    "kd": 25,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "used golf carts near me for sale",
+    "volume": 1900,
+    "kd": 15,
+    "role": "LSI",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "used electric golf carts for sale",
+    "volume": 1000,
+    "kd": 11,
+    "role": "LSI",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "used gas golf carts for sale",
+    "volume": 1000,
+    "kd": 5,
+    "role": "LSI",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "used club car golf carts for sale",
+    "volume": 880,
+    "kd": 8,
+    "role": "LSI",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/club-car/",
+  "name": "Club Car",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Club Car Golf Cart | Porchlight Carts",
+  "h1": "Club Car Golf Cart: Compare Models",
+  "meta_description": "Club Car Golf Cart models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "club car golf cart",
+  "keywords": [
+   {
+    "keyword": "club car golf cart",
+    "volume": 14800,
+    "kd": 28,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "club car golf carts",
+    "volume": 9900,
+    "kd": 24,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "club car golf carts for sale",
+    "volume": 5400,
+    "kd": 21,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "club car golf cart for sale",
+    "volume": 720,
+    "kd": 18,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "club car golf carts for sale near me",
+    "volume": 880,
+    "kd": 29,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/ezgo/",
+  "name": "E-Z-GO",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "E-Z-GO Golf Cart | Porchlight Carts",
+  "h1": "E-Z-GO Golf Cart: Compare Models",
+  "meta_description": "E-Z-GO Golf Cart models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "ezgo golf cart",
+  "keywords": [
+   {
+    "keyword": "ezgo golf cart",
+    "volume": 12100,
+    "kd": 25,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "ezgo golf carts",
+    "volume": 9900,
+    "kd": 13,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "ez go golf cart",
+    "volume": 6600,
+    "kd": 15,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "ez go golf carts",
+    "volume": 4400,
+    "kd": 23,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "ez go golf carts for sale",
+    "volume": 1300,
+    "kd": 8,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "ezgo golf cart for sale",
+    "volume": 880,
+    "kd": 8,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "ez go golf carts for sale near me",
+    "volume": 590,
+    "kd": 7,
+    "role": "LSI",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart ez go",
+    "volume": 5400,
+    "kd": 43,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/yamaha/",
+  "name": "Yamaha",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Yamaha Golf Cart | Porchlight Carts",
+  "h1": "Yamaha Golf Cart: Compare Models",
+  "meta_description": "Yamaha Golf Cart models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "yamaha golf cart",
+  "keywords": [
+   {
+    "keyword": "yamaha golf cart",
+    "volume": 8100,
+    "kd": 26,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "yamaha golf carts",
+    "volume": 6600,
+    "kd": 8,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "yamaha golf carts for sale",
+    "volume": 4400,
+    "kd": 15,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "for sale yamaha golf cart",
+    "volume": 4400,
+    "kd": 10,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "yamaha golf cart for sale",
+    "volume": 1300,
+    "kd": 14,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "yamaha gas golf cart for sale",
+    "volume": 590,
+    "kd": 11,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "yamaha golf carts for sale near me",
+    "volume": 480,
+    "kd": 3,
+    "role": "LSI",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/denago/",
+  "name": "Denago",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Denago Golf Carts | Porchlight Carts",
+  "h1": "Denago Golf Carts: Compare Models",
+  "meta_description": "Denago Golf Carts models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "denago golf carts",
+  "keywords": [
+   {
+    "keyword": "denago golf carts",
+    "volume": 9900,
+    "kd": 8,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "denago golf cart",
+    "volume": 6600,
+    "kd": 12,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "denago golf carts for sale",
+    "volume": 480,
+    "kd": 2,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "denago golf cart reviews",
+    "volume": 2400,
+    "kd": 21,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/evolution/",
+  "name": "Evolution",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Evolution Golf Carts | Porchlight Carts",
+  "h1": "Evolution Golf Carts: Compare Models",
+  "meta_description": "Evolution Golf Carts models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "evolution golf carts",
+  "keywords": [
+   {
+    "keyword": "evolution golf carts",
+    "volume": 14800,
+    "kd": 31,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "evolution golf cart",
+    "volume": 4400,
+    "kd": 3,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "evolution golf carts for sale",
+    "volume": 1900,
+    "kd": 24,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "evolution golf cart for sale",
+    "volume": 720,
+    "kd": 2,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "evolution golf carts for sale near me",
+    "volume": 590,
+    "kd": 26,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/icon/",
+  "name": "ICON",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "ICON Golf Carts | Porchlight Carts",
+  "h1": "ICON Golf Carts: Compare Models",
+  "meta_description": "ICON Golf Carts models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "icon golf carts",
+  "keywords": [
+   {
+    "keyword": "icon golf carts",
+    "volume": 6600,
+    "kd": 35,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "icon golf carts for sale",
+    "volume": 1600,
+    "kd": 14,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "icon golf cart",
+    "volume": 2900,
+    "kd": 50,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/bintelli/",
+  "name": "Bintelli",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Bintelli Golf Carts | Porchlight Carts",
+  "h1": "Bintelli Golf Carts: Compare Models",
+  "meta_description": "Bintelli Golf Carts models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "bintelli golf carts",
+  "keywords": [
+   {
+    "keyword": "bintelli golf carts",
+    "volume": 4400,
+    "kd": 19,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "bintelli golf cart",
+    "volume": 2400,
+    "kd": 31,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "bintelli golf carts for sale",
+    "volume": 480,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "bintelli golf cart reviews",
+    "volume": 590,
+    "kd": 8,
+    "role": "Secondary",
+    "refreshed": "no"
+   }
+  ]
+ },
+ {
+  "url": "/brands/kandi/",
+  "name": "Kandi",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Kandi Golf Cart | Porchlight Carts",
+  "h1": "Kandi Golf Cart: Compare Models",
+  "meta_description": "Kandi Golf Cart models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "kandi golf cart",
+  "keywords": [
+   {
+    "keyword": "kandi golf cart",
+    "volume": 3600,
+    "kd": 16,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "kandi golf carts",
+    "volume": 2900,
+    "kd": 19,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "kandi golf cart reviews",
+    "volume": 1000,
+    "kd": 24,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "kandi kruiser golf cart",
+    "volume": 260,
+    "kd": 14,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/dach/",
+  "name": "DACH",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "DACH Golf Carts | Porchlight Carts",
+  "h1": "DACH Golf Carts: Compare Models",
+  "meta_description": "DACH Golf Carts models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "dach golf carts",
+  "keywords": [
+   {
+    "keyword": "dach golf carts",
+    "volume": 3600,
+    "kd": 17,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "dach golf cart",
+    "volume": 1900,
+    "kd": 14,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "dach apollo golf cart",
+    "volume": 880,
+    "kd": 15,
+    "role": "Secondary",
+    "refreshed": "no"
+   }
+  ]
+ },
+ {
+  "url": "/brands/epic/",
+  "name": "Epic",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Epic Golf Cart | Porchlight Carts",
+  "h1": "Epic Golf Cart: Compare Models",
+  "meta_description": "Epic Golf Cart models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "epic golf cart",
+  "keywords": [
+   {
+    "keyword": "epic golf cart",
+    "volume": 1900,
+    "kd": 8,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "epic golf carts for sale",
+    "volume": 1000,
+    "kd": 2,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "epic golf carts",
+    "volume": 4400,
+    "kd": 13,
+    "role": "Secondary",
+    "refreshed": "no"
+   }
+  ]
+ },
+ {
+  "url": "/brands/madjax/",
+  "name": "MadJax",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Madjax Golf Cart | Porchlight Carts",
+  "h1": "Madjax Golf Cart: Compare Models",
+  "meta_description": "Madjax Golf Cart models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "madjax golf cart",
+  "keywords": [
+   {
+    "keyword": "madjax golf cart",
+    "volume": 1900,
+    "kd": 12,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "madjax golf carts",
+    "volume": 1000,
+    "kd": 22,
+    "role": "Secondary",
+    "refreshed": "no"
+   },
+   {
+    "keyword": "madjax ascent golf cart",
+    "volume": 260,
+    "kd": 9,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/cushman/",
+  "name": "Cushman",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Cushman Golf Cart | Porchlight Carts",
+  "h1": "Cushman Golf Cart: Compare Models",
+  "meta_description": "Cushman Golf Cart models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "cushman golf cart",
+  "keywords": [
+   {
+    "keyword": "cushman golf cart",
+    "volume": 1600,
+    "kd": 14,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "cushman golf carts for sale",
+    "volume": 1000,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "cushman golf carts",
+    "volume": 880,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/gem/",
+  "name": "GEM",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "GEM Golf Cart | Porchlight Carts",
+  "h1": "GEM Golf Cart: Compare Models",
+  "meta_description": "GEM Golf Cart models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "gem golf cart",
+  "keywords": [
+   {
+    "keyword": "gem golf cart",
+    "volume": 1600,
+    "kd": 14,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "gem golf carts",
+    "volume": 880,
+    "kd": 21,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "gem golf cart for sale",
+    "volume": 260,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/tomberlin/",
+  "name": "Tomberlin",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Tomberlin Golf Cart | Porchlight Carts",
+  "h1": "Tomberlin Golf Cart: Compare Models",
+  "meta_description": "Tomberlin Golf Cart models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "tomberlin golf cart",
+  "keywords": [
+   {
+    "keyword": "tomberlin golf cart",
+    "volume": 1000,
+    "kd": 2,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "tomberlin golf carts for sale",
+    "volume": 480,
+    "kd": 12,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "tomberlin golf carts",
+    "volume": 720,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/brands/star-ev/",
+  "name": "Star EV",
+  "type": "Brand",
+  "intent": "Navigational",
+  "title": "Star EV Golf Cart | Porchlight Carts",
+  "h1": "Star EV Golf Cart: Compare Models",
+  "meta_description": "Star EV Golf Cart models for US buyers. Compare seats, power options and prices, and check key notices before you buy. View models today.",
+  "schema": "CollectionPage + BreadcrumbList",
+  "primary_keyword": "star ev golf cart",
+  "keywords": [
+   {
+    "keyword": "star ev golf cart",
+    "volume": 880,
+    "kd": 6,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "star ev golf carts",
+    "volume": 590,
+    "kd": 7,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "star ev golf carts for sale",
+    "volume": 320,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/",
+  "name": "Accessories hub",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Golf Cart Accessories | Porchlight Carts",
+  "h1": "Golf Cart Accessories: Shop by Fit",
+  "meta_description": "Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "golf cart accessories",
+  "keywords": [
+   {
+    "keyword": "golf cart accessories",
+    "volume": 12100,
+    "kd": 37,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart accessories for sale",
+    "volume": 390,
+    "kd": 6,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart accessory",
+    "volume": 320,
+    "kd": 30,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "best golf cart accessories",
+    "volume": 320,
+    "kd": 16,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "cool golf cart accessories",
+    "volume": 260,
+    "kd": 20,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "accessories for golf carts",
+    "volume": 590,
+    "kd": 41,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart parts",
+    "volume": 8100,
+    "kd": 79,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart parts and accessories",
+    "volume": 880,
+    "kd": 60,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf carts accessories",
+    "volume": 480,
+    "kd": 42,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "custom golf cart accessories",
+    "volume": 260,
+    "kd": 42,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/batteries/lithium/",
+  "name": "Lithium batteries",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Lithium Golf Cart Batteries | Porchlight Carts",
+  "h1": "Lithium Golf Cart Batteries: Shop by Fit",
+  "meta_description": "Lithium Golf Cart Batteries for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "lithium golf cart batteries",
+  "keywords": [
+   {
+    "keyword": "lithium golf cart batteries",
+    "volume": 6600,
+    "kd": 18,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart lithium battery",
+    "volume": 2900,
+    "kd": 22,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart batteries",
+    "volume": 22200,
+    "kd": 43,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart battery",
+    "volume": 6600,
+    "kd": 41,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/chargers/",
+  "name": "Chargers",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Golf Cart Battery Charger | Porchlight Carts",
+  "h1": "Golf Cart Battery Charger: Shop by Fit",
+  "meta_description": "Golf Cart Battery Charger for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "golf cart battery charger",
+  "keywords": [
+   {
+    "keyword": "golf cart battery charger",
+    "volume": 5400,
+    "kd": 15,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart charger",
+    "volume": 3600,
+    "kd": 12,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "36 volt golf cart charger",
+    "volume": 1300,
+    "kd": 12,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "club car golf cart charger",
+    "volume": 1000,
+    "kd": 3,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/wheels-tires/",
+  "name": "Wheels and tires",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Golf Cart Tires | Porchlight Carts",
+  "h1": "Golf Cart Tires: Shop by Fit",
+  "meta_description": "Golf Cart Tires for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "golf cart tires",
+  "keywords": [
+   {
+    "keyword": "golf cart tires",
+    "volume": 9900,
+    "kd": 29,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart wheels and tires",
+    "volume": 4400,
+    "kd": 20,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart wheels",
+    "volume": 4400,
+    "kd": 17,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart rims",
+    "volume": 4400,
+    "kd": 21,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/lift-kits/",
+  "name": "Lift kits",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Golf Cart Lift Kits | Porchlight Carts",
+  "h1": "Golf Cart Lift Kits: Shop by Fit",
+  "meta_description": "Golf Cart Lift Kits for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "golf cart lift kits",
+  "keywords": [
+   {
+    "keyword": "golf cart lift kits",
+    "volume": 4400,
+    "kd": 11,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart lift kit",
+    "volume": 2900,
+    "kd": 11,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "yamaha golf cart lift kit",
+    "volume": 880,
+    "kd": 4,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "ezgo golf cart lift kit",
+    "volume": 590,
+    "kd": 8,
+    "role": "Secondary",
+    "refreshed": "no"
+   }
+  ]
+ },
+ {
+  "url": "/shop/seats/",
+  "name": "Seats",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Golf Cart Seat Covers | Porchlight Carts",
+  "h1": "Golf Cart Seat Covers: Shop by Fit",
+  "meta_description": "Golf Cart Seat Covers for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "golf cart seat covers",
+  "keywords": [
+   {
+    "keyword": "golf cart seat covers",
+    "volume": 5400,
+    "kd": 8,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart rear seat",
+    "volume": 1900,
+    "kd": 4,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "yamaha golf cart seat cover",
+    "volume": 210,
+    "kd": 2,
+    "role": "Secondary",
+    "refreshed": "no"
+   }
+  ]
+ },
+ {
+  "url": "/shop/covers-enclosures/",
+  "name": "Covers and enclosures",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Golf Cart Cover | Porchlight Carts",
+  "h1": "Golf Cart Cover: Shop by Fit",
+  "meta_description": "Golf Cart Cover for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "golf cart cover",
+  "keywords": [
+   {
+    "keyword": "golf cart cover",
+    "volume": 4400,
+    "kd": 17,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart covers",
+    "volume": 3600,
+    "kd": 20,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart enclosure",
+    "volume": 720,
+    "kd": 26,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart enclosures",
+    "volume": 1600,
+    "kd": 13,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/windshields-mirrors/",
+  "name": "Windshields and mirrors",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Golf Cart Windshield | Porchlight Carts",
+  "h1": "Golf Cart Windshield: Shop by Fit",
+  "meta_description": "Golf Cart Windshield for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "golf cart windshield",
+  "keywords": [
+   {
+    "keyword": "golf cart windshield",
+    "volume": 1900,
+    "kd": 17,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart mirrors",
+    "volume": 1300,
+    "kd": 14,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "windshields for golf carts",
+    "volume": 590,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart rear view mirror",
+    "volume": 880,
+    "kd": 12,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart side mirrors",
+    "volume": 480,
+    "kd": 9,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/interior-audio/",
+  "name": "Audio and interior",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Golf Cart Speakers | Porchlight Carts",
+  "h1": "Golf Cart Speakers: Shop by Fit",
+  "meta_description": "Golf Cart Speakers for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "golf cart speakers",
+  "keywords": [
+   {
+    "keyword": "golf cart speakers",
+    "volume": 2400,
+    "kd": 10,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart steering wheel",
+    "volume": 1300,
+    "kd": 2,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "bluetooth speakers for golf cart",
+    "volume": 480,
+    "kd": 14,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "steering wheel for golf cart",
+    "volume": 590,
+    "kd": 2,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart steering wheel cover",
+    "volume": 480,
+    "kd": 14,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/comfort/",
+  "name": "Heating and cooling",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Golf Cart Heater | Porchlight Carts",
+  "h1": "Golf Cart Heater: Shop by Fit",
+  "meta_description": "Golf Cart Heater for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "golf cart heater",
+  "keywords": [
+   {
+    "keyword": "golf cart heater",
+    "volume": 3600,
+    "kd": 15,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "a/c for golf cart",
+    "volume": 1300,
+    "kd": 8,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "electric golf cart heater",
+    "volume": 480,
+    "kd": 3,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart propane heater",
+    "volume": 720,
+    "kd": 17,
+    "role": "Secondary",
+    "refreshed": "no"
+   }
+  ]
+ },
+ {
+  "url": "/shop/light-kits/",
+  "name": "Light kits",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Golf Cart Light Kit | Porchlight Carts",
+  "h1": "Golf Cart Light Kit: Shop by Fit",
+  "meta_description": "Golf Cart Light Kit for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "golf cart light kit",
+  "keywords": [
+   {
+    "keyword": "golf cart light kit",
+    "volume": 720,
+    "kd": 11,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart led light kit",
+    "volume": 590,
+    "kd": 20,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart light kits",
+    "volume": 480,
+    "kd": 7,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/fits/ezgo/",
+  "name": "Fits E-Z-GO",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "E-Z-GO Golf Cart Parts | Porchlight Carts",
+  "h1": "E-Z-GO Golf Cart Parts: Shop by Fit",
+  "meta_description": "E-Z-GO Golf Cart Parts for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "ezgo golf cart parts",
+  "keywords": [
+   {
+    "keyword": "ezgo golf cart parts",
+    "volume": 3600,
+    "kd": 12,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "ezgo golf cart accessories",
+    "volume": 1300,
+    "kd": 26,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "ez go golf cart accessories",
+    "volume": 880,
+    "kd": 19,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart accessories ezgo",
+    "volume": 210,
+    "kd": 16,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "e-z-go golf cart accessories",
+    "volume": 170,
+    "kd": 24,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/fits/yamaha/",
+  "name": "Fits Yamaha",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Yamaha Golf Cart Accessories | Porchlight Carts",
+  "h1": "Yamaha Golf Cart Accessories: Shop by Fit",
+  "meta_description": "Yamaha Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "yamaha golf cart accessories",
+  "keywords": [
+   {
+    "keyword": "yamaha golf cart accessories",
+    "volume": 1300,
+    "kd": 21,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart accessories for yamaha",
+    "volume": 390,
+    "kd": 13,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart accessories yamaha",
+    "volume": 260,
+    "kd": 16,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/fits/club-car/",
+  "name": "Fits Club Car",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Club Car Golf Cart Accessories | Porchlight Carts",
+  "h1": "Club Car Golf Cart Accessories: Shop by Fit",
+  "meta_description": "Club Car Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "club car golf cart accessories",
+  "keywords": [
+   {
+    "keyword": "club car golf cart accessories",
+    "volume": 1000,
+    "kd": 16,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart accessories for club car",
+    "volume": 260,
+    "kd": 24,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart accessories club car",
+    "volume": 260,
+    "kd": 21,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/fits/evolution/",
+  "name": "Fits Evolution",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Evolution Golf Cart Accessories | Porchlight Carts",
+  "h1": "Evolution Golf Cart Accessories: Shop by Fit",
+  "meta_description": "Evolution Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "evolution golf cart accessories",
+  "keywords": [
+   {
+    "keyword": "evolution golf cart accessories",
+    "volume": 1300,
+    "kd": 13,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "evolution golf carts accessories",
+    "volume": 90,
+    "kd": 13,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "evolution d5 golf cart accessories",
+    "volume": 70,
+    "kd": 0,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/shop/fits/denago/",
+  "name": "Fits Denago",
+  "type": "Category",
+  "intent": "Commercial",
+  "title": "Denago Golf Cart Accessories | Porchlight Carts",
+  "h1": "Denago Golf Cart Accessories: Shop by Fit",
+  "meta_description": "Denago Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+  "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+  "primary_keyword": "denago golf cart accessories",
+  "keywords": [
+   {
+    "keyword": "denago golf cart accessories",
+    "volume": 1000,
+    "kd": 8,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "denago golf carts accessories",
+    "volume": 90,
+    "kd": 0,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "denago golf cart accessories catalog",
+    "volume": 70,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/blog/golf-cart-prices/",
+  "name": "Price guide",
+  "type": "Blog",
+  "intent": "Question",
+  "title": "How Much Is A Golf Cart | Porchlight Carts",
+  "h1": "How Much Is A Golf Cart?",
+  "meta_description": "How Much Is A Golf Cart? Read a plain-English answer for US buyers, what to check before you spend money, and where to confirm the rules. Read the guide.",
+  "schema": "Article + FAQPage",
+  "primary_keyword": "how much is a golf cart",
+  "keywords": [
+   {
+    "keyword": "how much is a golf cart",
+    "volume": 3600,
+    "kd": 20,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how much does a golf cart cost",
+    "volume": 1900,
+    "kd": 16,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how much are golf carts",
+    "volume": 1600,
+    "kd": 17,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how much is a used golf cart",
+    "volume": 390,
+    "kd": 9,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how much does golf cart cost",
+    "volume": 320,
+    "kd": 14,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/blog/street-legal-golf-cart-rules/",
+  "name": "Street-legal guide",
+  "type": "Blog",
+  "intent": "Question",
+  "title": "Are Golf Carts Street Legal | Porchlight Carts",
+  "h1": "Are Golf Carts Street Legal?",
+  "meta_description": "Are Golf Carts Street Legal? A plain-English answer for US golf cart buyers, what to check first, and where to confirm details. Read the guide.",
+  "schema": "Article + FAQPage",
+  "primary_keyword": "are golf carts street legal",
+  "keywords": [
+   {
+    "keyword": "are golf carts street legal",
+    "volume": 1000,
+    "kd": 20,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "what makes a golf cart street legal",
+    "volume": 720,
+    "kd": 10,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "can a golf cart be street legal",
+    "volume": 590,
+    "kd": 0,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how to make a golf cart street legal",
+    "volume": 390,
+    "kd": 0,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "can you drive golf carts on the road",
+    "volume": 320,
+    "kd": 4,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "are golf carts street legal in florida",
+    "volume": 320,
+    "kd": 6,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/blog/golf-cart-license-title-vin/",
+  "name": "License, title, VIN",
+  "type": "Blog",
+  "intent": "Question",
+  "title": "Do Golf Carts Have Titles | Porchlight Carts",
+  "h1": "Do Golf Carts Have Titles?",
+  "meta_description": "Do Golf Carts Have Titles? Read a plain-English answer for US buyers, what to check before you spend money, and where to confirm the rules. Read the guide.",
+  "schema": "Article + FAQPage",
+  "primary_keyword": "do golf carts have titles",
+  "keywords": [
+   {
+    "keyword": "do golf carts have titles",
+    "volume": 1600,
+    "kd": 20,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "do golf carts have a title",
+    "volume": 1000,
+    "kd": 16,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "do you need license to drive a golf cart",
+    "volume": 720,
+    "kd": 2,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how old to drive a golf cart",
+    "volume": 390,
+    "kd": 0,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "do golf carts have vin numbers",
+    "volume": 320,
+    "kd": 0,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/blog/golf-cart-battery-guide/",
+  "name": "Battery guide",
+  "type": "Blog",
+  "intent": "Question",
+  "title": "How Long Do Golf Cart Batteries Last | Porchlight Carts",
+  "h1": "How Long Do Golf Cart Batteries Last?",
+  "meta_description": "How Long Do Golf Cart Batteries Last? A plain-English answer for US golf cart buyers, what to check first, and where to confirm details. Read the guide.",
+  "schema": "Article + FAQPage",
+  "primary_keyword": "how long do golf cart batteries last",
+  "keywords": [
+   {
+    "keyword": "how long do golf cart batteries last",
+    "volume": 1300,
+    "kd": 10,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how much are golf cart batteries",
+    "volume": 1000,
+    "kd": 25,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how to test golf cart batteries",
+    "volume": 480,
+    "kd": 3,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how much do golf cart batteries cost",
+    "volume": 390,
+    "kd": 2,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how to charge golf cart batteries",
+    "volume": 320,
+    "kd": 9,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how long does it take a golf cart to charge",
+    "volume": 320,
+    "kd": 1,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/blog/golf-cart-size-weight/",
+  "name": "Size and weight",
+  "type": "Blog",
+  "intent": "Question",
+  "title": "How Much Does A Golf Cart Weigh | Porchlight Carts",
+  "h1": "How Much Does A Golf Cart Weigh?",
+  "meta_description": "How Much Does A Golf Cart Weigh? A plain-English answer for US golf cart buyers, what to check first, and where to confirm details. Read the guide.",
+  "schema": "Article + FAQPage",
+  "primary_keyword": "how much does a golf cart weigh",
+  "keywords": [
+   {
+    "keyword": "how much does a golf cart weigh",
+    "volume": 1600,
+    "kd": 7,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how wide is a golf cart",
+    "volume": 1000,
+    "kd": 1,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how long is a golf cart",
+    "volume": 590,
+    "kd": 5,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how big is a golf cart",
+    "volume": 390,
+    "kd": 1,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/blog/how-fast-do-golf-carts-go/",
+  "name": "Speed",
+  "type": "Blog",
+  "intent": "Question",
+  "title": "How Fast Does A Golf Cart Go | Porchlight Carts",
+  "h1": "How Fast Does A Golf Cart Go?",
+  "meta_description": "How Fast Does A Golf Cart Go? A plain-English answer for US golf cart buyers, what to check first, and where to confirm details. Read the guide.",
+  "schema": "Article + FAQPage",
+  "primary_keyword": "how fast does a golf cart go",
+  "keywords": [
+   {
+    "keyword": "how fast does a golf cart go",
+    "volume": 720,
+    "kd": 1,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how fast is a golf cart",
+    "volume": 320,
+    "kd": 21,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "how fast can golf carts go",
+    "volume": 260,
+    "kd": 9,
+    "role": "Secondary",
+    "refreshed": "yes"
+   }
+  ]
+ },
+ {
+  "url": "/blog/golf-cart-insurance/",
+  "name": "Insurance",
+  "type": "Blog",
+  "intent": "Question",
+  "title": "Do You Need Insurance On A Golf Cart | Porchlight Carts",
+  "h1": "Do You Need Insurance On A Golf Cart?",
+  "meta_description": "Do You Need Insurance On A Golf Cart? A plain-English answer for US golf cart buyers, what to check first, and where to confirm details. Read the guide.",
+  "schema": "Article + FAQPage",
+  "primary_keyword": "do you need insurance on a golf cart",
+  "keywords": [
+   {
+    "keyword": "do you need insurance on a golf cart",
+    "volume": 590,
+    "kd": 15,
+    "role": "Primary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "do golf carts need insurance",
+    "volume": 390,
+    "kd": 37,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "do i need golf cart insurance",
+    "volume": 390,
+    "kd": 26,
+    "role": "Secondary",
+    "refreshed": "yes"
+   },
+   {
+    "keyword": "golf cart insurance",
+    "volume": 4400,
+    "kd": 44,
+    "role": "Secondary (above engine KD limit)",
+    "refreshed": "yes"
+   }
+  ]
+ }
+]

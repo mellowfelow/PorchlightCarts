@@ -1,0 +1,238 @@
+[
+ {
+  "rank_by_search_demand": 1,
+  "name": "Club Car",
+  "slug": "club-car",
+  "url": "/brands/club-car/",
+  "search_volume": 14800,
+  "kd": 28,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": "/shop/fits/club-car/",
+  "products": [
+   "club-car-onward-2-passenger-standard-electric",
+   "club-car-onward-4-passenger-standard-lifted-electric",
+   "club-car-onward-6-passenger-standard-gas",
+   "club-car-onward-4-forward-lsv-standard-hp-lithium"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 2,
+  "name": "E-Z-GO",
+  "slug": "ezgo",
+  "url": "/brands/ezgo/",
+  "search_volume": 12100,
+  "kd": 25,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": "/shop/fits/ezgo/",
+  "products": [
+   "e-z-go-2027-rxv-2",
+   "e-z-go-2027-rxv-4",
+   "e-z-go-2027-liberty-4",
+   "e-z-go-2027-liberty-4f",
+   "e-z-go-2027-express-6"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 3,
+  "name": "Yamaha",
+  "slug": "yamaha",
+  "url": "/brands/yamaha/",
+  "search_volume": 8100,
+  "kd": 26,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": "/shop/fits/yamaha/",
+  "products": [
+   "yamaha-2027-drive2-ptv-quietech-efi",
+   "yamaha-2027-drive2-ptv-powertech-ac",
+   "yamaha-2027-drive2-ptv-powertech-li"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 4,
+  "name": "Denago",
+  "slug": "denago",
+  "url": "/brands/denago/",
+  "search_volume": 6600,
+  "kd": 12,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": "/shop/fits/denago/",
+  "products": [
+   "denago-nomad-nomad-xl",
+   "denago-rover-xl",
+   "denago-city"
+  ],
+  "internal_notice": "NHTSA recall 26V-381 (missing pedestrian warning sound) covers certain Nomad, Rover and Scout vehicles. Check VINs at nhtsa.gov/recalls."
+ },
+ {
+  "rank_by_search_demand": 5,
+  "name": "Evolution",
+  "slug": "evolution",
+  "url": "/brands/evolution/",
+  "search_volume": 4400,
+  "kd": 3,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": "/shop/fits/evolution/",
+  "products": [
+   "evolution-d5-ranger-4",
+   "evolution-d-max-series"
+  ],
+  "internal_notice": "A dealer source says Evolution stopped making LSVs. Not confirmed: ask the manufacturer before labeling any model street-legal."
+ },
+ {
+  "rank_by_search_demand": 6,
+  "name": "Kandi",
+  "slug": "kandi",
+  "url": "/brands/kandi/",
+  "search_volume": 3600,
+  "kd": 16,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": null,
+  "products": [
+   "kandi-kruiser-4pro-fwd",
+   "kandi-kruiser-6pro",
+   "kandi-innovator-e10k"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 7,
+  "name": "ICON",
+  "slug": "icon",
+  "url": "/brands/icon/",
+  "search_volume": 2900,
+  "kd": 50,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": null,
+  "products": [
+   "icon-i40",
+   "icon-i60lx"
+  ],
+  "internal_notice": "US Customs duty-evasion case EAPA 8247; no final determination found. Check status with your supplier."
+ },
+ {
+  "rank_by_search_demand": 8,
+  "name": "Bintelli",
+  "slug": "bintelli",
+  "url": "/brands/bintelli/",
+  "search_volume": 2400,
+  "kd": 31,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": null,
+  "products": [
+   "bintelli-2027-beyond-4-seater",
+   "bintelli-2027-nexus-gen2-4-seater",
+   "bintelli-2027-nexus-gen2-6-seater"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 9,
+  "name": "DACH",
+  "slug": "dach",
+  "url": "/brands/dach/",
+  "search_volume": 1900,
+  "kd": 14,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": null,
+  "products": [
+   "dach-falcon-2-2",
+   "dach-apollo"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 10,
+  "name": "Epic",
+  "slug": "epic",
+  "url": "/brands/epic/",
+  "search_volume": 1900,
+  "kd": 8,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": null,
+  "products": [
+   "epic-e40fx",
+   "epic-e60fx"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 11,
+  "name": "MadJax",
+  "slug": "madjax",
+  "url": "/brands/madjax/",
+  "search_volume": 1900,
+  "kd": 12,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": null,
+  "products": [
+   "madjax-xseries",
+   "madjax-ascent"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 12,
+  "name": "Cushman",
+  "slug": "cushman",
+  "url": "/brands/cushman/",
+  "search_volume": 1600,
+  "kd": 14,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": null,
+  "products": [
+   "cushman-shuttle-2-2-elite-lithium",
+   "cushman-hauler-800",
+   "cushman-hauler-800x"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 13,
+  "name": "GEM",
+  "slug": "gem",
+  "url": "/brands/gem/",
+  "search_volume": 1600,
+  "kd": 14,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": null,
+  "products": [
+   "gem-e2",
+   "gem-e4",
+   "gem-e6"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 14,
+  "name": "Tomberlin",
+  "slug": "tomberlin",
+  "url": "/brands/tomberlin/",
+  "search_volume": 1000,
+  "kd": 2,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": null,
+  "products": [
+   "tomberlin-e-merge-e2",
+   "tomberlin-e-merge-e4"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 15,
+  "name": "Star EV",
+  "slug": "star-ev",
+  "url": "/brands/star-ev/",
+  "search_volume": 880,
+  "kd": 6,
+  "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
+  "accessories_page": null,
+  "products": [
+   "star-ev-capella-2-2",
+   "star-ev-sirius"
+  ],
+  "internal_notice": null
+ }
+]

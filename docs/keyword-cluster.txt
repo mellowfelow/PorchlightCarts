@@ -1,0 +1,10 @@
+# keyword-cluster.txt: US golf cart shop
+# Place in docs/. Never in public/. Columns: status, keyword, URL, intent, tier, words, schema
+[UNUSED]	how much is a golf cart	/blog/golf-cart-prices/	Informational	T1	1500w	Article + FAQPage
+[UNUSED]	are golf carts street legal	/blog/street-legal-golf-cart-rules/	Informational	T1	3000w	Article + FAQPage
+[UNUSED]	do golf carts have titles	/blog/golf-cart-license-title-vin/	Informational	T1	1200w	Article + FAQPage
+[UNUSED]	how much does a golf cart weigh	/blog/golf-cart-size-weight/	Informational	T1	1000w	Article + FAQPage
+[UNUSED]	how long do golf cart batteries last	/blog/golf-cart-battery-guide/	Informational	T1	3000w	Article + FAQPage
+[UNUSED]	are denago golf carts good	/blog/denago-golf-cart-buyer-checks/	Commercial	T1	900w	Article
+[UNUSED]	how fast does a golf cart go	/blog/how-fast-do-golf-carts-go/	Informational	T1	900w	Article + FAQPage
+[UNUSED]	do you need insurance on a golf cart	/blog/golf-cart-insurance/	Informational	T1	1000w	Article + FAQPage
