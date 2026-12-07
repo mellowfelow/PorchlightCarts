@@ -1260,12 +1260,12 @@
     "street_legal_lsv": null,
     "price": {
       "your_price_usd": null,
-      "research_price_usd": 6195,
-      "research_range_usd": "$5,395–$7,475",
+      "research_price_usd": 4595,
+      "research_range_usd": "$4,495–$9,990 (gas EFI, by year/condition)",
       "currency": "USD",
       "status": "needs-your-price",
-      "research_price_type": "Market reference — other-dealer used listing",
-      "source_url": "https://www.wintersrec.com/product-category/golf-carts/used-golf-carts"
+      "research_price_type": "Market reference — live PowerSports.com listing (2022 Tempo Gas EFI)",
+      "source_url": "https://www.powersports.com/Vehicle/2022-Club+Car-Tempo-b8c85743-9229-4101-8b25-7e8c6a2f26de"
     },
     "categories": [
       "/golf-carts/used/",
@@ -1277,7 +1277,7 @@
     "images": [
       "/images/products/club-car/used-club-car-tempo-gas.webp"
     ],
-    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price cross-referenced across 3 live Winters Recreation Tempo gas listings ($5,395/$6,195/$7,475); median used."
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo of a 2022 Tempo, cropped to remove dealer branding. Price verified live on PowerSports.com: 2022 Club Car Tempo Gas EFI, $4,595 (Midwest EV, Lawton IA), matching the photographed unit's model year. Broader market range for gas Tempo $4,495–$9,990 across multiple live listings (powersports.com, Dec 2026)."
   },
   {
     "id": "used-ezgo-txt-electric",
@@ -1292,12 +1292,12 @@
     "street_legal_lsv": null,
     "price": {
       "your_price_usd": null,
-      "research_price_usd": 5399,
-      "research_range_usd": "$3,999–$6,175",
+      "research_price_usd": 6199,
+      "research_range_usd": "$5,098–$6,199",
       "currency": "USD",
       "status": "needs-your-price",
-      "research_price_type": "Market reference — golfcartsearch.com value range",
-      "source_url": "https://www.wintersrec.com/product-category/golf-carts/used-golf-carts/electric-used-golf-carts"
+      "research_price_type": "Market reference — live Autotrader listings (2019 E-Z-GO TXT)",
+      "source_url": "https://motorcycles.autotrader.com/motorcycles-for-sale/2019-e_z_go-txt-for-sale"
     },
     "categories": [
       "/golf-carts/used/",
@@ -1309,14 +1309,14 @@
     "images": [
       "/images/products/ezgo/used-ezgo-txt-electric.webp"
     ],
-    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price from golfcartsearch.com EZ-GO TXT value page ($3,999–$6,175 range), median used."
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price verified via 3 live 2019 E-Z-GO TXT listings on Autotrader Motorcycles ($5,098, $6,199, $6,199), Dec 2026."
   },
   {
     "id": "used-yamaha-drive2-gas",
     "url": "/golf-carts/used/yamaha-drive2-gas/",
     "brand": "Yamaha",
     "brand_slug": "yamaha",
-    "name": "Used 2019 Yamaha Drive2 – Gas",
+    "name": "Used Yamaha Drive2 – Gas",
     "condition": "used",
     "seats": 4,
     "power": "gas",
@@ -1324,12 +1324,12 @@
     "street_legal_lsv": null,
     "price": {
       "your_price_usd": null,
-      "research_price_usd": 7500,
-      "research_range_usd": "$7,375–$7,551",
+      "research_price_usd": 4499,
+      "research_range_usd": "$3,999–$4,699 (personal/fleet gas EFI)",
       "currency": "USD",
       "status": "needs-your-price",
-      "research_price_type": "Market reference — golfcartlab.com used-value median",
-      "source_url": "https://www.wintersrec.com/product-category/golf-carts/used-golf-carts"
+      "research_price_type": "Market reference — live PowerSports.com listing (2021 Drive2 PTV Gas EFI)",
+      "source_url": "https://www.powersports.com/vehicle/2021-yamaha-drive+2+-+ptv-219aece7-88db-4da9-972c-2fac0486caa0"
     },
     "categories": [
       "/golf-carts/used/",
@@ -1341,14 +1341,14 @@
     "images": [
       "/images/products/yamaha/used-yamaha-drive2-gas.webp"
     ],
-    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price from golfcartlab.com/trycommonplace.com used-value median range ($7,375–$7,551)."
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo of a 2019 Drive2 Gas, cropped to remove dealer branding; year dropped from the product name since the verified price source is a different (2021) unit. Price verified live on PowerSports.com: 2021 Yamaha Drive2 PTV Gas EFI, $4,499 (Sandusky, MI). Cross-referenced against a 2018 Drive2 Fleet Gas EFI at $3,999 and a 2019 Drive2 PTV Gas EFI at $4,499 (J.D. Power), Dec 2026."
   },
   {
     "id": "used-club-car-precedent-electric",
     "url": "/golf-carts/used/club-car-precedent-electric/",
     "brand": "Club Car",
     "brand_slug": "club-car",
-    "name": "Used 2022 Club Car Precedent – Electric",
+    "name": "Used Club Car Precedent – Electric",
     "condition": "used",
     "seats": 4,
     "power": "electric",
@@ -1356,12 +1356,12 @@
     "street_legal_lsv": null,
     "price": {
       "your_price_usd": null,
-      "research_price_usd": 7259,
-      "research_range_usd": null,
+      "research_price_usd": 5300,
+      "research_range_usd": "$3,200–$7,375",
       "currency": "USD",
       "status": "needs-your-price",
-      "research_price_type": "Market reference — Club Car Certified Pre-Owned starting price",
-      "source_url": "https://www.clubcar.com"
+      "research_price_type": "Market reference — live Boom & Bucket listing (2021 Precedent Electric)",
+      "source_url": "https://www.boomandbucket.com/for-sale/2021-club-car-precedent-service-trucks/a8938009"
     },
     "categories": [
       "/golf-carts/used/",
@@ -1373,7 +1373,7 @@
     "images": [
       "/images/products/club-car/used-club-car-precedent-electric.webp"
     ],
-    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price from Club Car Certified Pre-Owned Electric Models page (Starting at $7,259)."
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo of a 2022 Precedent, cropped to remove dealer branding; year dropped from the product name since the verified price source is a different (2021) unit. Price verified live on Boom & Bucket: 2021 Club Car Precedent Electric, $5,300. Broader market range $3,200–$7,375 across multiple live Precedent listings (powersports.com, golfcartresource.com), Dec 2026."
   },
   {
     "id": "used-icon-i40l-electric",
@@ -1388,12 +1388,12 @@
     "street_legal_lsv": true,
     "price": {
       "your_price_usd": null,
-      "research_price_usd": 8995,
-      "research_range_usd": null,
+      "research_price_usd": 7650,
+      "research_range_usd": "$5,808–$8,785",
       "currency": "USD",
       "status": "needs-your-price",
-      "research_price_type": "Market reference — atvtrader.com listing",
-      "source_url": "https://www.atvtrader.com"
+      "research_price_type": "Market reference — live Botero Carts listing (2023 i40L LSV)",
+      "source_url": "https://boterocarts.com/listing/used-2023-electric-icon-i40l-gallatin-tn-34169/"
     },
     "categories": [
       "/golf-carts/used/",
@@ -1406,7 +1406,7 @@
     "images": [
       "/images/products/icon/used-icon-i40l-electric.webp"
     ],
-    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: ICON EV manufacturer press photo (iconev.com product page), not a specific dealer unit. Price from atvtrader.com listing ($8,995)."
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: ICON EV manufacturer press photo (iconev.com product page), not a specific dealer unit. Price verified live on Botero Carts: 2023 ICON i40L LSV, sale price $7,650 (reg. $7,995), Gallatin TN. Broader market range $5,808–$8,785 across multiple live i40L listings, Dec 2026."
   },
   {
     "id": "used-gem-e4-electric",
@@ -1421,12 +1421,12 @@
     "street_legal_lsv": true,
     "price": {
       "your_price_usd": null,
-      "research_price_usd": 7500,
-      "research_range_usd": null,
+      "research_price_usd": 5998,
+      "research_range_usd": "$5,998–$11,950",
       "currency": "USD",
       "status": "needs-your-price",
-      "research_price_type": "Market reference — total-ind.com used listing",
-      "source_url": "https://www.total-ind.com"
+      "research_price_type": "Market reference — live PowerSports.com listing (2014 GEM e4)",
+      "source_url": "https://www.powersports.com/vehicle/2014-gem-e4-316ae374-f23f-4b1c-8bc5-6741318766d2"
     },
     "categories": [
       "/golf-carts/used/",
@@ -1439,7 +1439,7 @@
     "images": [
       "/images/products/gem/used-gem-e4-electric.webp"
     ],
-    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Polaris GEM manufacturer studio photo (gemcar.com product page), not a specific dealer unit. Price from total-ind.com used listing (~$7,500)."
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Polaris GEM manufacturer studio photo (gemcar.com product page), not a specific dealer unit. Price verified live on PowerSports.com: 2014 GEM e4, $5,998 (Austin, TX). Broader market range $5,998–$11,950 across live listings depending on battery/refurb condition, Dec 2026."
   },
   {
     "id": "used-club-car-onward-electric",
@@ -1458,8 +1458,8 @@
       "research_range_usd": null,
       "currency": "USD",
       "status": "needs-your-price",
-      "research_price_type": "Market reference — Winters Recreation listing",
-      "source_url": "https://www.wintersrec.com/product-category/golf-carts/used-golf-carts/electric-used-golf-carts"
+      "research_price_type": "Market reference — live Winters Recreation listing (this exact unit)",
+      "source_url": "https://www.wintersrec.com/product/2022-club-car-onward-electric-golf-cart-midnight-silver-2"
     },
     "categories": [
       "/golf-carts/used/",
@@ -1471,6 +1471,6 @@
     "images": [
       "/images/products/club-car/used-club-car-onward-electric.webp"
     ],
-    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price: live Winters Recreation listing ($7,995) for this exact unit photographed."
+    "internal_note": "Used-section market example (not Porchlight-owned stock). Photo: Winters Recreation listing photo, cropped to remove dealer branding. Price re-verified live Dec 2026: this exact photographed unit (SKU 15477), $7,995 (was $8,995), Winters Recreation."
   }
 ]
