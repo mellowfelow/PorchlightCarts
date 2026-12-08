@@ -248,6 +248,7 @@ export interface ProductFilters {
 
 export function filterProducts(filters: ProductFilters): Product[] {
   return getAllProducts().filter((p) => {
+    if (p.productType === 'accessory' || p.condition !== 'new') return false;
     if (filters.seats !== undefined && p.seats !== filters.seats) return false;
     if (filters.power !== undefined && p.power !== filters.power) return false;
     if (filters.use !== undefined && p.use !== filters.use) return false;

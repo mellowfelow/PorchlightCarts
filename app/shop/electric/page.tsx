@@ -11,6 +11,8 @@ export const metadata: Metadata = {
 };
 
 export default function ElectricGolfCartsPage() {
-  const products = getAllProducts().filter((p) => p.power?.startsWith('electric'));
+  const products = getAllProducts().filter(
+    (p) => p.productType !== 'accessory' && p.condition === 'new' && p.power?.startsWith('electric')
+  );
   return <ProductGridPage pageMeta={pageMeta} fallbackH1="Electric Golf Carts For Sale" products={products} />;
 }

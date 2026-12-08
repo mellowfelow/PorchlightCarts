@@ -24,11 +24,15 @@ export const metadata: Metadata = {
 };
 
 export default function GolfCartsPage() {
+  const products = getAllProducts().filter(
+    (p) => p.productType !== 'accessory' && p.condition === 'new'
+  );
+
   return (
     <ProductGridPage
       pageMeta={pageMeta}
       fallbackH1="New Golf Carts For Sale"
-      products={getAllProducts()}
+      products={products}
       heroImage={{ src: '/images/hero-golf-carts.webp', alt: 'New golf carts for sale at Porchlight Carts' }}
     />
   );
