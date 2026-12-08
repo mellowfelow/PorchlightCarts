@@ -510,7 +510,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Universal accessories that fit ICON carts',
         paragraphs: [
-          'We don\'t carry ICON-specific body parts like lift kits or windshields yet, but a number of our accessories are listed as compatible across the brands we carry, ICON included: lithium battery packages, auto-ranging battery chargers, the Classic Accessories Fairway seat blanket and enclosure, RGB LED light bars and strip kits, propane heaters, RedHawk mirrors, and several Bluetooth speaker and sound bar options.',
+          'We don\'t carry ICON-specific body parts like lift kits or windshields yet, but a number of our accessories are listed as compatible across the brands we carry, ICON included: lithium battery packages, auto-ranging battery chargers, the Classic Accessories Fairway seat blanket and enclosure, RGB LED light bars and strip kits, propane heaters, RedHawk mirrors, and several Bluetooth speaker and sound bar options. Our full ICON-compatible lineup is filtered on one page — see the link below.',
           'Fit on a universal item still comes down to your cart\'s battery voltage, body dimensions, or mounting points — confirm the specifics for your exact ICON model before ordering, or contact us and we\'ll check.',
         ],
       },
@@ -525,8 +525,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Check the voltage (for batteries and chargers) and any listed dimensions against your specific ICON model. If you\'re unsure, contact us with your model and we can confirm before you order.',
       },
     ],
-    ctaHref: '/shop/',
-    ctaLabel: 'Shop All Accessories',
+    ctaHref: '/shop/fits/icon/',
+    ctaLabel: 'Shop Accessories That Fit ICON',
   },
   {
     slug: 'best-accessories-for-kandi-golf-carts',
@@ -537,7 +537,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Universal accessories that fit Kandi carts',
         paragraphs: [
-          'Kandi is listed as a compatible brand on our universal accessories: lithium battery packages, auto-ranging battery chargers, the Classic Accessories Fairway seat blanket and enclosure, RGB LED lighting, propane heaters, universal mirrors, and our portable/mounted Bluetooth speaker options. We don\'t currently stock Kandi-specific lift kits, windshields, or rear seat kits, since those parts are built to one model\'s exact frame.',
+          'Kandi is listed as a compatible brand on our universal accessories: lithium battery packages, auto-ranging battery chargers, the Classic Accessories Fairway seat blanket and enclosure, RGB LED lighting, propane heaters, universal mirrors, and our portable/mounted Bluetooth speaker options. We don\'t currently stock Kandi-specific lift kits, windshields, or rear seat kits, since those parts are built to one model\'s exact frame. Our full Kandi-compatible lineup is filtered on one page — see the link below.',
         ],
       },
     ],
@@ -551,8 +551,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Not at this time. Lift kits, windshields, and rear seat kits in our current lineup are built for specific Club Car, E-Z-GO, and Yamaha models. Contact us if you\'re looking for something Kandi-specific and we can let you know if that changes.',
       },
     ],
-    ctaHref: '/shop/',
-    ctaLabel: 'Shop All Accessories',
+    ctaHref: '/shop/fits/kandi/',
+    ctaLabel: 'Shop Accessories That Fit Kandi',
   },
   {
     slug: 'best-accessories-for-bintelli-golf-carts',
@@ -563,7 +563,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Universal accessories that fit Bintelli carts',
         paragraphs: [
-          'Bintelli is listed as a compatible brand on our universal accessories: lithium battery packages, auto-ranging battery chargers, the Classic Accessories Fairway seat blanket and enclosure, RGB LED lighting, propane heaters, universal mirrors, and Bluetooth speaker/sound bar options. We don\'t currently carry Bintelli-specific lift kits, windshields, or rear seat kits — those are built to one model\'s exact frame and we don\'t stock a Bintelli version yet.',
+          'Bintelli is listed as a compatible brand on our universal accessories: lithium battery packages, auto-ranging battery chargers, the Classic Accessories Fairway seat blanket and enclosure, RGB LED lighting, propane heaters, universal mirrors, and Bluetooth speaker/sound bar options. We don\'t currently carry Bintelli-specific lift kits, windshields, or rear seat kits — those are built to one model\'s exact frame and we don\'t stock a Bintelli version yet. Our full Bintelli-compatible lineup is filtered on one page — see the link below.',
         ],
       },
     ],
@@ -577,8 +577,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Not currently. Those parts are model-specific, and our current lift kit and rear seat kit lineup is built for Club Car, E-Z-GO, and Yamaha models. Contact us if you\'re looking for something Bintelli-specific.',
       },
     ],
-    ctaHref: '/shop/',
-    ctaLabel: 'Shop All Accessories',
+    ctaHref: '/shop/fits/bintelli/',
+    ctaLabel: 'Shop Accessories That Fit Bintelli',
   },
   {
     slug: 'how-to-winterize-a-golf-cart',
