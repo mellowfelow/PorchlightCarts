@@ -89,7 +89,7 @@
   "search_volume": 3600,
   "kd": 16,
   "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
-  "accessories_page": null,
+  "accessories_page": "/shop/fits/kandi/",
   "products": [
    "kandi-kruiser-4pro-fwd",
    "kandi-kruiser-6pro",
@@ -105,7 +105,7 @@
   "search_volume": 2900,
   "kd": 50,
   "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
-  "accessories_page": null,
+  "accessories_page": "/shop/fits/icon/",
   "products": [
    "icon-i40",
    "icon-i60lx"
@@ -120,7 +120,7 @@
   "search_volume": 2400,
   "kd": 31,
   "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
-  "accessories_page": null,
+  "accessories_page": "/shop/fits/bintelli/",
   "products": [
    "bintelli-2027-beyond-4-seater",
    "bintelli-2027-nexus-gen2-4-seater",
@@ -136,7 +136,7 @@
   "search_volume": 1900,
   "kd": 14,
   "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
-  "accessories_page": null,
+  "accessories_page": "/shop/fits/dach/",
   "products": [
    "dach-falcon-2-2",
    "dach-apollo"
@@ -151,7 +151,7 @@
   "search_volume": 1900,
   "kd": 8,
   "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
-  "accessories_page": null,
+  "accessories_page": "/shop/fits/epic/",
   "products": [
    "epic-e40fx",
    "epic-e60fx"
@@ -181,7 +181,7 @@
   "search_volume": 1600,
   "kd": 14,
   "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
-  "accessories_page": null,
+  "accessories_page": "/shop/fits/cushman/",
   "products": [
    "cushman-shuttle-2-2-elite-lithium",
    "cushman-hauler-800",
@@ -197,7 +197,7 @@
   "search_volume": 1600,
   "kd": 14,
   "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
-  "accessories_page": null,
+  "accessories_page": "/shop/fits/gem/",
   "products": [
    "gem-e2",
    "gem-e4",
@@ -213,7 +213,7 @@
   "search_volume": 1000,
   "kd": 2,
   "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
-  "accessories_page": null,
+  "accessories_page": "/shop/fits/tomberlin/",
   "products": [
    "tomberlin-e-merge-e2",
    "tomberlin-e-merge-e4"
@@ -228,7 +228,7 @@
   "search_volume": 880,
   "kd": 6,
   "owner_authorized": "owner says they are an authorized seller; confirm for this brand",
-  "accessories_page": null,
+  "accessories_page": "/shop/fits/star-ev/",
   "products": [
    "star-ev-capella-2-2",
    "star-ev-sirius"

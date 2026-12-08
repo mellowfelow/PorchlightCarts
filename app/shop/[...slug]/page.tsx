@@ -68,9 +68,15 @@ export async function generateMetadata({
   if (slug[0] === 'fits' && slug[1]) {
     const brand = getBrand(slug[1]);
     if (brand) {
+      const title = `Accessories That Fit ${brand.name} Golf Carts`;
+      const count = getAccessoriesCompatibleWithBrand(brand.slug).length;
+      const description = `Shop ${count} ${brand.name} golf cart accessories — batteries, chargers, lift kits, seating, covers and more. Fast US shipping, order online at Porchlight Carts.`;
       return {
-        title: `Accessories That Fit ${brand.name} Golf Carts | Porchlight Carts`,
+        title,
+        description,
         alternates: { canonical: url },
+        openGraph: { title, description, url, type: 'website' },
+        twitter: { card: 'summary_large_image', title, description },
       };
     }
   }
@@ -93,13 +99,22 @@ export default async function ShopCatchAllPage({ params }: { params: Promise<{ s
   const product = getProductByUrl(url);
   if (product) {
     const brand = getBrand(product.brandSlug);
+    const category = product.categories[0] ? getPageMeta(product.categories[0]) : undefined;
     const breadcrumbSchema = {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
         { '@type': 'ListItem', position: 2, name: 'Parts & Accessories', item: `${baseUrl}/shop/` },
-        { '@type': 'ListItem', position: 3, name: product.name, item: `${baseUrl}${product.url}` },
+        ...(category
+          ? [{ '@type': 'ListItem', position: 3, name: category.name, item: `${baseUrl}${category.url}` }]
+          : []),
+        {
+          '@type': 'ListItem',
+          position: category ? 4 : 3,
+          name: product.name,
+          item: `${baseUrl}${product.url}`,
+        },
       ],
     };
     const productSchema = {
@@ -136,6 +151,14 @@ export default async function ShopCatchAllPage({ params }: { params: Promise<{ s
           <Link href="/shop/" className="hover:text-[#161B18]">
             Parts &amp; Accessories
           </Link>
+          {category && (
+            <>
+              <span aria-hidden="true">/</span>
+              <Link href={category.url} className="hover:text-[#161B18]">
+                {category.name}
+              </Link>
+            </>
+          )}
           <span aria-hidden="true">/</span>
           <span className="font-medium text-[#161B18]">{product.name}</span>
         </nav>

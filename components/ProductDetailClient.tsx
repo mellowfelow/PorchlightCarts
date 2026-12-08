@@ -4,10 +4,11 @@ import React from 'react';
 import Link from 'next/link';
 import { AlertTriangle, Check, MessageCircle, Scale, ShoppingBag } from 'lucide-react';
 import type { Brand, Product } from '@/lib/catalog';
-import { formatUsd, priceStatusLabel, getBrands } from '@/lib/catalog';
+import { formatUsd, priceStatusLabel, getBrands, getRelatedProducts } from '@/lib/catalog';
 import { waGeneralChatLink } from '@/lib/whatsapp';
 import { useStore } from './StoreProvider';
 import ProductVisual from './ProductVisual';
+import ProductCard from './ProductCard';
 
 export default function ProductDetailClient({ product, brand }: { product: Product; brand: Brand | undefined }) {
   const { addToCart, setCartOpen, compareIds, toggleCompare } = useStore();
@@ -30,8 +31,10 @@ export default function ProductDetailClient({ product, brand }: { product: Produ
     ? allBrands.filter((b) => (product.compatibleBrands ?? []).includes(b.slug))
     : [];
   const isUniversalFit = isAccessory && fitBrands.length === allBrands.length && allBrands.length > 0;
+  const relatedProducts = getRelatedProducts(product, 4);
 
   return (
+    <div>
     <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
       <div className="lg:col-span-7 lg:sticky lg:top-20">
         <div className="overflow-hidden rounded-xl border border-[#E5E3DB] bg-white">
@@ -201,6 +204,18 @@ export default function ProductDetailClient({ product, brand }: { product: Produ
           </p>
         </div>
       </div>
+    </div>
+
+    {relatedProducts.length > 0 && (
+      <div className="mt-14 border-t border-[#ECEAE3] pt-10">
+        <h2 className="font-display text-xl font-semibold text-[#161B18]">Related Products</h2>
+        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {relatedProducts.map((p) => (
+            <ProductCard key={p.id} product={p} />
+          ))}
+        </div>
+      </div>
+    )}
     </div>
   );
 }

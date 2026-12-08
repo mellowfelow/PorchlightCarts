@@ -22,10 +22,25 @@ export async function generateMetadata({
   const brand = getBrand(slug);
   if (!brand) return {};
   const pageMeta = getPageMeta(brand.url);
+  const title = pageMeta?.title || `${brand.name} Golf Carts`;
+  const description = pageMeta?.metaDescription || `${brand.name} golf carts for sale.`;
   return {
-    title: pageMeta?.title || `${brand.name} Golf Carts`,
-    description: pageMeta?.metaDescription || `${brand.name} golf carts for sale.`,
+    title,
+    description,
     alternates: { canonical: brand.url },
+    openGraph: {
+      title,
+      description,
+      url: brand.url,
+      type: 'website',
+      images: [{ url: `/images/brands-hero/${brand.slug}.webp` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [`/images/brands-hero/${brand.slug}.webp`],
+    },
   };
 }
 

@@ -227,6 +227,17 @@ export function getAccessoriesCompatibleWithBrand(brandSlug: string): Product[] 
   );
 }
 
+/** Same brand first, then same category, excluding the product itself — for a product page's "Related" section. */
+export function getRelatedProducts(product: Product, limit = 4): Product[] {
+  const all = getAllProducts().filter((p) => p.id !== product.id);
+  const sameBrand = all.filter((p) => p.brandSlug === product.brandSlug);
+  const seen = new Set(sameBrand.map((p) => p.id));
+  const sameCategory = all.filter(
+    (p) => !seen.has(p.id) && p.categories.some((c) => product.categories.includes(c))
+  );
+  return [...sameBrand, ...sameCategory].slice(0, limit);
+}
+
 export interface ProductFilters {
   seats?: number;
   power?: string;
