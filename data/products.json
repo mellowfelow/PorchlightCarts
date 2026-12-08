@@ -2338,5 +2338,939 @@
    "Fits": "Club Car Onward"
   },
   "internal_note": "Manufacturer confirmed as RedHawk. Original source (golfcarttiresupply.com) no longer shows a price (\"call for details\"). Found the identical item (SKU RAD-558, same product name/fitment) live and in stock at Revolution Golf Cars for $448.00 — used that as the verified current price."
+ },
+ {
+  "id": "acc-battery-bolt-48v-105ah",
+  "url": "/shop/batteries/lithium/bolt-48v-105ah-kit/",
+  "brand": "BOLT Energy",
+  "brand_slug": "bolt",
+  "name": "BOLT 48V Lithium Golf Cart Battery 105AH Kit — Drop in Ready",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 2495,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/bolt-48v-lithium-golf-cart-battery-105ah-kit-drop-in-ready-fits-all-carts/"
+  },
+  "categories": [
+   "/shop/batteries/lithium/"
+  ],
+  "images": [
+   "/images/products/bolt/acc-battery-bolt-48v-105ah.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Voltage": "48V",
+   "Capacity": "105Ah",
+   "Install": "Drop-in ready, no wiring changes",
+   "Fits": "All 48V golf carts"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-battery-bolt-48v-60ah",
+  "url": "/shop/batteries/lithium/bolt-48v-60ah-kit/",
+  "brand": "BOLT Energy",
+  "brand_slug": "bolt",
+  "name": "BOLT 48V Lithium Golf Cart Battery 60AH Kit — Drop in Ready",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 1865,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/bolt-48v-lithium-golf-cart-battery-60ah-kit-drop-in-ready-fits-all-carts/"
+  },
+  "categories": [
+   "/shop/batteries/lithium/"
+  ],
+  "images": [
+   "/images/products/bolt/acc-battery-bolt-48v-60ah.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Voltage": "48V",
+   "Capacity": "60Ah",
+   "Install": "Drop-in ready, no wiring changes",
+   "Fits": "All 48V golf carts (stock, non-lifted)"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-charger-allied-lithium-clubcar-48v",
+  "url": "/shop/chargers/allied-lithium-club-car-48v-round-plug/",
+  "brand": "ALLIED Lithium",
+  "brand_slug": "allied",
+  "name": "ALLIED Lithium Club Car 48-Volt Battery Charger w/ Round Plug (3-Pin, 15A)",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 358.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/lithium-club-car-48-volt-golf-cart-battery-charger-w-round-plug-3-pin-15amp/"
+  },
+  "categories": [
+   "/shop/chargers/"
+  ],
+  "images": [
+   "/images/products/allied/acc-charger-allied-lithium-clubcar-48v.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car"
+  ],
+  "specs": {
+   "Voltage": "48V",
+   "Amperage": "15A",
+   "Plug": "Round 3-Pin",
+   "Battery type": "Lithium-optimized"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-charger-lester-summit-1050w-onboard",
+  "url": "/shop/chargers/lester-summit-1050w-onboard/",
+  "brand": "Lester Electrical",
+  "brand_slug": "lester",
+  "name": "Lester Summit Series II Battery Charger — 1050W 24V/36V/48V On-Board",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 548.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/lester-summit-series-ii-battery-charger-1050w-24v-36v-48v-on-board-charger-for-all-carts/"
+  },
+  "categories": [
+   "/shop/chargers/"
+  ],
+  "images": [
+   "/images/products/lester/acc-charger-lester-summit-1050w-onboard.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Power": "1050W",
+   "Voltage": "24V / 36V / 48V auto-ranging",
+   "Mount": "On-board charger",
+   "Fits": "All carts"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-wheels-steeleng-bulldog-10-combo",
+  "url": "/shop/wheels-tires/steeleng-bulldog-10in-combo/",
+  "brand": "Steeleng",
+  "brand_slug": "steeleng",
+  "name": "Steeleng 10\" BULLDOG Gunmetal Wheels & 205/50-10 Low Profile DOT Tires — Set of 4",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 448.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/10-bulldog-gunmetal-wheels-and-205-50-10-low-profile-dot-tires-set-of-4/"
+  },
+  "categories": [
+   "/shop/wheels-tires/"
+  ],
+  "images": [
+   "/images/products/steeleng/acc-wheels-steeleng-bulldog-10-combo.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Wheel size": "10\"",
+   "Tire": "205/50-10 DOT low profile",
+   "Finish": "Gunmetal",
+   "Set": "4 wheels + tires, pre-mounted",
+   "Fits": "Non-lifted carts"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-wheels-steeleng-hd3-14-allterrain-combo",
+  "url": "/shop/wheels-tires/steeleng-hd3-14in-allterrain-combo/",
+  "brand": "Steeleng",
+  "brand_slug": "steeleng",
+  "name": "Steeleng 14\" HD3 Gloss Black Wheels & 23x10-14\" DOT All Terrain Tires — Set of 4",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 658.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/14-hd3-gloss-black-wheels-and-23x10-14-dot-all-terrain-tires-combo-set-of-4/"
+  },
+  "categories": [
+   "/shop/wheels-tires/"
+  ],
+  "images": [
+   "/images/products/steeleng/acc-wheels-steeleng-hd3-14-allterrain-combo.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Wheel size": "14\"",
+   "Tire": "23x10-14 DOT all terrain",
+   "Finish": "Gloss Black",
+   "Set": "4 wheels + tires, pre-mounted",
+   "Fits": "Lifted carts"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-liftkit-madjax-4in-yamaha-drive2",
+  "url": "/shop/lift-kits/madjax-4in-king-xd-yamaha-drive2/",
+  "brand": "MadJax",
+  "brand_slug": "madjax",
+  "name": "MadJax 4\" King XD A-Arm Lift Kit — Yamaha Drive2",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 755.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/madjax-4-king-xd-yamaha-drive-2-lift-kit-a-arm/"
+  },
+  "categories": [
+   "/shop/lift-kits/"
+  ],
+  "images": [
+   "/images/products/madjax/acc-liftkit-madjax-4in-yamaha-drive2.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "yamaha"
+  ],
+  "specs": {
+   "Lift height": "4\"",
+   "Type": "A-Arm",
+   "Fits": "Yamaha Drive2, 2017+ electric w/ independent rear suspension"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-liftkit-madjax-5in-ezgo-txt",
+  "url": "/shop/lift-kits/madjax-5in-king-xd-ezgo-txt/",
+  "brand": "MadJax",
+  "brand_slug": "madjax",
+  "name": "MadJax 5\" King XD A-Arm Lift Kit — E-Z-GO TXT (2014+)",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 592.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/madjax-5-king-xd-ezgo-txt-a-arm-lift-kit-fits-2014/"
+  },
+  "categories": [
+   "/shop/lift-kits/"
+  ],
+  "images": [
+   "/images/products/madjax/acc-liftkit-madjax-5in-ezgo-txt.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "ezgo"
+  ],
+  "specs": {
+   "Lift height": "5\"",
+   "Type": "A-Arm",
+   "Fits": "E-Z-GO TXT, 2014+"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-seat-steeleng-nomad-rearseat-ezgo-txt",
+  "url": "/shop/seats/steeleng-nomad-rear-seat-ezgo-txt/",
+  "brand": "Steeleng",
+  "brand_slug": "steeleng",
+  "name": "Steeleng NOMAD Rear Seat Kit, Factory White — E-Z-GO TXT/Medalist/PDS",
+  "condition": "new",
+  "seats": 2,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 368.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/ezgo-txt-rear-seat-kit-factory-white-matches-oem-seat-color-flip-seat-w-cargo-bed-free-grab-bar/"
+  },
+  "categories": [
+   "/shop/seats/"
+  ],
+  "images": [
+   "/images/products/steeleng/acc-seat-steeleng-nomad-rearseat-ezgo-txt.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "ezgo"
+  ],
+  "specs": {
+   "Style": "Flip seat w/ cargo bed",
+   "Color": "Factory White (matches OEM)",
+   "Includes": "Free grab bar",
+   "Fits": "E-Z-GO TXT/Medalist/PDS"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-seatcover-madjax-riptide-twotone",
+  "url": "/shop/seats/madjax-riptide-two-tone-seat-covers/",
+  "brand": "MadJax",
+  "brand_slug": "madjax",
+  "name": "MadJax Riptide Two-Tone Rear Seat Covers",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 181.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/madjax-riptide-two-tone-rear-seat-covers-chose-your-colors/"
+  },
+  "categories": [
+   "/shop/seats/"
+  ],
+  "images": [
+   "/images/products/madjax/acc-seatcover-madjax-riptide-twotone.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Style": "Two-tone, color options",
+   "Fits": "Universal rear seat kits"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-cover-redhawk-6passenger-storage",
+  "url": "/shop/covers-enclosures/redhawk-6-passenger-storage-cover/",
+  "brand": "RedHawk",
+  "brand_slug": "redhawk",
+  "name": "RedHawk 6-Passenger Golf Cart Storage Cover (Fits up to 119\" Tops)",
+  "condition": "new",
+  "seats": 6,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 158.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/universal-6-passenger-golf-cart-storage-cover-fits-up-to-119-long-tops/"
+  },
+  "categories": [
+   "/shop/covers-enclosures/"
+  ],
+  "images": [
+   "/images/products/redhawk/acc-cover-redhawk-6passenger-storage.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Fits": "6-passenger carts with up to 119\" long tops",
+   "Use": "Storage / rain cover"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-enclosure-redhawk-deluxe-driveable-88in",
+  "url": "/shop/covers-enclosures/redhawk-deluxe-driveable-enclosure-88in/",
+  "brand": "RedHawk",
+  "brand_slug": "redhawk",
+  "name": "RedHawk Deluxe Driveable Golf Cart Enclosure — For 88\" Cart Top",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 318.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/universal-deluxe-driveable-golf-cart-enclosure-for-carts-with-88-top-tan/"
+  },
+  "categories": [
+   "/shop/covers-enclosures/"
+  ],
+  "images": [
+   "/images/products/redhawk/acc-enclosure-redhawk-deluxe-driveable-88in.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Style": "Driveable, zip-up enclosure",
+   "Fits": "Carts with 88\" tops",
+   "Use": "Drive with enclosure installed"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-windshield-steeleng-yamaha-drive2-tinted",
+  "url": "/shop/windshields-mirrors/steeleng-yamaha-drive2-tinted-windshield/",
+  "brand": "Steeleng",
+  "brand_slug": "steeleng",
+  "name": "Steeleng Yamaha Drive (G29) & Drive2 Folding Tinted Windshield — Acrylic",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 128.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/yamaha-drive-g29-folding-tinted-windshield-acrylic/"
+  },
+  "categories": [
+   "/shop/windshields-mirrors/"
+  ],
+  "images": [
+   "/images/products/steeleng/acc-windshield-steeleng-yamaha-drive2-tinted.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "yamaha"
+  ],
+  "specs": {
+   "Material": "Acrylic",
+   "Tint": "Tinted",
+   "Style": "Folding",
+   "Fits": "Yamaha Drive (G29) & Drive2"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-mirrors-redhawk-side-mirrors-set",
+  "url": "/shop/windshields-mirrors/redhawk-side-mirrors-set/",
+  "brand": "RedHawk",
+  "brand_slug": "redhawk",
+  "name": "RedHawk Golf Cart Mirrors — Set of 2 Side Mirrors (Passenger & Driver's Side)",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 48.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/golf-cart-mirrors-set-golf-cart-side-mirrors-passenger-and-drivers-side/"
+  },
+  "categories": [
+   "/shop/windshields-mirrors/"
+  ],
+  "images": [
+   "/images/products/redhawk/acc-mirrors-redhawk-side-mirrors-set.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Style": "Folding side mirrors",
+   "Set": "2 (driver + passenger)",
+   "Fits": "Universal"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-heater-coleman-propane-cupholder",
+  "url": "/shop/comfort/coleman-portable-propane-heater/",
+  "brand": "Coleman",
+  "brand_slug": "coleman",
+  "name": "Coleman Portable Propane Golf Cart Heater w/ Cup Holder Adapter",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 84.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/portable-propane-golf-cart-heater-w-cup-holder-adapter-fits-all-carts/"
+  },
+  "categories": [
+   "/shop/comfort/"
+  ],
+  "images": [
+   "/images/products/coleman/acc-heater-coleman-propane-cupholder.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Fuel": "Propane",
+   "Mount": "Cup holder adapter",
+   "Ignition": "Piezo match-light",
+   "Fits": "All carts"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-fan-rhoxair-48v-cabin",
+  "url": "/shop/comfort/rhoxair-48v-cabin-fan/",
+  "brand": "RHOX",
+  "brand_slug": "rhox",
+  "name": "RHOXAir Golf Cart Cabin Cooling Fan (48V Electric Carts)",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 198.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/rhoxair-golf-cart-fan-fits-electric-carts-48v-fan-golf-cart-air-conditioner/"
+  },
+  "categories": [
+   "/shop/comfort/"
+  ],
+  "images": [
+   "/images/products/rhox/acc-fan-rhoxair-48v-cabin.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha"
+  ],
+  "specs": {
+   "Voltage": "48V",
+   "Type": "Cabin cooling fan",
+   "Fits": "Electric carts (Club Car, E-Z-GO, Yamaha)"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-lightkit-rhox-utility-bar-toggle",
+  "url": "/shop/light-kits/rhox-led-utility-wiring-kit-toggle/",
+  "brand": "RHOX",
+  "brand_slug": "rhox",
+  "name": "RHOX LED Utility Light Bar & Spotlight Wiring Kit with Toggle Switch",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 58.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/golf-cart-led-utility-wiring-kit-with-toggle-switch/"
+  },
+  "categories": [
+   "/shop/light-kits/"
+  ],
+  "images": [
+   "/images/products/rhox/acc-lightkit-rhox-utility-bar-toggle.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Switch": "Toggle switch",
+   "Use": "LED utility light bar / spotlight wiring",
+   "Fits": "Universal"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-lightkit-steeleng-yamaha-driveg29",
+  "url": "/shop/light-kits/steeleng-yamaha-drive-g29-led-kit/",
+  "brand": "Steeleng",
+  "brand_slug": "steeleng",
+  "name": "Steeleng Yamaha Drive/G29 LED Light Kit",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 128.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/sgc-yamaha-drive-g29-golf-cart-led-light-kit/"
+  },
+  "categories": [
+   "/shop/light-kits/"
+  ],
+  "images": [
+   "/images/products/steeleng/acc-lightkit-steeleng-yamaha-driveg29.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "yamaha"
+  ],
+  "specs": {
+   "Type": "LED headlight/taillight kit",
+   "Fits": "Yamaha Drive/G29"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-speaker-boss-12in-bluetooth",
+  "url": "/shop/interior-audio/boss-12in-bluetooth-speaker/",
+  "brand": "BOSS",
+  "brand_slug": "boss",
+  "name": "BOSS 12\" Portable Golf Cart Speaker (w/ Bluetooth)",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 78.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/boss-12-portable-golf-cart-speaker-w-bluetooth/"
+  },
+  "categories": [
+   "/shop/interior-audio/"
+  ],
+  "images": [
+   "/images/products/boss/acc-speaker-boss-12in-bluetooth.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Size": "12\"",
+   "Connectivity": "Bluetooth",
+   "Style": "Portable",
+   "Fits": "Universal"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
+ },
+ {
+  "id": "acc-soundbar-ecoxgear-33in-bluetooth",
+  "url": "/shop/interior-audio/ecoxgear-33in-sound-bar/",
+  "brand": "EcoXGear",
+  "brand_slug": "ecoxgear",
+  "name": "ECOXGEAR 33\" Golf Cart Sound Bar SoundExtreme Speaker System (Bluetooth w/ RGB Lights)",
+  "condition": "new",
+  "seats": null,
+  "power": null,
+  "use": null,
+  "street_legal_lsv": null,
+  "price": {
+   "your_price_usd": null,
+   "research_price_usd": 528.95,
+   "research_range_usd": null,
+   "currency": "USD",
+   "status": "researched-maker-price",
+   "research_price_type": "Retailer listing — Golf Cart Tire Supply",
+   "source_url": "https://www.golfcarttiresupply.com/ecoxgear-33-golf-cart-sound-bar-soundextreme-speaker-system-bluetooth-w-rgb-lights/"
+  },
+  "categories": [
+   "/shop/interior-audio/"
+  ],
+  "images": [
+   "/images/products/ecoxgear/acc-soundbar-ecoxgear-33in-bluetooth.webp"
+  ],
+  "product_type": "accessory",
+  "compatible_brands": [
+   "club-car",
+   "ezgo",
+   "yamaha",
+   "denago",
+   "evolution",
+   "kandi",
+   "icon",
+   "bintelli",
+   "dach",
+   "epic",
+   "madjax",
+   "cushman",
+   "gem",
+   "tomberlin",
+   "star-ev"
+  ],
+  "specs": {
+   "Size": "33\"",
+   "Connectivity": "Bluetooth",
+   "Lighting": "RGB",
+   "Fits": "Universal"
+  },
+  "internal_note": "Verified December 2026, golfcarttiresupply.com live listing."
  }
 ]
