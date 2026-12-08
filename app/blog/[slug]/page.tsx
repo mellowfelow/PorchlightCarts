@@ -55,10 +55,24 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     ],
   };
 
+  const faqSchema =
+    post.faq && post.faq.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: post.faq.map((item) => ({
+            '@type': 'Question',
+            name: item.q,
+            acceptedAnswer: { '@type': 'Answer', text: item.a },
+          })),
+        }
+      : null;
+
   return (
     <article className="mx-auto max-w-[820px] px-4 py-12 sm:px-6">
       <JsonLd data={articleSchema} />
       <JsonLd data={breadcrumbSchema} />
+      {faqSchema && <JsonLd data={faqSchema} />}
 
       <Link href="/blog/" className="text-xs font-medium text-[#1B4332] hover:underline">
         ← All Guides
@@ -87,16 +101,32 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         ))}
       </div>
 
+      {post.faq && post.faq.length > 0 && (
+        <div className="mt-12">
+          <h2 className="font-display text-xl font-semibold text-[#161B18] sm:text-2xl">
+            Frequently asked questions
+          </h2>
+          <div className="mt-4 space-y-5">
+            {post.faq.map((item) => (
+              <div key={item.q}>
+                <div className="text-[15px] font-semibold text-[#161B18]">{item.q}</div>
+                <p className="mt-1.5 text-[15px] leading-relaxed text-[#3F4742]">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
       <div className="mt-12 rounded-xl border border-[#E5E3DB] bg-[#F2F1EC] p-6">
         <h3 className="font-display text-lg font-semibold text-[#161B18]">
-          Ready to explore models in stock?
+          {post.ctaHref ? 'Ready to shop this category?' : 'Ready to explore models in stock?'}
         </h3>
         <div className="mt-4 flex flex-wrap gap-3">
           <Link
-            href="/golf-carts/"
+            href={post.ctaHref || '/golf-carts/'}
             className="rounded-md bg-[#1B4332] px-4 py-2.5 text-xs font-medium text-white hover:bg-[#143326]"
           >
-            Shop Golf Carts
+            {post.ctaLabel || 'Shop Golf Carts'}
           </Link>
           <Link
             href="/contact/"
