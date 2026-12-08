@@ -5,6 +5,7 @@
 ## Primary Pages
 - Home: https://porchlightcarts.com/
 - Shop All Inventory: https://porchlightcarts.com/shop/
+- New Golf Carts: https://porchlightcarts.com/shop/new/
 - Electric Golf Carts: https://porchlightcarts.com/shop/electric/
 - Street-Legal LSVs: https://porchlightcarts.com/shop/street-legal/
 - Gas Golf Carts: https://porchlightcarts.com/shop/gas/

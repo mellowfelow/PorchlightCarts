@@ -42,6 +42,7 @@ writeFile(
 ## Primary Pages
 - Home: ${origin}/
 - Shop All Inventory: ${origin}/shop/
+- New Golf Carts: ${origin}/shop/new/
 - Electric Golf Carts: ${origin}/shop/electric/
 - Street-Legal LSVs: ${origin}/shop/street-legal/
 - Gas Golf Carts: ${origin}/shop/gas/

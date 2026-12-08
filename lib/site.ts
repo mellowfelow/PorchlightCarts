@@ -53,7 +53,8 @@ export const SITE = {
       label: 'Shop',
       href: '/shop/',
       children: [
-        { label: 'New Golf Carts', href: '/shop/' },
+        { label: 'Shop All', href: '/shop/' },
+        { label: 'New Golf Carts', href: '/shop/new/' },
         { label: 'Used Golf Carts', href: '/shop/used/' },
         { label: 'Street-Legal (LSV)', href: '/shop/street-legal/' },
         { label: 'Utility', href: '/shop/utility/' },

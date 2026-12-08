@@ -77,47 +77,40 @@
   },
   {
     "url": "/shop/",
-    "name": "New carts (shop all new)",
+    "name": "Shop (all products)",
     "type": "Category",
     "intent": "Transactional",
-    "title": "New Golf Carts For Sale",
-    "h1": "New Golf Carts For Sale: Compare Models",
-    "meta_description": "New Golf Carts For Sale: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+    "title": "Golf Cart Store: Shop New, Used & Accessories",
+    "h1": "Shop Golf Carts & Accessories",
+    "meta_description": "Shop new and used golf carts plus batteries, chargers, lift kits and more. Filter by brand, seats, power and condition. Browse the full catalog today.",
     "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
-    "primary_keyword": "new golf carts for sale",
+    "primary_keyword": "golf cart store",
     "keywords": [
       {
-        "keyword": "new golf carts for sale",
-        "volume": 2400,
-        "kd": 25,
+        "keyword": "golf cart store",
+        "volume": 4400,
+        "kd": 31,
         "role": "Primary",
         "refreshed": "yes"
       },
       {
-        "keyword": "new golf carts for sale near me",
-        "volume": 1000,
-        "kd": 20,
+        "keyword": "golf cart shop",
+        "volume": 590,
+        "kd": 56,
         "role": "Secondary",
         "refreshed": "yes"
       },
       {
-        "keyword": "golf cart for sale new",
-        "volume": 720,
-        "kd": 12,
+        "keyword": "shop golf carts",
+        "volume": 210,
+        "kd": 39,
         "role": "Secondary",
         "refreshed": "yes"
       },
       {
-        "keyword": "new golf cart for sale",
-        "volume": 480,
-        "kd": 17,
-        "role": "Secondary",
-        "refreshed": "yes"
-      },
-      {
-        "keyword": "golf carts new for sale",
-        "volume": 480,
-        "kd": 4,
+        "keyword": "golf carts and accessories",
+        "volume": 40,
+        "kd": 49,
         "role": "Secondary",
         "refreshed": "yes"
       }
@@ -3242,6 +3235,54 @@
         "keyword": "gem golf cart parts",
         "volume": 70,
         "kd": 9,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/new/",
+    "name": "New golf carts",
+    "type": "Category",
+    "intent": "Transactional",
+    "title": "New Golf Carts For Sale",
+    "h1": "New Golf Carts For Sale: Compare Models",
+    "meta_description": "New Golf Carts For Sale: compare models by seats, power and brand. See prices and check street-legal status before you buy. Browse carts today.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "new golf carts for sale",
+    "keywords": [
+      {
+        "keyword": "new golf carts for sale",
+        "volume": 2400,
+        "kd": 25,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "new golf carts for sale near me",
+        "volume": 1000,
+        "kd": 20,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "golf cart for sale new",
+        "volume": 720,
+        "kd": 12,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "new golf cart for sale",
+        "volume": 480,
+        "kd": 17,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "golf carts new for sale",
+        "volume": 480,
+        "kd": 4,
         "role": "Secondary",
         "refreshed": "yes"
       }

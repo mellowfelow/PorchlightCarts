@@ -17,7 +17,7 @@ import FaqAccordion from './FaqAccordion';
 const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
 const CATEGORY_CARDS = [
-  { label: 'New Golf Carts', href: '/shop/', icon: Sparkles, tone: 'dark' as const },
+  { label: 'New Golf Carts', href: '/shop/new/', icon: Sparkles, tone: 'dark' as const },
   { label: 'Used Golf Carts', href: '/shop/used/', icon: RotateCcw, tone: 'light' as const },
   { label: 'Street-Legal (LSV)', href: '/shop/street-legal/', icon: ShieldCheck, tone: 'dark' as const },
   { label: 'Utility', href: '/shop/utility/', icon: Wrench, tone: 'light' as const },
@@ -27,7 +27,10 @@ const CATEGORY_CARDS = [
 
 export default function HomeShowcaseClient() {
   const prefersReducedMotion = useReducedMotion();
-  const products = useMemo(() => getAllProducts(), []);
+  const products = useMemo(
+    () => getAllProducts().filter((p) => p.productType !== 'accessory' && p.condition === 'new'),
+    []
+  );
   const brands = useMemo(() => getBrands(), []);
   const [visibleCount] = useState(8);
 

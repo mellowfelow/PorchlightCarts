@@ -8,8 +8,13 @@
     {
       "label": "Golf Carts",
       "url": "/shop/",
-      "primary_keyword": "new golf carts for sale",
+      "primary_keyword": "golf cart store",
       "children": [
+        {
+          "label": "New",
+          "url": "/shop/new/",
+          "primary_keyword": "new golf carts for sale"
+        },
         {
           "label": "Used",
           "url": "/shop/used/",
@@ -425,7 +430,7 @@
   },
   "rules": [
     "One URL per product; brand, seats, power, use and condition are filters.",
-    "/shop/ is the new-cart catalog. /shop/used/ is the used catalog.",
+    "/shop/ is the full catalog (new + used carts + accessories). /shop/new/ is the new-cart catalog. /shop/used/ is the used catalog.",
     "Only pages listed in navigation are indexable collections. Canonicalize or noindex other filter combinations.",
     "Label a cart street-legal only if the maker certifies it as an LSV (17-digit VIN).",
     "null means unknown: hide the field until confirmed. Never guess.",

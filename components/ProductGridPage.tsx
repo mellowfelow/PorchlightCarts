@@ -30,6 +30,19 @@ const USE_LABELS: Record<string, string> = {
   'commercial-shuttle': 'Commercial Shuttle',
 };
 
+type MacroCategory = 'new' | 'used' | 'accessories';
+
+const CATEGORY_LABELS: Record<MacroCategory, string> = {
+  new: 'New Golf Carts',
+  used: 'Used Golf Carts',
+  accessories: 'Parts & Accessories',
+};
+
+function macroCategory(p: Product): MacroCategory {
+  if (p.productType === 'accessory') return 'accessories';
+  return p.condition === 'used' ? 'used' : 'new';
+}
+
 function FilterChip({
   active,
   onClick,
@@ -62,6 +75,7 @@ export default function ProductGridPage({
   emptyMessage,
   heroImage,
 }: ProductGridPageProps) {
+  const [category, setCategory] = useState<MacroCategory | null>(null);
   const [brand, setBrand] = useState<string | null>(null);
   const [seats, setSeats] = useState<number | null>(null);
   const [power, setPower] = useState<PowerGroup | null>(null);
@@ -69,26 +83,50 @@ export default function ProductGridPage({
   const [lsvOnly, setLsvOnly] = useState(false);
   const [page, setPage] = useState(1);
 
-  const brands = useMemo(() => Array.from(new Set(products.map((p) => p.brand))).sort(), [products]);
+  const categoryCounts = useMemo(() => {
+    const counts: Record<MacroCategory, number> = { new: 0, used: 0, accessories: 0 };
+    for (const p of products) counts[macroCategory(p)] += 1;
+    return counts;
+  }, [products]);
+  const categoriesPresent = useMemo(
+    () => (Object.entries(categoryCounts) as [MacroCategory, number][]).filter(([, n]) => n > 0),
+    [categoryCounts]
+  );
+
+  const categoryFiltered = useMemo(
+    () => (category ? products.filter((p) => macroCategory(p) === category) : products),
+    [products, category]
+  );
+
+  const brands = useMemo(
+    () => Array.from(new Set(categoryFiltered.map((p) => p.brand))).sort(),
+    [categoryFiltered]
+  );
   const seatOptions = useMemo(
     () =>
-      Array.from(new Set(products.map((p) => p.seats).filter((s): s is number => s != null))).sort(
+      Array.from(new Set(categoryFiltered.map((p) => p.seats).filter((s): s is number => s != null))).sort(
         (a, b) => a - b
       ),
-    [products]
+    [categoryFiltered]
   );
   const powerOptions = useMemo(
-    () => Array.from(new Set(products.map((p) => powerGroup(p.power)).filter((p): p is PowerGroup => p != null))),
-    [products]
+    () =>
+      Array.from(
+        new Set(categoryFiltered.map((p) => powerGroup(p.power)).filter((p): p is PowerGroup => p != null))
+      ),
+    [categoryFiltered]
   );
   const useOptions = useMemo(
-    () => Array.from(new Set(products.map((p) => p.use).filter((u): u is string => u != null))),
-    [products]
+    () => Array.from(new Set(categoryFiltered.map((p) => p.use).filter((u): u is string => u != null))),
+    [categoryFiltered]
   );
-  const lsvCount = useMemo(() => products.filter((p) => p.streetLegalLsv === true).length, [products]);
+  const lsvCount = useMemo(
+    () => categoryFiltered.filter((p) => p.streetLegalLsv === true).length,
+    [categoryFiltered]
+  );
 
   const filtered = useMemo(() => {
-    return products.filter((p) => {
+    return categoryFiltered.filter((p) => {
       if (brand && p.brand !== brand) return false;
       if (seats !== null && p.seats !== seats) return false;
       if (power && powerGroup(p.power) !== power) return false;
@@ -96,14 +134,16 @@ export default function ProductGridPage({
       if (lsvOnly && p.streetLegalLsv !== true) return false;
       return true;
     });
-  }, [products, brand, seats, power, use, lsvOnly]);
+  }, [categoryFiltered, brand, seats, power, use, lsvOnly]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
   const pageItems = filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE);
-  const hasFilters = Boolean(brand) || seats !== null || Boolean(power) || Boolean(use) || lsvOnly;
+  const hasFilters =
+    Boolean(category) || Boolean(brand) || seats !== null || Boolean(power) || Boolean(use) || lsvOnly;
 
   function clearFilters() {
+    setCategory(null);
     setBrand(null);
     setSeats(null);
     setPower(null);
@@ -112,8 +152,24 @@ export default function ProductGridPage({
     setPage(1);
   }
 
+  function resetFacets() {
+    setBrand(null);
+    setSeats(null);
+    setPower(null);
+    setUse(null);
+    setLsvOnly(false);
+    setPage(1);
+  }
+
+  const itemLabel = category === 'accessories' ? 'product' : 'cart';
+  const showCategoryBar = categoriesPresent.length > 1;
   const showFilterBar =
-    brands.length > 1 || seatOptions.length > 1 || powerOptions.length > 1 || useOptions.length > 1 || lsvCount > 0;
+    showCategoryBar ||
+    brands.length > 1 ||
+    seatOptions.length > 1 ||
+    powerOptions.length > 1 ||
+    useOptions.length > 1 ||
+    lsvCount > 0;
 
   return (
     <div className="mx-auto max-w-[1300px] px-4 py-12 sm:px-6">
@@ -139,6 +195,20 @@ export default function ProductGridPage({
             <SlidersHorizontal className="h-3.5 w-3.5" />
             Filter
           </span>
+
+          {showCategoryBar &&
+            categoriesPresent.map(([cat, count]) => (
+              <FilterChip
+                key={cat}
+                active={category === cat}
+                onClick={() => {
+                  setCategory(category === cat ? null : cat);
+                  resetFacets();
+                }}
+              >
+                {CATEGORY_LABELS[cat]} ({count})
+              </FilterChip>
+            ))}
 
           {seatOptions.map((s) => (
             <FilterChip
@@ -221,14 +291,15 @@ export default function ProductGridPage({
           )}
 
           <span className="ml-auto text-xs text-[#525C55] tabular-nums">
-            {filtered.length} cart{filtered.length === 1 ? '' : 's'}
+            {filtered.length} {itemLabel}
+            {filtered.length === 1 ? '' : 's'}
           </span>
         </div>
       )}
 
       {filtered.length === 0 ? (
         <p className="mt-8 text-sm text-[#525C55]">
-          {emptyMessage || 'No matching carts are listed yet.'}{' '}
+          {emptyMessage || `No matching ${itemLabel}s are listed yet.`}{' '}
           <Link href="/contact/" className="font-medium text-[#1B4332] hover:underline">
             Contact us
           </Link>{' '}

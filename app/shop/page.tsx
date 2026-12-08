@@ -4,36 +4,32 @@ import ProductGridPage from '@/components/ProductGridPage';
 
 const pageMeta = getPageMeta('/shop/');
 
-const golfCartsTitle = pageMeta?.title || 'New Golf Carts For Sale';
+const shopTitle = pageMeta?.title || 'Shop Golf Carts & Accessories';
 
 export const metadata: Metadata = {
-  title: golfCartsTitle,
+  title: shopTitle,
   description: pageMeta?.metaDescription,
   alternates: { canonical: '/shop/' },
   openGraph: {
-    title: golfCartsTitle,
+    title: shopTitle,
     description: pageMeta?.metaDescription,
     url: '/shop/',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: golfCartsTitle,
+    title: shopTitle,
     description: pageMeta?.metaDescription,
   },
 };
 
-export default function GolfCartsPage() {
-  const products = getAllProducts().filter(
-    (p) => p.productType !== 'accessory' && p.condition === 'new'
-  );
-
+export default function ShopPage() {
   return (
     <ProductGridPage
       pageMeta={pageMeta}
-      fallbackH1="New Golf Carts For Sale"
-      products={products}
-      heroImage={{ src: '/images/hero-golf-carts.webp', alt: 'New golf carts for sale at Porchlight Carts' }}
+      fallbackH1="Shop Golf Carts & Accessories"
+      products={getAllProducts()}
+      heroImage={{ src: '/images/hero-golf-carts.webp', alt: 'Golf carts and accessories for sale at Porchlight Carts' }}
     />
   );
 }
