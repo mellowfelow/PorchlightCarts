@@ -18,12 +18,12 @@ import ProductDetailClient from '@/components/ProductDetailClient';
 import ProductGridPage from '@/components/ProductGridPage';
 
 function urlFromSlug(slug: string[]): string {
-  return `/shop/${slug.join('/')}/`;
+  return `/parts-and-accessories/${slug.join('/')}/`;
 }
 
 export function generateStaticParams() {
   const productParams = getAllProducts()
-    .filter((p) => p.url.startsWith('/shop/'))
+    .filter((p) => p.url.startsWith('/parts-and-accessories/'))
     .map((p) => ({ slug: p.url.split('/').filter(Boolean).slice(1) }));
 
   const categoryParams = getBrands()
@@ -105,7 +105,7 @@ export default async function ShopCatchAllPage({ params }: { params: Promise<{ s
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
-        { '@type': 'ListItem', position: 2, name: 'Parts & Accessories', item: `${baseUrl}/shop/` },
+        { '@type': 'ListItem', position: 2, name: 'Parts & Accessories', item: `${baseUrl}/parts-and-accessories/` },
         ...(category
           ? [{ '@type': 'ListItem', position: 3, name: category.name, item: `${baseUrl}${category.url}` }]
           : []),
@@ -148,7 +148,7 @@ export default async function ShopCatchAllPage({ params }: { params: Promise<{ s
             Home
           </Link>
           <span aria-hidden="true">/</span>
-          <Link href="/shop/" className="hover:text-[#161B18]">
+          <Link href="/parts-and-accessories/" className="hover:text-[#161B18]">
             Parts &amp; Accessories
           </Link>
           {category && (
@@ -168,7 +168,7 @@ export default async function ShopCatchAllPage({ params }: { params: Promise<{ s
     );
   }
 
-  // 2. "Shop by Cart Make" fitment hub, e.g. /shop/fits/icon/ — cross-cuts every category by compatibility.
+  // 2. "Shop by Cart Make" fitment hub, e.g. /parts-and-accessories/fits/icon/ — cross-cuts every category by compatibility.
   if (slug[0] === 'fits' && slug.length === 2) {
     const brand = getBrand(slug[1]);
     if (!brand) notFound();
@@ -183,7 +183,7 @@ export default async function ShopCatchAllPage({ params }: { params: Promise<{ s
               Home
             </Link>
             <span aria-hidden="true">/</span>
-            <Link href="/shop/" className="hover:text-[#161B18]">
+            <Link href="/parts-and-accessories/" className="hover:text-[#161B18]">
               Parts &amp; Accessories
             </Link>
             <span aria-hidden="true">/</span>
@@ -200,7 +200,7 @@ export default async function ShopCatchAllPage({ params }: { params: Promise<{ s
     );
   }
 
-  // 3. Regular category page, e.g. /shop/batteries/lithium/.
+  // 3. Regular category page, e.g. /parts-and-accessories/batteries/lithium/.
   const pageMeta = getPageMeta(url);
   if (!pageMeta) notFound();
   const products = getProductsByCategoryUrl(url);
@@ -213,7 +213,7 @@ export default async function ShopCatchAllPage({ params }: { params: Promise<{ s
             Home
           </Link>
           <span aria-hidden="true">/</span>
-          <Link href="/shop/" className="hover:text-[#161B18]">
+          <Link href="/parts-and-accessories/" className="hover:text-[#161B18]">
             Parts &amp; Accessories
           </Link>
           <span aria-hidden="true">/</span>

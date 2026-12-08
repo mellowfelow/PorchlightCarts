@@ -5,14 +5,13 @@
 ## Primary Pages
 - Home: https://porchlightcarts.com/
 - Shop All Inventory: https://porchlightcarts.com/shop/
-- Electric Golf Carts: https://porchlightcarts.com/shop/electric-golf-carts/
-- Street-Legal LSVs: https://porchlightcarts.com/shop/street-legal-lsv/
-- Lifted & All-Terrain Carts: https://porchlightcarts.com/shop/lifted-off-road/
-- Gas Golf Carts: https://porchlightcarts.com/shop/gas-golf-carts/
-- Parts & Accessories: https://porchlightcarts.com/shop/parts-accessories/
+- Electric Golf Carts: https://porchlightcarts.com/shop/electric/
+- Street-Legal LSVs: https://porchlightcarts.com/shop/street-legal/
+- Gas Golf Carts: https://porchlightcarts.com/shop/gas/
+- Used Golf Carts: https://porchlightcarts.com/shop/used/
+- Parts & Accessories: https://porchlightcarts.com/parts-and-accessories/
 - Brands We Carry: https://porchlightcarts.com/brands/
 - Compare Golf Carts & Accessory Compatibility Tool: https://porchlightcarts.com/compare/
-- Pay in 4 Financing: https://porchlightcarts.com/financing/
 - Buyer Guides & Blog: https://porchlightcarts.com/blog/
 - About Us: https://porchlightcarts.com/about/
 - Frequently Asked Questions (FAQ): https://porchlightcarts.com/faq/
@@ -23,7 +22,7 @@
 - Country: United States (USD)
 - Minimum Order: $200 USD
 - Shipping: Auto-calculated at checkout from exact 5-digit US ZIP code, state corridor, vehicle wheelbase, and weight (covers all 50 states, DC, and PR)
-- Payment Methods: Bank Transfer (ACH/Wire), Apple Pay, Chime, Zelle, Cash App, Pay in 4 Financing, Cryptocurrency (10% discount). Credit/Debit Card currently under maintenance.
+- Payment Methods: Bank Transfer (ACH/Wire), Apple Pay, Chime, Zelle, Cash App, Cryptocurrency (10% discount). Credit/Debit Card currently under maintenance.
 - Direct Phone / WhatsApp: +1 626 686-4650
 - Email: sales@porchlightcarts.com
 

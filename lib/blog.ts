@@ -222,7 +222,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Check the charging port on your current charger or the cart\'s manual — common types are SB50, Delta-Q style, and round 3-pin connectors. If you\'re not sure, contact us with your cart\'s brand and model and we can help confirm.',
       },
     ],
-    ctaHref: '/shop/chargers/',
+    ctaHref: '/parts-and-accessories/chargers/',
     ctaLabel: 'Shop Battery Chargers',
   },
   {
@@ -254,7 +254,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Turf tires use a smooth tread designed not to tear up grass on a golf course. Street tires are DOT-rated with a tread pattern built for paved surfaces. Pick based on where you\'ll actually be driving most.',
       },
     ],
-    ctaHref: '/shop/wheels-tires/',
+    ctaHref: '/parts-and-accessories/wheels-tires/',
     ctaLabel: 'Shop Wheels & Tires',
   },
   {
@@ -286,7 +286,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Yes — that\'s the most common reason to add one. See our wheels and tires guide for which combos pair well with added lift height.',
       },
     ],
-    ctaHref: '/shop/lift-kits/',
+    ctaHref: '/parts-and-accessories/lift-kits/',
     ctaLabel: 'Shop Lift Kits',
   },
   {
@@ -318,7 +318,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'It increases physical seating capacity, but any street-legal or LSV classification depends on the manufacturer\'s own certification, not an aftermarket seat addition. Confirm with the manufacturer if that classification matters for your use.',
       },
     ],
-    ctaHref: '/shop/seats/',
+    ctaHref: '/parts-and-accessories/seats/',
     ctaLabel: 'Shop Seats & Seat Kits',
   },
   {
@@ -344,7 +344,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'A seat cover protects or reupholsters a seat your cart already has. A rear seat kit adds an entirely new seat to a cart that doesn\'t have one yet — see our rear seat kit guide for that option.',
       },
     ],
-    ctaHref: '/shop/seats/',
+    ctaHref: '/parts-and-accessories/seats/',
     ctaLabel: 'Shop Seats & Seat Covers',
   },
   {
@@ -376,7 +376,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Not always — check the listed top size (for example, 88" or up to 119") against your cart\'s actual top dimensions, and note that some enclosures, like the DoorWorks hard-door model, are built for one specific model only.',
       },
     ],
-    ctaHref: '/shop/covers-enclosures/',
+    ctaHref: '/parts-and-accessories/covers-enclosures/',
     ctaLabel: 'Shop Covers & Enclosures',
   },
   {
@@ -408,7 +408,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'That depends on your state\'s windshield tint laws for low-speed vehicles, which we can\'t speak to for every jurisdiction. Check with your local DMV if you plan to drive a certified LSV on public roads.',
       },
     ],
-    ctaHref: '/shop/windshields-mirrors/',
+    ctaHref: '/parts-and-accessories/windshields-mirrors/',
     ctaLabel: 'Shop Windshields & Mirrors',
   },
   {
@@ -440,7 +440,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'The Mr. Heater 4,000 BTU unit is rated for roughly 5.5 hours per 1 lb propane cylinder. Runtime on other models can vary — check the specific unit\'s spec sheet.',
       },
     ],
-    ctaHref: '/shop/comfort/',
+    ctaHref: '/parts-and-accessories/comfort/',
     ctaLabel: 'Shop Heaters & Comfort',
   },
   {
@@ -472,7 +472,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'That depends on the kit — the utility wiring kit includes a toggle switch and wiring harness designed for a cleaner installation, while some bar/strip kits may need to tap into an existing power source. Check the specific product\'s installation notes, or contact us if you\'re not sure.',
       },
     ],
-    ctaHref: '/shop/light-kits/',
+    ctaHref: '/parts-and-accessories/light-kits/',
     ctaLabel: 'Shop Light Kits',
   },
   {
@@ -498,7 +498,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'No — that specific console is built for the Club Car Onward\'s roof structure. For other brands or models, the portable speaker or universal sound bar options are the better fit.',
       },
     ],
-    ctaHref: '/shop/interior-audio/',
+    ctaHref: '/parts-and-accessories/interior-audio/',
     ctaLabel: 'Shop Audio & Interior',
   },
   {
@@ -525,7 +525,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Check the voltage (for batteries and chargers) and any listed dimensions against your specific ICON model. If you\'re unsure, contact us with your model and we can confirm before you order.',
       },
     ],
-    ctaHref: '/shop/fits/icon/',
+    ctaHref: '/parts-and-accessories/fits/icon/',
     ctaLabel: 'Shop Accessories That Fit ICON',
   },
   {
@@ -551,7 +551,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Not at this time. Lift kits, windshields, and rear seat kits in our current lineup are built for specific Club Car, E-Z-GO, and Yamaha models. Contact us if you\'re looking for something Kandi-specific and we can let you know if that changes.',
       },
     ],
-    ctaHref: '/shop/fits/kandi/',
+    ctaHref: '/parts-and-accessories/fits/kandi/',
     ctaLabel: 'Shop Accessories That Fit Kandi',
   },
   {
@@ -577,7 +577,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Not currently. Those parts are model-specific, and our current lift kit and rear seat kit lineup is built for Club Car, E-Z-GO, and Yamaha models. Contact us if you\'re looking for something Bintelli-specific.',
       },
     ],
-    ctaHref: '/shop/fits/bintelli/',
+    ctaHref: '/parts-and-accessories/fits/bintelli/',
     ctaLabel: 'Shop Accessories That Fit Bintelli',
   },
   {
@@ -610,7 +610,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'It depends on your climate and whether the cart has weather protection. A storage cover helps protect against rain, snow, and sun exposure if the cart has to sit outdoors — see our covers and enclosures guide.',
       },
     ],
-    ctaHref: '/shop/covers-enclosures/',
+    ctaHref: '/parts-and-accessories/covers-enclosures/',
     ctaLabel: 'Shop Covers & Enclosures',
   },
   {
@@ -642,7 +642,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'A noticeable drop in range or runtime compared to when the pack was new is the usual sign, though the exact threshold depends on your battery type and age. If you\'re not sure, contact us with your cart\'s battery type and we can help you think through it.',
       },
     ],
-    ctaHref: '/shop/',
+    ctaHref: '/parts-and-accessories/',
     ctaLabel: 'Shop All Accessories',
   },
   {
@@ -674,7 +674,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'A lifted cart has a higher center of gravity than stock, which can make it feel less stable on side slopes or in sharp turns. How much that matters depends on how and where you drive.',
       },
     ],
-    ctaHref: '/shop/lift-kits/',
+    ctaHref: '/parts-and-accessories/lift-kits/',
     ctaLabel: 'Shop Lift Kits',
   },
   {
@@ -706,7 +706,7 @@ export const BLOG_POSTS: BlogPost[] = [
         a: 'Universal items (batteries, chargers, lighting, seat blankets, most heaters) fit across the brands we carry. Model-specific items — lift kits, windshields, rear seat kits — need the cart\'s exact brand and model. If you\'re not sure, contact us with what you know and we can help.',
       },
     ],
-    ctaHref: '/shop/',
+    ctaHref: '/parts-and-accessories/',
     ctaLabel: 'Shop All Accessories',
   },
 ];

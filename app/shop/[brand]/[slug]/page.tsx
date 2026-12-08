@@ -21,7 +21,7 @@ export async function generateMetadata({
   params: Promise<{ brand: string; slug: string }>;
 }): Promise<Metadata> {
   const { brand, slug } = await params;
-  const product = getProductByUrl(`/golf-carts/${brand}/${slug}/`);
+  const product = getProductByUrl(`/shop/${brand}/${slug}/`);
   if (!product) return {};
   const title = productMetaTitle(product);
   const description = productMetaDescription(product);
@@ -48,7 +48,7 @@ export async function generateMetadata({
 
 export default async function ProductPage({ params }: { params: Promise<{ brand: string; slug: string }> }) {
   const { brand: brandSlug, slug } = await params;
-  const product = getProductByUrl(`/golf-carts/${brandSlug}/${slug}/`);
+  const product = getProductByUrl(`/shop/${brandSlug}/${slug}/`);
   if (!product) notFound();
 
   const brand = getBrand(product.brandSlug);
@@ -59,7 +59,7 @@ export default async function ProductPage({ params }: { params: Promise<{ brand:
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
-      { '@type': 'ListItem', position: 2, name: 'Golf Carts', item: `${baseUrl}/golf-carts/` },
+      { '@type': 'ListItem', position: 2, name: 'Golf Carts', item: `${baseUrl}/shop/` },
       { '@type': 'ListItem', position: 3, name: product.brand, item: `${baseUrl}/brands/${product.brandSlug}/` },
       { '@type': 'ListItem', position: 4, name: product.name, item: `${baseUrl}${product.url}` },
     ],
@@ -96,7 +96,7 @@ export default async function ProductPage({ params }: { params: Promise<{ brand:
           Home
         </Link>
         <span aria-hidden="true">/</span>
-        <Link href="/golf-carts/" className="hover:text-[#161B18]">
+        <Link href="/shop/" className="hover:text-[#161B18]">
           Golf Carts
         </Link>
         <span aria-hidden="true">/</span>

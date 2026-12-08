@@ -17,12 +17,12 @@ import FaqAccordion from './FaqAccordion';
 const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
 const CATEGORY_CARDS = [
-  { label: 'New Golf Carts', href: '/golf-carts/', icon: Sparkles, tone: 'dark' as const },
-  { label: 'Used Golf Carts', href: '/golf-carts/used/', icon: RotateCcw, tone: 'light' as const },
-  { label: 'Street-Legal (LSV)', href: '/golf-carts/street-legal/', icon: ShieldCheck, tone: 'dark' as const },
-  { label: 'Utility', href: '/golf-carts/utility/', icon: Wrench, tone: 'light' as const },
-  { label: 'Electric', href: '/golf-carts/electric/', icon: Zap, tone: 'dark' as const },
-  { label: 'Gas', href: '/golf-carts/gas/', icon: Fuel, tone: 'light' as const },
+  { label: 'New Golf Carts', href: '/shop/', icon: Sparkles, tone: 'dark' as const },
+  { label: 'Used Golf Carts', href: '/shop/used/', icon: RotateCcw, tone: 'light' as const },
+  { label: 'Street-Legal (LSV)', href: '/shop/street-legal/', icon: ShieldCheck, tone: 'dark' as const },
+  { label: 'Utility', href: '/shop/utility/', icon: Wrench, tone: 'light' as const },
+  { label: 'Electric', href: '/shop/electric/', icon: Zap, tone: 'dark' as const },
+  { label: 'Gas', href: '/shop/gas/', icon: Fuel, tone: 'light' as const },
 ];
 
 export default function HomeShowcaseClient() {
@@ -155,7 +155,7 @@ export default function HomeShowcaseClient() {
               </h2>
             </div>
             <Link
-              href="/golf-carts/"
+              href="/shop/"
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1B4332] hover:underline whitespace-nowrap shrink-0"
             >
               <span>View full catalog</span>

@@ -1,0 +1,260 @@
+{
+  "golfCartsWildcard": {
+    "source": "/golf-carts/:path*",
+    "destination": "/shop/:path*"
+  },
+  "shopExplicit": [
+    {
+      "source": "/shop/batteries/lithium/allied-48v-105ah-lithium-battery-package/",
+      "destination": "/parts-and-accessories/batteries/lithium/allied-48v-105ah-lithium-battery-package/"
+    },
+    {
+      "source": "/shop/batteries/lithium/eco-battery-48v-105ah-lithium-kit/",
+      "destination": "/parts-and-accessories/batteries/lithium/eco-battery-48v-105ah-lithium-kit/"
+    },
+    {
+      "source": "/shop/chargers/lester-summit-ii-48v-13a/",
+      "destination": "/parts-and-accessories/chargers/lester-summit-ii-48v-13a/"
+    },
+    {
+      "source": "/shop/chargers/vevor-48v-15a-charger/",
+      "destination": "/parts-and-accessories/chargers/vevor-48v-15a-charger/"
+    },
+    {
+      "source": "/shop/wheels-tires/rhox-vegas-12in-turf-tire-combo/",
+      "destination": "/parts-and-accessories/wheels-tires/rhox-vegas-12in-turf-tire-combo/"
+    },
+    {
+      "source": "/shop/wheels-tires/rhox-rx330-12in-street-tire-combo/",
+      "destination": "/parts-and-accessories/wheels-tires/rhox-rx330-12in-street-tire-combo/"
+    },
+    {
+      "source": "/shop/lift-kits/madjax-6in-king-xd-club-car-precedent-onward-tempo/",
+      "destination": "/parts-and-accessories/lift-kits/madjax-6in-king-xd-club-car-precedent-onward-tempo/"
+    },
+    {
+      "source": "/shop/lift-kits/madjax-6in-hd-ezgo-rxv/",
+      "destination": "/parts-and-accessories/lift-kits/madjax-6in-hd-ezgo-rxv/"
+    },
+    {
+      "source": "/shop/seats/madjax-genesis-250-rear-seat-kit-club-car-precedent/",
+      "destination": "/parts-and-accessories/seats/madjax-genesis-250-rear-seat-kit-club-car-precedent/"
+    },
+    {
+      "source": "/shop/seats/classic-accessories-fairway-golf-cart-seat-blanket/",
+      "destination": "/parts-and-accessories/seats/classic-accessories-fairway-golf-cart-seat-blanket/"
+    },
+    {
+      "source": "/shop/covers-enclosures/classic-accessories-fairway-deluxe-enclosure/",
+      "destination": "/parts-and-accessories/covers-enclosures/classic-accessories-fairway-deluxe-enclosure/"
+    },
+    {
+      "source": "/shop/covers-enclosures/doorworks-4-passenger-ezgo-rxv-enclosure/",
+      "destination": "/parts-and-accessories/covers-enclosures/doorworks-4-passenger-ezgo-rxv-enclosure/"
+    },
+    {
+      "source": "/shop/windshields-mirrors/rhox-folding-windshield-tinted-ezgo-txt/",
+      "destination": "/parts-and-accessories/windshields-mirrors/rhox-folding-windshield-tinted-ezgo-txt/"
+    },
+    {
+      "source": "/shop/windshields-mirrors/rhox-folding-windshield-club-car-precedent-onward-tempo/",
+      "destination": "/parts-and-accessories/windshields-mirrors/rhox-folding-windshield-club-car-precedent-onward-tempo/"
+    },
+    {
+      "source": "/shop/comfort/mr-heater-golf-cart-heater-4000btu/",
+      "destination": "/parts-and-accessories/comfort/mr-heater-golf-cart-heater-4000btu/"
+    },
+    {
+      "source": "/shop/light-kits/rhox-21-5in-rgb-led-light-bar/",
+      "destination": "/parts-and-accessories/light-kits/rhox-21-5in-rgb-led-light-bar/"
+    },
+    {
+      "source": "/shop/light-kits/rhox-20in-rgb-led-light-strip-bluetooth/",
+      "destination": "/parts-and-accessories/light-kits/rhox-20in-rgb-led-light-strip-bluetooth/"
+    },
+    {
+      "source": "/shop/interior-audio/jbl-21in-rallybar-sound-bar/",
+      "destination": "/parts-and-accessories/interior-audio/jbl-21in-rallybar-sound-bar/"
+    },
+    {
+      "source": "/shop/interior-audio/overhead-console-bluetooth-club-car-onward/",
+      "destination": "/parts-and-accessories/interior-audio/overhead-console-bluetooth-club-car-onward/"
+    },
+    {
+      "source": "/shop/batteries/lithium/bolt-48v-105ah-kit/",
+      "destination": "/parts-and-accessories/batteries/lithium/bolt-48v-105ah-kit/"
+    },
+    {
+      "source": "/shop/batteries/lithium/bolt-48v-60ah-kit/",
+      "destination": "/parts-and-accessories/batteries/lithium/bolt-48v-60ah-kit/"
+    },
+    {
+      "source": "/shop/chargers/allied-lithium-club-car-48v-round-plug/",
+      "destination": "/parts-and-accessories/chargers/allied-lithium-club-car-48v-round-plug/"
+    },
+    {
+      "source": "/shop/chargers/lester-summit-1050w-onboard/",
+      "destination": "/parts-and-accessories/chargers/lester-summit-1050w-onboard/"
+    },
+    {
+      "source": "/shop/wheels-tires/steeleng-bulldog-10in-combo/",
+      "destination": "/parts-and-accessories/wheels-tires/steeleng-bulldog-10in-combo/"
+    },
+    {
+      "source": "/shop/wheels-tires/steeleng-hd3-14in-allterrain-combo/",
+      "destination": "/parts-and-accessories/wheels-tires/steeleng-hd3-14in-allterrain-combo/"
+    },
+    {
+      "source": "/shop/lift-kits/madjax-4in-king-xd-yamaha-drive2/",
+      "destination": "/parts-and-accessories/lift-kits/madjax-4in-king-xd-yamaha-drive2/"
+    },
+    {
+      "source": "/shop/lift-kits/madjax-5in-king-xd-ezgo-txt/",
+      "destination": "/parts-and-accessories/lift-kits/madjax-5in-king-xd-ezgo-txt/"
+    },
+    {
+      "source": "/shop/seats/steeleng-nomad-rear-seat-ezgo-txt/",
+      "destination": "/parts-and-accessories/seats/steeleng-nomad-rear-seat-ezgo-txt/"
+    },
+    {
+      "source": "/shop/seats/madjax-riptide-two-tone-seat-covers/",
+      "destination": "/parts-and-accessories/seats/madjax-riptide-two-tone-seat-covers/"
+    },
+    {
+      "source": "/shop/covers-enclosures/redhawk-6-passenger-storage-cover/",
+      "destination": "/parts-and-accessories/covers-enclosures/redhawk-6-passenger-storage-cover/"
+    },
+    {
+      "source": "/shop/covers-enclosures/redhawk-deluxe-driveable-enclosure-88in/",
+      "destination": "/parts-and-accessories/covers-enclosures/redhawk-deluxe-driveable-enclosure-88in/"
+    },
+    {
+      "source": "/shop/windshields-mirrors/steeleng-yamaha-drive2-tinted-windshield/",
+      "destination": "/parts-and-accessories/windshields-mirrors/steeleng-yamaha-drive2-tinted-windshield/"
+    },
+    {
+      "source": "/shop/windshields-mirrors/redhawk-side-mirrors-set/",
+      "destination": "/parts-and-accessories/windshields-mirrors/redhawk-side-mirrors-set/"
+    },
+    {
+      "source": "/shop/comfort/coleman-portable-propane-heater/",
+      "destination": "/parts-and-accessories/comfort/coleman-portable-propane-heater/"
+    },
+    {
+      "source": "/shop/comfort/rhoxair-48v-cabin-fan/",
+      "destination": "/parts-and-accessories/comfort/rhoxair-48v-cabin-fan/"
+    },
+    {
+      "source": "/shop/light-kits/rhox-led-utility-wiring-kit-toggle/",
+      "destination": "/parts-and-accessories/light-kits/rhox-led-utility-wiring-kit-toggle/"
+    },
+    {
+      "source": "/shop/light-kits/steeleng-yamaha-drive-g29-led-kit/",
+      "destination": "/parts-and-accessories/light-kits/steeleng-yamaha-drive-g29-led-kit/"
+    },
+    {
+      "source": "/shop/interior-audio/boss-12in-bluetooth-speaker/",
+      "destination": "/parts-and-accessories/interior-audio/boss-12in-bluetooth-speaker/"
+    },
+    {
+      "source": "/shop/interior-audio/ecoxgear-33in-sound-bar/",
+      "destination": "/parts-and-accessories/interior-audio/ecoxgear-33in-sound-bar/"
+    },
+    {
+      "source": "/shop/batteries/lithium/",
+      "destination": "/parts-and-accessories/batteries/lithium/"
+    },
+    {
+      "source": "/shop/chargers/",
+      "destination": "/parts-and-accessories/chargers/"
+    },
+    {
+      "source": "/shop/wheels-tires/",
+      "destination": "/parts-and-accessories/wheels-tires/"
+    },
+    {
+      "source": "/shop/lift-kits/",
+      "destination": "/parts-and-accessories/lift-kits/"
+    },
+    {
+      "source": "/shop/seats/",
+      "destination": "/parts-and-accessories/seats/"
+    },
+    {
+      "source": "/shop/covers-enclosures/",
+      "destination": "/parts-and-accessories/covers-enclosures/"
+    },
+    {
+      "source": "/shop/windshields-mirrors/",
+      "destination": "/parts-and-accessories/windshields-mirrors/"
+    },
+    {
+      "source": "/shop/interior-audio/",
+      "destination": "/parts-and-accessories/interior-audio/"
+    },
+    {
+      "source": "/shop/comfort/",
+      "destination": "/parts-and-accessories/comfort/"
+    },
+    {
+      "source": "/shop/light-kits/",
+      "destination": "/parts-and-accessories/light-kits/"
+    },
+    {
+      "source": "/shop/fits/ezgo/",
+      "destination": "/parts-and-accessories/fits/ezgo/"
+    },
+    {
+      "source": "/shop/fits/yamaha/",
+      "destination": "/parts-and-accessories/fits/yamaha/"
+    },
+    {
+      "source": "/shop/fits/club-car/",
+      "destination": "/parts-and-accessories/fits/club-car/"
+    },
+    {
+      "source": "/shop/fits/evolution/",
+      "destination": "/parts-and-accessories/fits/evolution/"
+    },
+    {
+      "source": "/shop/fits/denago/",
+      "destination": "/parts-and-accessories/fits/denago/"
+    },
+    {
+      "source": "/shop/fits/icon/",
+      "destination": "/parts-and-accessories/fits/icon/"
+    },
+    {
+      "source": "/shop/fits/kandi/",
+      "destination": "/parts-and-accessories/fits/kandi/"
+    },
+    {
+      "source": "/shop/fits/bintelli/",
+      "destination": "/parts-and-accessories/fits/bintelli/"
+    },
+    {
+      "source": "/shop/fits/dach/",
+      "destination": "/parts-and-accessories/fits/dach/"
+    },
+    {
+      "source": "/shop/fits/epic/",
+      "destination": "/parts-and-accessories/fits/epic/"
+    },
+    {
+      "source": "/shop/fits/star-ev/",
+      "destination": "/parts-and-accessories/fits/star-ev/"
+    },
+    {
+      "source": "/shop/fits/cushman/",
+      "destination": "/parts-and-accessories/fits/cushman/"
+    },
+    {
+      "source": "/shop/fits/tomberlin/",
+      "destination": "/parts-and-accessories/fits/tomberlin/"
+    },
+    {
+      "source": "/shop/fits/gem/",
+      "destination": "/parts-and-accessories/fits/gem/"
+    }
+  ]
+}

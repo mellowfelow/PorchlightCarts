@@ -161,7 +161,7 @@ export default function HeroVideoShowcase() {
             className="mt-8 flex flex-wrap items-center gap-3.5"
           >
             <Link
-              href="/golf-carts/"
+              href="/shop/"
               className="inline-flex items-center gap-2 rounded-md bg-[#E0B35C] px-6 py-3.5 text-sm font-semibold text-[#102119] shadow-sm transition-colors hover:bg-[#ECC578] whitespace-nowrap shrink-0"
             >
               <span>Shop Golf Carts</span>

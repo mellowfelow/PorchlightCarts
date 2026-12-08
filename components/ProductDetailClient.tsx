@@ -74,7 +74,7 @@ export default function ProductDetailClient({ product, brand }: { product: Produ
                   {fitBrands.map((b) => (
                     <Link
                       key={b.slug}
-                      href={`/shop/fits/${b.slug}/`}
+                      href={`/parts-and-accessories/fits/${b.slug}/`}
                       className="rounded-full border border-[#D5D2C8] bg-[#FCFCF9] px-2.5 py-1 text-[11px] font-medium text-[#1B4332] hover:border-[#1B4332]"
                     >
                       {b.name}

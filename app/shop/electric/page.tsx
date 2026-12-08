@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import { getAllProducts, getPageMeta } from '@/lib/catalog';
 import ProductGridPage from '@/components/ProductGridPage';
 
-const pageMeta = getPageMeta('/golf-carts/electric/');
+const pageMeta = getPageMeta('/shop/electric/');
 
 export const metadata: Metadata = {
   title: pageMeta?.title || 'Electric Golf Carts For Sale',
   description: pageMeta?.metaDescription,
-  alternates: { canonical: '/golf-carts/electric/' },
+  alternates: { canonical: '/shop/electric/' },
 };
 
 export default function ElectricGolfCartsPage() {

@@ -3,16 +3,16 @@ import { Info } from 'lucide-react';
 import { getProductsByCategoryUrl, getPageMeta } from '@/lib/catalog';
 import ProductGridPage from '@/components/ProductGridPage';
 
-const pageMeta = getPageMeta('/golf-carts/used/');
+const pageMeta = getPageMeta('/shop/used/');
 
 export const metadata: Metadata = {
   title: pageMeta?.title || 'Used Golf Carts For Sale',
   description: pageMeta?.metaDescription,
-  alternates: { canonical: '/golf-carts/used/' },
+  alternates: { canonical: '/shop/used/' },
 };
 
 export default function UsedGolfCartsPage() {
-  const products = getProductsByCategoryUrl('/golf-carts/used/');
+  const products = getProductsByCategoryUrl('/shop/used/');
 
   return (
     <div>

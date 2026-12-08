@@ -123,7 +123,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </h3>
         <div className="mt-4 flex flex-wrap gap-3">
           <Link
-            href={post.ctaHref || '/golf-carts/'}
+            href={post.ctaHref || '/shop/'}
             className="rounded-md bg-[#1B4332] px-4 py-2.5 text-xs font-medium text-white hover:bg-[#143326]"
           >
             {post.ctaLabel || 'Shop Golf Carts'}

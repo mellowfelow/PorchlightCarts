@@ -118,7 +118,7 @@ export default function Footer() {
                 </li>
               ))}
               <li>
-                <Link href="/shop/" className="transition-colors hover:text-[#E8C27A]">
+                <Link href={parts?.url || '/parts-and-accessories/'} className="transition-colors hover:text-[#E8C27A]">
                   {parts?.label || 'Parts & Accessories'}
                 </Link>
               </li>

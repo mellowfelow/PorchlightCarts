@@ -42,14 +42,13 @@ writeFile(
 ## Primary Pages
 - Home: ${origin}/
 - Shop All Inventory: ${origin}/shop/
-- Electric Golf Carts: ${origin}/shop/electric-golf-carts/
-- Street-Legal LSVs: ${origin}/shop/street-legal-lsv/
-- Lifted & All-Terrain Carts: ${origin}/shop/lifted-off-road/
-- Gas Golf Carts: ${origin}/shop/gas-golf-carts/
-- Parts & Accessories: ${origin}/shop/parts-accessories/
+- Electric Golf Carts: ${origin}/shop/electric/
+- Street-Legal LSVs: ${origin}/shop/street-legal/
+- Gas Golf Carts: ${origin}/shop/gas/
+- Used Golf Carts: ${origin}/shop/used/
+- Parts & Accessories: ${origin}/parts-and-accessories/
 - Brands We Carry: ${origin}/brands/
 - Compare Golf Carts & Accessory Compatibility Tool: ${origin}/compare/
-- Pay in 4 Financing: ${origin}/financing/
 - Buyer Guides & Blog: ${origin}/blog/
 - About Us: ${origin}/about/
 - Frequently Asked Questions (FAQ): ${origin}/faq/
@@ -60,7 +59,7 @@ writeFile(
 - Country: United States (USD)
 - Minimum Order: $200 USD
 - Shipping: Auto-calculated at checkout from exact 5-digit US ZIP code, state corridor, vehicle wheelbase, and weight (covers all 50 states, DC, and PR)
-- Payment Methods: Bank Transfer (ACH/Wire), Apple Pay, Chime, Zelle, Cash App, Pay in 4 Financing, Cryptocurrency (10% discount). Credit/Debit Card currently under maintenance.
+- Payment Methods: Bank Transfer (ACH/Wire), Apple Pay, Chime, Zelle, Cash App, Cryptocurrency (10% discount). Credit/Debit Card currently under maintenance.
 - Direct Phone / WhatsApp: ${phone}
 - Email: ${email}
 

@@ -51,30 +51,30 @@ export const SITE = {
   menu: [
     {
       label: 'Shop',
-      href: '/golf-carts/',
+      href: '/shop/',
       children: [
-        { label: 'New Golf Carts', href: '/golf-carts/' },
-        { label: 'Used Golf Carts', href: '/golf-carts/used/' },
-        { label: 'Street-Legal (LSV)', href: '/golf-carts/street-legal/' },
-        { label: 'Utility', href: '/golf-carts/utility/' },
+        { label: 'New Golf Carts', href: '/shop/' },
+        { label: 'Used Golf Carts', href: '/shop/used/' },
+        { label: 'Street-Legal (LSV)', href: '/shop/street-legal/' },
+        { label: 'Utility', href: '/shop/utility/' },
         {
           label: 'By Seats',
           children: [
-            { label: '2 Seater', href: '/golf-carts/2-seater/' },
-            { label: '4 Seater', href: '/golf-carts/4-seater/' },
-            { label: '6 Seater', href: '/golf-carts/6-seater/' },
+            { label: '2 Seater', href: '/shop/2-seater/' },
+            { label: '4 Seater', href: '/shop/4-seater/' },
+            { label: '6 Seater', href: '/shop/6-seater/' },
           ],
         },
         {
           label: 'By Power',
           children: [
-            { label: 'Electric', href: '/golf-carts/electric/' },
-            { label: 'Gas', href: '/golf-carts/gas/' },
+            { label: 'Electric', href: '/shop/electric/' },
+            { label: 'Gas', href: '/shop/gas/' },
           ],
         },
       ],
     },
-    { label: 'Parts & Accessories', href: '/shop/' },
+    { label: 'Parts & Accessories', href: '/parts-and-accessories/' },
     { label: 'Blog', href: '/blog/' },
     { label: 'About Us', href: '/about/' },
     { label: 'Contact', href: '/contact/' },

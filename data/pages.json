@@ -76,7 +76,7 @@
     ]
   },
   {
-    "url": "/golf-carts/",
+    "url": "/shop/",
     "name": "New carts (shop all new)",
     "type": "Category",
     "intent": "Transactional",
@@ -124,7 +124,7 @@
     ]
   },
   {
-    "url": "/golf-carts/2-seater/",
+    "url": "/shop/2-seater/",
     "name": "2-seaters",
     "type": "Category",
     "intent": "Transactional",
@@ -165,7 +165,7 @@
     ]
   },
   {
-    "url": "/golf-carts/utility/",
+    "url": "/shop/utility/",
     "name": "Utility carts",
     "type": "Category",
     "intent": "Transactional",
@@ -267,7 +267,7 @@
     ]
   },
   {
-    "url": "/golf-carts/electric/",
+    "url": "/shop/electric/",
     "name": "Electric carts",
     "type": "Category",
     "intent": "Transactional",
@@ -322,7 +322,7 @@
     ]
   },
   {
-    "url": "/golf-carts/street-legal/",
+    "url": "/shop/street-legal/",
     "name": "Street-legal carts",
     "type": "Category",
     "intent": "Transactional",
@@ -363,7 +363,7 @@
     ]
   },
   {
-    "url": "/golf-carts/gas/",
+    "url": "/shop/gas/",
     "name": "Gas carts",
     "type": "Category",
     "intent": "Transactional",
@@ -425,7 +425,7 @@
     ]
   },
   {
-    "url": "/golf-carts/6-seater/",
+    "url": "/shop/6-seater/",
     "name": "6-seaters",
     "type": "Category",
     "intent": "Transactional",
@@ -473,7 +473,7 @@
     ]
   },
   {
-    "url": "/golf-carts/4-seater/",
+    "url": "/shop/4-seater/",
     "name": "4-seaters",
     "type": "Category",
     "intent": "Transactional",
@@ -528,7 +528,7 @@
     ]
   },
   {
-    "url": "/golf-carts/used/",
+    "url": "/shop/used/",
     "name": "Used carts",
     "type": "Category",
     "intent": "Transactional",
@@ -1233,7 +1233,7 @@
     ]
   },
   {
-    "url": "/shop/",
+    "url": "/parts-and-accessories/",
     "name": "Accessories hub",
     "type": "Category",
     "intent": "Commercial",
@@ -1316,7 +1316,7 @@
     ]
   },
   {
-    "url": "/shop/batteries/lithium/",
+    "url": "/parts-and-accessories/batteries/lithium/",
     "name": "Lithium batteries",
     "type": "Category",
     "intent": "Commercial",
@@ -1357,7 +1357,7 @@
     ]
   },
   {
-    "url": "/shop/chargers/",
+    "url": "/parts-and-accessories/chargers/",
     "name": "Chargers",
     "type": "Category",
     "intent": "Commercial",
@@ -1398,7 +1398,7 @@
     ]
   },
   {
-    "url": "/shop/wheels-tires/",
+    "url": "/parts-and-accessories/wheels-tires/",
     "name": "Wheels and tires",
     "type": "Category",
     "intent": "Commercial",
@@ -1439,7 +1439,7 @@
     ]
   },
   {
-    "url": "/shop/lift-kits/",
+    "url": "/parts-and-accessories/lift-kits/",
     "name": "Lift kits",
     "type": "Category",
     "intent": "Commercial",
@@ -1480,7 +1480,7 @@
     ]
   },
   {
-    "url": "/shop/seats/",
+    "url": "/parts-and-accessories/seats/",
     "name": "Seats",
     "type": "Category",
     "intent": "Commercial",
@@ -1514,7 +1514,7 @@
     ]
   },
   {
-    "url": "/shop/covers-enclosures/",
+    "url": "/parts-and-accessories/covers-enclosures/",
     "name": "Covers and enclosures",
     "type": "Category",
     "intent": "Commercial",
@@ -1555,7 +1555,7 @@
     ]
   },
   {
-    "url": "/shop/windshields-mirrors/",
+    "url": "/parts-and-accessories/windshields-mirrors/",
     "name": "Windshields and mirrors",
     "type": "Category",
     "intent": "Commercial",
@@ -1603,7 +1603,7 @@
     ]
   },
   {
-    "url": "/shop/interior-audio/",
+    "url": "/parts-and-accessories/interior-audio/",
     "name": "Audio and interior",
     "type": "Category",
     "intent": "Commercial",
@@ -1651,7 +1651,7 @@
     ]
   },
   {
-    "url": "/shop/comfort/",
+    "url": "/parts-and-accessories/comfort/",
     "name": "Heating and cooling",
     "type": "Category",
     "intent": "Commercial",
@@ -1692,7 +1692,7 @@
     ]
   },
   {
-    "url": "/shop/light-kits/",
+    "url": "/parts-and-accessories/light-kits/",
     "name": "Light kits",
     "type": "Category",
     "intent": "Commercial",
@@ -1726,7 +1726,7 @@
     ]
   },
   {
-    "url": "/shop/fits/ezgo/",
+    "url": "/parts-and-accessories/fits/ezgo/",
     "name": "Fits E-Z-GO",
     "type": "Category",
     "intent": "Commercial",
@@ -1774,7 +1774,7 @@
     ]
   },
   {
-    "url": "/shop/fits/yamaha/",
+    "url": "/parts-and-accessories/fits/yamaha/",
     "name": "Fits Yamaha",
     "type": "Category",
     "intent": "Commercial",
@@ -1808,7 +1808,7 @@
     ]
   },
   {
-    "url": "/shop/fits/club-car/",
+    "url": "/parts-and-accessories/fits/club-car/",
     "name": "Fits Club Car",
     "type": "Category",
     "intent": "Commercial",
@@ -1842,7 +1842,7 @@
     ]
   },
   {
-    "url": "/shop/fits/evolution/",
+    "url": "/parts-and-accessories/fits/evolution/",
     "name": "Fits Evolution",
     "type": "Category",
     "intent": "Commercial",
@@ -1876,7 +1876,7 @@
     ]
   },
   {
-    "url": "/shop/fits/denago/",
+    "url": "/parts-and-accessories/fits/denago/",
     "name": "Fits Denago",
     "type": "Category",
     "intent": "Commercial",
@@ -2942,7 +2942,7 @@
     ]
   },
   {
-    "url": "/shop/fits/icon/",
+    "url": "/parts-and-accessories/fits/icon/",
     "name": "Fits ICON",
     "type": "Category",
     "intent": "Commercial",
@@ -2976,7 +2976,7 @@
     ]
   },
   {
-    "url": "/shop/fits/kandi/",
+    "url": "/parts-and-accessories/fits/kandi/",
     "name": "Fits Kandi",
     "type": "Category",
     "intent": "Commercial",
@@ -3010,7 +3010,7 @@
     ]
   },
   {
-    "url": "/shop/fits/bintelli/",
+    "url": "/parts-and-accessories/fits/bintelli/",
     "name": "Fits Bintelli",
     "type": "Category",
     "intent": "Commercial",
@@ -3044,7 +3044,7 @@
     ]
   },
   {
-    "url": "/shop/fits/dach/",
+    "url": "/parts-and-accessories/fits/dach/",
     "name": "Fits DACH",
     "type": "Category",
     "intent": "Commercial",
@@ -3078,7 +3078,7 @@
     ]
   },
   {
-    "url": "/shop/fits/epic/",
+    "url": "/parts-and-accessories/fits/epic/",
     "name": "Fits Epic",
     "type": "Category",
     "intent": "Commercial",
@@ -3112,7 +3112,7 @@
     ]
   },
   {
-    "url": "/shop/fits/star-ev/",
+    "url": "/parts-and-accessories/fits/star-ev/",
     "name": "Fits Star EV",
     "type": "Category",
     "intent": "Commercial",
@@ -3146,7 +3146,7 @@
     ]
   },
   {
-    "url": "/shop/fits/cushman/",
+    "url": "/parts-and-accessories/fits/cushman/",
     "name": "Fits Cushman",
     "type": "Category",
     "intent": "Commercial",
@@ -3180,7 +3180,7 @@
     ]
   },
   {
-    "url": "/shop/fits/tomberlin/",
+    "url": "/parts-and-accessories/fits/tomberlin/",
     "name": "Fits Tomberlin",
     "type": "Category",
     "intent": "Commercial",
@@ -3214,7 +3214,7 @@
     ]
   },
   {
-    "url": "/shop/fits/gem/",
+    "url": "/parts-and-accessories/fits/gem/",
     "name": "Fits GEM",
     "type": "Category",
     "intent": "Commercial",

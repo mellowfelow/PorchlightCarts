@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import { filterProducts, getPageMeta } from '@/lib/catalog';
 import ProductGridPage from '@/components/ProductGridPage';
 
-const pageMeta = getPageMeta('/golf-carts/4-seater/');
+const pageMeta = getPageMeta('/shop/4-seater/');
 
 export const metadata: Metadata = {
   title: pageMeta?.title || '4 Seater Golf Carts',
   description: pageMeta?.metaDescription,
-  alternates: { canonical: '/golf-carts/4-seater/' },
+  alternates: { canonical: '/shop/4-seater/' },
 };
 
 export default function FourSeaterPage() {

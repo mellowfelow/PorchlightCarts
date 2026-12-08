@@ -1,454 +1,454 @@
 {
- "navigation": [
-  {
-   "label": "Home",
-   "url": "/",
-   "primary_keyword": "golf carts for sale"
-  },
-  {
-   "label": "Golf Carts",
-   "url": "/golf-carts/",
-   "primary_keyword": "new golf carts for sale",
-   "children": [
+  "navigation": [
     {
-     "label": "Used",
-     "url": "/golf-carts/used/",
-     "primary_keyword": "used golf carts for sale"
+      "label": "Home",
+      "url": "/",
+      "primary_keyword": "golf carts for sale"
     },
     {
-     "label": "Street-Legal (LSV)",
-     "url": "/golf-carts/street-legal/",
-     "primary_keyword": "street legal golf cart"
+      "label": "Golf Carts",
+      "url": "/shop/",
+      "primary_keyword": "new golf carts for sale",
+      "children": [
+        {
+          "label": "Used",
+          "url": "/shop/used/",
+          "primary_keyword": "used golf carts for sale"
+        },
+        {
+          "label": "Street-Legal (LSV)",
+          "url": "/shop/street-legal/",
+          "primary_keyword": "street legal golf cart"
+        },
+        {
+          "label": "Utility",
+          "url": "/shop/utility/",
+          "primary_keyword": "utility golf carts for sale"
+        },
+        {
+          "label": "By Seats",
+          "children": [
+            {
+              "label": "2 Seater",
+              "url": "/shop/2-seater/",
+              "primary_keyword": "2 seater golf cart"
+            },
+            {
+              "label": "4 Seater",
+              "url": "/shop/4-seater/",
+              "primary_keyword": "4 seater golf cart"
+            },
+            {
+              "label": "6 Seater",
+              "url": "/shop/6-seater/",
+              "primary_keyword": "6 seater golf cart"
+            }
+          ]
+        },
+        {
+          "label": "By Power",
+          "children": [
+            {
+              "label": "Electric",
+              "url": "/shop/electric/",
+              "primary_keyword": "electric golf carts for sale"
+            },
+            {
+              "label": "Gas",
+              "url": "/shop/gas/",
+              "primary_keyword": "gas golf cart"
+            }
+          ]
+        }
+      ]
     },
     {
-     "label": "Utility",
-     "url": "/golf-carts/utility/",
-     "primary_keyword": "utility golf carts for sale"
+      "label": "Brands",
+      "url": "/brands/",
+      "children": [
+        {
+          "label": "Club Car",
+          "url": "/brands/club-car/",
+          "primary_keyword": "club car golf cart"
+        },
+        {
+          "label": "E-Z-GO",
+          "url": "/brands/ezgo/",
+          "primary_keyword": "ezgo golf cart"
+        },
+        {
+          "label": "Yamaha",
+          "url": "/brands/yamaha/",
+          "primary_keyword": "yamaha golf cart"
+        },
+        {
+          "label": "Denago",
+          "url": "/brands/denago/",
+          "primary_keyword": "denago golf carts"
+        },
+        {
+          "label": "Evolution",
+          "url": "/brands/evolution/",
+          "primary_keyword": "evolution golf carts"
+        },
+        {
+          "label": "Kandi",
+          "url": "/brands/kandi/",
+          "primary_keyword": "kandi golf cart"
+        },
+        {
+          "label": "ICON",
+          "url": "/brands/icon/",
+          "primary_keyword": "icon golf carts"
+        },
+        {
+          "label": "Bintelli",
+          "url": "/brands/bintelli/",
+          "primary_keyword": "bintelli golf carts"
+        },
+        {
+          "label": "DACH",
+          "url": "/brands/dach/",
+          "primary_keyword": "dach golf carts"
+        },
+        {
+          "label": "Epic",
+          "url": "/brands/epic/",
+          "primary_keyword": "epic golf cart"
+        },
+        {
+          "label": "MadJax",
+          "url": "/brands/madjax/",
+          "primary_keyword": "madjax golf cart"
+        },
+        {
+          "label": "Cushman",
+          "url": "/brands/cushman/",
+          "primary_keyword": "cushman golf cart"
+        },
+        {
+          "label": "GEM",
+          "url": "/brands/gem/",
+          "primary_keyword": "gem golf cart"
+        },
+        {
+          "label": "Tomberlin",
+          "url": "/brands/tomberlin/",
+          "primary_keyword": "tomberlin golf cart"
+        },
+        {
+          "label": "Star EV",
+          "url": "/brands/star-ev/",
+          "primary_keyword": "star ev golf cart"
+        }
+      ]
     },
     {
-     "label": "By Seats",
-     "children": [
-      {
-       "label": "2 Seater",
-       "url": "/golf-carts/2-seater/",
-       "primary_keyword": "2 seater golf cart"
-      },
-      {
-       "label": "4 Seater",
-       "url": "/golf-carts/4-seater/",
-       "primary_keyword": "4 seater golf cart"
-      },
-      {
-       "label": "6 Seater",
-       "url": "/golf-carts/6-seater/",
-       "primary_keyword": "6 seater golf cart"
-      }
-     ]
+      "label": "Parts & Accessories",
+      "url": "/parts-and-accessories/",
+      "primary_keyword": "golf cart accessories",
+      "children": [
+        {
+          "label": "Batteries & Charging",
+          "children": [
+            {
+              "label": "Lithium Batteries",
+              "url": "/parts-and-accessories/batteries/lithium/",
+              "primary_keyword": "lithium golf cart batteries"
+            },
+            {
+              "label": "Chargers",
+              "url": "/parts-and-accessories/chargers/",
+              "primary_keyword": "golf cart battery charger"
+            }
+          ]
+        },
+        {
+          "label": "Wheels, Tires & Suspension",
+          "children": [
+            {
+              "label": "Wheels & Tires",
+              "url": "/parts-and-accessories/wheels-tires/",
+              "primary_keyword": "golf cart tires"
+            },
+            {
+              "label": "Lift Kits",
+              "url": "/parts-and-accessories/lift-kits/",
+              "primary_keyword": "golf cart lift kits"
+            }
+          ]
+        },
+        {
+          "label": "Seating",
+          "url": "/parts-and-accessories/seats/",
+          "primary_keyword": "golf cart seat covers"
+        },
+        {
+          "label": "Weather & Comfort",
+          "children": [
+            {
+              "label": "Covers & Enclosures",
+              "url": "/parts-and-accessories/covers-enclosures/",
+              "primary_keyword": "golf cart cover"
+            },
+            {
+              "label": "Windshields & Mirrors",
+              "url": "/parts-and-accessories/windshields-mirrors/",
+              "primary_keyword": "golf cart windshield"
+            },
+            {
+              "label": "Heating & Cooling",
+              "url": "/parts-and-accessories/comfort/",
+              "primary_keyword": "golf cart heater"
+            }
+          ]
+        },
+        {
+          "label": "Lighting",
+          "url": "/parts-and-accessories/light-kits/",
+          "primary_keyword": "golf cart light kit"
+        },
+        {
+          "label": "Audio & Interior",
+          "url": "/parts-and-accessories/interior-audio/",
+          "primary_keyword": "golf cart speakers"
+        },
+        {
+          "label": "Shop by Cart Make",
+          "children": [
+            {
+              "label": "Fits E-Z-GO",
+              "url": "/parts-and-accessories/fits/ezgo/",
+              "primary_keyword": "ezgo golf cart parts"
+            },
+            {
+              "label": "Fits Yamaha",
+              "url": "/parts-and-accessories/fits/yamaha/",
+              "primary_keyword": "yamaha golf cart accessories"
+            },
+            {
+              "label": "Fits Club Car",
+              "url": "/parts-and-accessories/fits/club-car/",
+              "primary_keyword": "club car golf cart accessories"
+            },
+            {
+              "label": "Fits Evolution",
+              "url": "/parts-and-accessories/fits/evolution/",
+              "primary_keyword": "evolution golf cart accessories"
+            },
+            {
+              "label": "Fits Denago",
+              "url": "/parts-and-accessories/fits/denago/",
+              "primary_keyword": "denago golf cart accessories"
+            },
+            {
+              "label": "Fits ICON",
+              "url": "/parts-and-accessories/fits/icon/",
+              "primary_keyword": "icon golf cart accessories"
+            },
+            {
+              "label": "Fits Kandi",
+              "url": "/parts-and-accessories/fits/kandi/",
+              "primary_keyword": "kandi golf cart accessories"
+            },
+            {
+              "label": "Fits DACH",
+              "url": "/parts-and-accessories/fits/dach/",
+              "primary_keyword": "dach golf cart accessories"
+            },
+            {
+              "label": "Fits Bintelli",
+              "url": "/parts-and-accessories/fits/bintelli/",
+              "primary_keyword": "bintelli golf cart accessories"
+            },
+            {
+              "label": "Fits Epic",
+              "url": "/parts-and-accessories/fits/epic/",
+              "primary_keyword": "epic golf cart accessories"
+            },
+            {
+              "label": "Fits Star EV",
+              "url": "/parts-and-accessories/fits/star-ev/",
+              "primary_keyword": null
+            },
+            {
+              "label": "Fits Cushman",
+              "url": "/parts-and-accessories/fits/cushman/",
+              "primary_keyword": null
+            },
+            {
+              "label": "Fits Tomberlin",
+              "url": "/parts-and-accessories/fits/tomberlin/",
+              "primary_keyword": null
+            },
+            {
+              "label": "Fits GEM",
+              "url": "/parts-and-accessories/fits/gem/",
+              "primary_keyword": null
+            }
+          ]
+        }
+      ]
     },
     {
-     "label": "By Power",
-     "children": [
-      {
-       "label": "Electric",
-       "url": "/golf-carts/electric/",
-       "primary_keyword": "electric golf carts for sale"
-      },
-      {
-       "label": "Gas",
-       "url": "/golf-carts/gas/",
-       "primary_keyword": "gas golf cart"
-      }
-     ]
+      "label": "Guides",
+      "url": "/blog/",
+      "children": [
+        {
+          "label": "Price guide",
+          "url": "/blog/golf-cart-prices/",
+          "primary_keyword": "how much is a golf cart"
+        },
+        {
+          "label": "Street-legal guide",
+          "url": "/blog/street-legal-golf-cart-rules/",
+          "primary_keyword": "are golf carts street legal"
+        },
+        {
+          "label": "License, title, VIN",
+          "url": "/blog/golf-cart-license-title-vin/",
+          "primary_keyword": "do golf carts have titles"
+        },
+        {
+          "label": "Battery guide",
+          "url": "/blog/golf-cart-battery-guide/",
+          "primary_keyword": "how long do golf cart batteries last"
+        },
+        {
+          "label": "Size and weight",
+          "url": "/blog/golf-cart-size-weight/",
+          "primary_keyword": "how much does a golf cart weigh"
+        },
+        {
+          "label": "Speed",
+          "url": "/blog/how-fast-do-golf-carts-go/",
+          "primary_keyword": "how fast does a golf cart go"
+        },
+        {
+          "label": "Insurance",
+          "url": "/blog/golf-cart-insurance/",
+          "primary_keyword": "do you need insurance on a golf cart"
+        }
+      ]
+    },
+    {
+      "label": "Support",
+      "children": [
+        {
+          "label": "FAQ",
+          "url": "/faq/"
+        },
+        {
+          "label": "About",
+          "url": "/about/",
+          "primary_keyword": null
+        },
+        {
+          "label": "Contact",
+          "url": "/contact/",
+          "primary_keyword": "golf cart sales near me"
+        },
+        {
+          "label": "Shipping",
+          "url": "/shipping/"
+        },
+        {
+          "label": "Returns",
+          "url": "/returns/"
+        },
+        {
+          "label": "Warranty",
+          "url": "/warranty/"
+        },
+        {
+          "label": "Privacy",
+          "url": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "url": "/terms/"
+        }
+      ]
     }
-   ]
+  ],
+  "pages_without_keywords": [
+    "/blog/",
+    "/brands/",
+    "/faq/",
+    "/privacy/",
+    "/returns/",
+    "/shipping/",
+    "/terms/",
+    "/warranty/"
+  ],
+  "filters": {
+    "condition": [
+      "new",
+      "used"
+    ],
+    "brand": [
+      "club-car",
+      "ezgo",
+      "yamaha",
+      "denago",
+      "evolution",
+      "kandi",
+      "icon",
+      "bintelli",
+      "dach",
+      "epic",
+      "madjax",
+      "cushman",
+      "gem",
+      "tomberlin",
+      "star-ev"
+    ],
+    "seats": [
+      2,
+      4,
+      6
+    ],
+    "power": [
+      "electric",
+      "electric-lithium",
+      "electric-agm",
+      "gas"
+    ],
+    "use": [
+      "personal",
+      "utility",
+      "commercial-shuttle"
+    ],
+    "street_legal_lsv": [
+      true
+    ]
   },
-  {
-   "label": "Brands",
-   "url": "/brands/",
-   "children": [
-    {
-     "label": "Club Car",
-     "url": "/brands/club-car/",
-     "primary_keyword": "club car golf cart"
-    },
-    {
-     "label": "E-Z-GO",
-     "url": "/brands/ezgo/",
-     "primary_keyword": "ezgo golf cart"
-    },
-    {
-     "label": "Yamaha",
-     "url": "/brands/yamaha/",
-     "primary_keyword": "yamaha golf cart"
-    },
-    {
-     "label": "Denago",
-     "url": "/brands/denago/",
-     "primary_keyword": "denago golf carts"
-    },
-    {
-     "label": "Evolution",
-     "url": "/brands/evolution/",
-     "primary_keyword": "evolution golf carts"
-    },
-    {
-     "label": "Kandi",
-     "url": "/brands/kandi/",
-     "primary_keyword": "kandi golf cart"
-    },
-    {
-     "label": "ICON",
-     "url": "/brands/icon/",
-     "primary_keyword": "icon golf carts"
-    },
-    {
-     "label": "Bintelli",
-     "url": "/brands/bintelli/",
-     "primary_keyword": "bintelli golf carts"
-    },
-    {
-     "label": "DACH",
-     "url": "/brands/dach/",
-     "primary_keyword": "dach golf carts"
-    },
-    {
-     "label": "Epic",
-     "url": "/brands/epic/",
-     "primary_keyword": "epic golf cart"
-    },
-    {
-     "label": "MadJax",
-     "url": "/brands/madjax/",
-     "primary_keyword": "madjax golf cart"
-    },
-    {
-     "label": "Cushman",
-     "url": "/brands/cushman/",
-     "primary_keyword": "cushman golf cart"
-    },
-    {
-     "label": "GEM",
-     "url": "/brands/gem/",
-     "primary_keyword": "gem golf cart"
-    },
-    {
-     "label": "Tomberlin",
-     "url": "/brands/tomberlin/",
-     "primary_keyword": "tomberlin golf cart"
-    },
-    {
-     "label": "Star EV",
-     "url": "/brands/star-ev/",
-     "primary_keyword": "star ev golf cart"
-    }
-   ]
-  },
-  {
-   "label": "Parts & Accessories",
-   "url": "/shop/",
-   "primary_keyword": "golf cart accessories",
-   "children": [
-    {
-     "label": "Batteries & Charging",
-     "children": [
-      {
-       "label": "Lithium Batteries",
-       "url": "/shop/batteries/lithium/",
-       "primary_keyword": "lithium golf cart batteries"
-      },
-      {
-       "label": "Chargers",
-       "url": "/shop/chargers/",
-       "primary_keyword": "golf cart battery charger"
-      }
-     ]
-    },
-    {
-     "label": "Wheels, Tires & Suspension",
-     "children": [
-      {
-       "label": "Wheels & Tires",
-       "url": "/shop/wheels-tires/",
-       "primary_keyword": "golf cart tires"
-      },
-      {
-       "label": "Lift Kits",
-       "url": "/shop/lift-kits/",
-       "primary_keyword": "golf cart lift kits"
-      }
-     ]
-    },
-    {
-     "label": "Seating",
-     "url": "/shop/seats/",
-     "primary_keyword": "golf cart seat covers"
-    },
-    {
-     "label": "Weather & Comfort",
-     "children": [
-      {
-       "label": "Covers & Enclosures",
-       "url": "/shop/covers-enclosures/",
-       "primary_keyword": "golf cart cover"
-      },
-      {
-       "label": "Windshields & Mirrors",
-       "url": "/shop/windshields-mirrors/",
-       "primary_keyword": "golf cart windshield"
-      },
-      {
-       "label": "Heating & Cooling",
-       "url": "/shop/comfort/",
-       "primary_keyword": "golf cart heater"
-      }
-     ]
-    },
-    {
-     "label": "Lighting",
-     "url": "/shop/light-kits/",
-     "primary_keyword": "golf cart light kit"
-    },
-    {
-     "label": "Audio & Interior",
-     "url": "/shop/interior-audio/",
-     "primary_keyword": "golf cart speakers"
-    },
-    {
-     "label": "Shop by Cart Make",
-     "children": [
-      {
-       "label": "Fits E-Z-GO",
-       "url": "/shop/fits/ezgo/",
-       "primary_keyword": "ezgo golf cart parts"
-      },
-      {
-       "label": "Fits Yamaha",
-       "url": "/shop/fits/yamaha/",
-       "primary_keyword": "yamaha golf cart accessories"
-      },
-      {
-       "label": "Fits Club Car",
-       "url": "/shop/fits/club-car/",
-       "primary_keyword": "club car golf cart accessories"
-      },
-      {
-       "label": "Fits Evolution",
-       "url": "/shop/fits/evolution/",
-       "primary_keyword": "evolution golf cart accessories"
-      },
-      {
-       "label": "Fits Denago",
-       "url": "/shop/fits/denago/",
-       "primary_keyword": "denago golf cart accessories"
-      },
-      {
-       "label": "Fits ICON",
-       "url": "/shop/fits/icon/",
-       "primary_keyword": "icon golf cart accessories"
-      },
-      {
-       "label": "Fits Kandi",
-       "url": "/shop/fits/kandi/",
-       "primary_keyword": "kandi golf cart accessories"
-      },
-      {
-       "label": "Fits DACH",
-       "url": "/shop/fits/dach/",
-       "primary_keyword": "dach golf cart accessories"
-      },
-      {
-       "label": "Fits Bintelli",
-       "url": "/shop/fits/bintelli/",
-       "primary_keyword": "bintelli golf cart accessories"
-      },
-      {
-       "label": "Fits Epic",
-       "url": "/shop/fits/epic/",
-       "primary_keyword": "epic golf cart accessories"
-      },
-      {
-       "label": "Fits Star EV",
-       "url": "/shop/fits/star-ev/",
-       "primary_keyword": null
-      },
-      {
-       "label": "Fits Cushman",
-       "url": "/shop/fits/cushman/",
-       "primary_keyword": null
-      },
-      {
-       "label": "Fits Tomberlin",
-       "url": "/shop/fits/tomberlin/",
-       "primary_keyword": null
-      },
-      {
-       "label": "Fits GEM",
-       "url": "/shop/fits/gem/",
-       "primary_keyword": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "label": "Guides",
-   "url": "/blog/",
-   "children": [
-    {
-     "label": "Price guide",
-     "url": "/blog/golf-cart-prices/",
-     "primary_keyword": "how much is a golf cart"
-    },
-    {
-     "label": "Street-legal guide",
-     "url": "/blog/street-legal-golf-cart-rules/",
-     "primary_keyword": "are golf carts street legal"
-    },
-    {
-     "label": "License, title, VIN",
-     "url": "/blog/golf-cart-license-title-vin/",
-     "primary_keyword": "do golf carts have titles"
-    },
-    {
-     "label": "Battery guide",
-     "url": "/blog/golf-cart-battery-guide/",
-     "primary_keyword": "how long do golf cart batteries last"
-    },
-    {
-     "label": "Size and weight",
-     "url": "/blog/golf-cart-size-weight/",
-     "primary_keyword": "how much does a golf cart weigh"
-    },
-    {
-     "label": "Speed",
-     "url": "/blog/how-fast-do-golf-carts-go/",
-     "primary_keyword": "how fast does a golf cart go"
-    },
-    {
-     "label": "Insurance",
-     "url": "/blog/golf-cart-insurance/",
-     "primary_keyword": "do you need insurance on a golf cart"
-    }
-   ]
-  },
-  {
-   "label": "Support",
-   "children": [
-    {
-     "label": "FAQ",
-     "url": "/faq/"
-    },
-    {
-     "label": "About",
-     "url": "/about/",
-     "primary_keyword": null
-    },
-    {
-     "label": "Contact",
-     "url": "/contact/",
-     "primary_keyword": "golf cart sales near me"
-    },
-    {
-     "label": "Shipping",
-     "url": "/shipping/"
-    },
-    {
-     "label": "Returns",
-     "url": "/returns/"
-    },
-    {
-     "label": "Warranty",
-     "url": "/warranty/"
-    },
-    {
-     "label": "Privacy",
-     "url": "/privacy/"
-    },
-    {
-     "label": "Terms",
-     "url": "/terms/"
-    }
-   ]
+  "rules": [
+    "One URL per product; brand, seats, power, use and condition are filters.",
+    "/shop/ is the new-cart catalog. /shop/used/ is the used catalog.",
+    "Only pages listed in navigation are indexable collections. Canonicalize or noindex other filter combinations.",
+    "Label a cart street-legal only if the maker certifies it as an LSV (17-digit VIN).",
+    "null means unknown: hide the field until confirmed. Never guess.",
+    "internal_note and internal_notice must never appear on the live site."
+  ],
+  "used_inventory": {
+    "status": "to be organised later",
+    "url": "/shop/used/",
+    "extra_fields": [
+      "year",
+      "mileage_or_hours",
+      "battery_type",
+      "battery_age",
+      "condition_grade",
+      "vin_last6",
+      "photos",
+      "your_price_usd",
+      "sold"
+    ],
+    "future_pages_when_stock_exists": [
+      "used electric golf carts",
+      "used gas golf carts",
+      "used Club Car golf carts"
+    ]
   }
- ],
- "pages_without_keywords": [
-  "/blog/",
-  "/brands/",
-  "/faq/",
-  "/privacy/",
-  "/returns/",
-  "/shipping/",
-  "/terms/",
-  "/warranty/"
- ],
- "filters": {
-  "condition": [
-   "new",
-   "used"
-  ],
-  "brand": [
-   "club-car",
-   "ezgo",
-   "yamaha",
-   "denago",
-   "evolution",
-   "kandi",
-   "icon",
-   "bintelli",
-   "dach",
-   "epic",
-   "madjax",
-   "cushman",
-   "gem",
-   "tomberlin",
-   "star-ev"
-  ],
-  "seats": [
-   2,
-   4,
-   6
-  ],
-  "power": [
-   "electric",
-   "electric-lithium",
-   "electric-agm",
-   "gas"
-  ],
-  "use": [
-   "personal",
-   "utility",
-   "commercial-shuttle"
-  ],
-  "street_legal_lsv": [
-   true
-  ]
- },
- "rules": [
-  "One URL per product; brand, seats, power, use and condition are filters.",
-  "/golf-carts/ is the new-cart catalog. /golf-carts/used/ is the used catalog.",
-  "Only pages listed in navigation are indexable collections. Canonicalize or noindex other filter combinations.",
-  "Label a cart street-legal only if the maker certifies it as an LSV (17-digit VIN).",
-  "null means unknown: hide the field until confirmed. Never guess.",
-  "internal_note and internal_notice must never appear on the live site."
- ],
- "used_inventory": {
-  "status": "to be organised later",
-  "url": "/golf-carts/used/",
-  "extra_fields": [
-   "year",
-   "mileage_or_hours",
-   "battery_type",
-   "battery_age",
-   "condition_grade",
-   "vin_last6",
-   "photos",
-   "your_price_usd",
-   "sold"
-  ],
-  "future_pages_when_stock_exists": [
-   "used electric golf carts",
-   "used gas golf carts",
-   "used Club Car golf carts"
-  ]
- }
 }
