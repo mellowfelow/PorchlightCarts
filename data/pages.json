@@ -2940,5 +2940,311 @@
         "refreshed": "yes"
       }
     ]
+  },
+  {
+    "url": "/shop/fits/icon/",
+    "name": "Fits ICON",
+    "type": "Category",
+    "intent": "Commercial",
+    "title": "ICON Golf Cart Accessories",
+    "h1": "ICON Golf Cart Accessories: Shop by Fit",
+    "meta_description": "ICON Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "icon golf cart accessories",
+    "keywords": [
+      {
+        "keyword": "icon golf cart accessories",
+        "volume": 480,
+        "kd": 4,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "icon golf cart",
+        "volume": 2900,
+        "kd": 20,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "icon golf cart parts",
+        "volume": 320,
+        "kd": 22,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/fits/kandi/",
+    "name": "Fits Kandi",
+    "type": "Category",
+    "intent": "Commercial",
+    "title": "Kandi Golf Cart Accessories",
+    "h1": "Kandi Golf Cart Accessories: Shop by Fit",
+    "meta_description": "Kandi Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "kandi golf cart accessories",
+    "keywords": [
+      {
+        "keyword": "kandi golf cart accessories",
+        "volume": 390,
+        "kd": 3,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "kandi golf cart",
+        "volume": 3600,
+        "kd": 17,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "kandi golf cart parts",
+        "volume": 260,
+        "kd": 0,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/fits/bintelli/",
+    "name": "Fits Bintelli",
+    "type": "Category",
+    "intent": "Commercial",
+    "title": "Bintelli Golf Cart Accessories",
+    "h1": "Bintelli Golf Cart Accessories: Shop by Fit",
+    "meta_description": "Bintelli Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "bintelli golf cart accessories",
+    "keywords": [
+      {
+        "keyword": "bintelli golf cart accessories",
+        "volume": 170,
+        "kd": 7,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "bintelli golf cart",
+        "volume": 2400,
+        "kd": 17,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "bintelli golf cart parts",
+        "volume": 70,
+        "kd": 6,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/fits/dach/",
+    "name": "Fits DACH",
+    "type": "Category",
+    "intent": "Commercial",
+    "title": "DACH Golf Cart Accessories",
+    "h1": "DACH Golf Cart Accessories: Shop by Fit",
+    "meta_description": "DACH Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "dach golf cart accessories",
+    "keywords": [
+      {
+        "keyword": "dach golf cart accessories",
+        "volume": 170,
+        "kd": 0,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "dach golf cart",
+        "volume": 1900,
+        "kd": 12,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "dach golf cart parts",
+        "volume": 10,
+        "kd": 0,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/fits/epic/",
+    "name": "Fits Epic",
+    "type": "Category",
+    "intent": "Commercial",
+    "title": "Epic Golf Cart Accessories",
+    "h1": "Epic Golf Cart Accessories: Shop by Fit",
+    "meta_description": "Epic Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "epic golf cart accessories",
+    "keywords": [
+      {
+        "keyword": "epic golf cart accessories",
+        "volume": 260,
+        "kd": 0,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "epic golf cart",
+        "volume": 1900,
+        "kd": 18,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "epic golf cart parts",
+        "volume": 50,
+        "kd": 0,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/fits/star-ev/",
+    "name": "Fits Star EV",
+    "type": "Category",
+    "intent": "Commercial",
+    "title": "Star EV Golf Cart Accessories",
+    "h1": "Star EV Golf Cart Accessories: Shop by Fit",
+    "meta_description": "Star EV Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "star ev golf cart accessories",
+    "keywords": [
+      {
+        "keyword": "star ev golf cart accessories",
+        "volume": 70,
+        "kd": 15,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "star ev golf cart",
+        "volume": 880,
+        "kd": 14,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "star ev golf cart parts",
+        "volume": 90,
+        "kd": 16,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/fits/cushman/",
+    "name": "Fits Cushman",
+    "type": "Category",
+    "intent": "Commercial",
+    "title": "Cushman Golf Cart Accessories",
+    "h1": "Cushman Golf Cart Accessories: Shop by Fit",
+    "meta_description": "Cushman Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "cushman golf cart accessories",
+    "keywords": [
+      {
+        "keyword": "cushman golf cart accessories",
+        "volume": 40,
+        "kd": 9,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "cushman golf cart",
+        "volume": 1600,
+        "kd": 22,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "cushman golf cart parts",
+        "volume": 260,
+        "kd": 5,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/fits/tomberlin/",
+    "name": "Fits Tomberlin",
+    "type": "Category",
+    "intent": "Commercial",
+    "title": "Tomberlin Golf Cart Accessories",
+    "h1": "Tomberlin Golf Cart Accessories: Shop by Fit",
+    "meta_description": "Tomberlin Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "tomberlin golf cart accessories",
+    "keywords": [
+      {
+        "keyword": "tomberlin golf cart accessories",
+        "volume": 40,
+        "kd": 10,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "tomberlin golf cart",
+        "volume": 1000,
+        "kd": 8,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "tomberlin golf cart parts",
+        "volume": 140,
+        "kd": 0,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/fits/gem/",
+    "name": "Fits GEM",
+    "type": "Category",
+    "intent": "Commercial",
+    "title": "GEM Golf Cart Accessories",
+    "h1": "GEM Golf Cart Accessories: Shop by Fit",
+    "meta_description": "GEM Golf Cart Accessories for popular cart makes. Check fitment by make, model and year, compare options and review shipping and returns. Shop now.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "gem golf cart accessories",
+    "keywords": [
+      {
+        "keyword": "gem golf cart accessories",
+        "volume": 20,
+        "kd": 0,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "gem golf cart",
+        "volume": 1600,
+        "kd": 23,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "gem golf cart parts",
+        "volume": 70,
+        "kd": 9,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
   }
 ]
