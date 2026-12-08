@@ -12,6 +12,7 @@ import {
   getPageMeta,
 } from '@/lib/catalog';
 import { getBaseUrl as siteBaseUrl } from '@/lib/site';
+import { productMetaTitle, productMetaDescription, productOgImage } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 import ProductDetailClient from '@/components/ProductDetailClient';
 import ProductGridPage from '@/components/ProductGridPage';
@@ -41,9 +42,26 @@ export async function generateMetadata({
 
   const product = getProductByUrl(url);
   if (product) {
+    const title = productMetaTitle(product);
+    const description = productMetaDescription(product);
+    const ogImage = productOgImage(product);
     return {
-      title: `${product.name} | Porchlight Carts`,
+      title,
+      description,
       alternates: { canonical: product.url },
+      openGraph: {
+        title,
+        description,
+        url: product.url,
+        type: 'website',
+        images: [{ url: ogImage }],
+      },
+      twitter: {
+        card: 'summary_large_image',
+        title,
+        description,
+        images: [ogImage],
+      },
     };
   }
 
@@ -88,7 +106,10 @@ export default async function ShopCatchAllPage({ params }: { params: Promise<{ s
       '@context': 'https://schema.org',
       '@type': 'Product',
       name: product.name,
+      description: productMetaDescription(product),
+      image: `${baseUrl}${productOgImage(product)}`,
       brand: { '@type': 'Brand', name: product.brand },
+      sku: product.slug,
       ...(product.displayPriceUsd !== null
         ? {
             offers: {
@@ -96,6 +117,7 @@ export default async function ShopCatchAllPage({ params }: { params: Promise<{ s
               priceCurrency: 'USD',
               price: product.displayPriceUsd,
               availability: 'https://schema.org/InStock',
+              url: `${baseUrl}${product.url}`,
             },
           }
         : {}),

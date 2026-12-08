@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getAllProducts, getProductByUrl, getBrand } from '@/lib/catalog';
 import { getBaseUrl as siteBaseUrl } from '@/lib/site';
+import { productMetaTitle, productMetaDescription, productOgImage } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 import ProductDetailClient from '@/components/ProductDetailClient';
 
@@ -22,9 +23,26 @@ export async function generateMetadata({
   const { brand, slug } = await params;
   const product = getProductByUrl(`/golf-carts/${brand}/${slug}/`);
   if (!product) return {};
+  const title = productMetaTitle(product);
+  const description = productMetaDescription(product);
+  const ogImage = productOgImage(product);
   return {
-    title: `${product.name} | ${product.brand}`,
+    title,
+    description,
     alternates: { canonical: product.url },
+    openGraph: {
+      title,
+      description,
+      url: product.url,
+      type: 'website',
+      images: [{ url: ogImage }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [ogImage],
+    },
   };
 }
 
@@ -47,9 +65,31 @@ export default async function ProductPage({ params }: { params: Promise<{ brand:
     ],
   };
 
+  const productSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: product.name,
+    description: productMetaDescription(product),
+    image: `${baseUrl}${productOgImage(product)}`,
+    brand: { '@type': 'Brand', name: product.brand },
+    sku: product.slug,
+    ...(product.displayPriceUsd !== null
+      ? {
+          offers: {
+            '@type': 'Offer',
+            priceCurrency: 'USD',
+            price: product.displayPriceUsd,
+            availability: 'https://schema.org/InStock',
+            url: `${baseUrl}${product.url}`,
+          },
+        }
+      : {}),
+  };
+
   return (
     <div className="mx-auto max-w-[1300px] px-4 py-12 sm:px-6">
       <JsonLd data={breadcrumbSchema} />
+      <JsonLd data={productSchema} />
 
       <nav aria-label="Breadcrumb" className="mb-5 flex items-center gap-2 text-xs text-[#525C55]">
         <Link href="/" className="hover:text-[#161B18]">
