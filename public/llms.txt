@@ -23,7 +23,7 @@
 - Country: United States (USD)
 - Minimum Order: $200 USD
 - Shipping: Auto-calculated at checkout from exact 5-digit US ZIP code, state corridor, vehicle wheelbase, and weight (covers all 50 states, DC, and PR)
-- Payment Methods: Bank Transfer (ACH/Wire), Apple Pay, Chime, Zelle, Cash App, Cryptocurrency (10% discount). Credit/Debit Card currently under maintenance.
+- Payment Methods: Credit/Debit Card (secure payment link emailed after order review), Bank Transfer (ACH/Wire), Cryptocurrency (10% discount). Apple Pay and Chime for orders under $1,000.
 - Direct Phone / WhatsApp: +1 626 686-4650
 - Email: sales@porchlightcarts.com
 

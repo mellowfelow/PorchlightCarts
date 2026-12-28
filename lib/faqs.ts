@@ -17,7 +17,7 @@ export const STORE_FAQS: FaqItem[] = [
     id: 'payment-methods',
     question: 'What payment methods do you accept?',
     answer:
-      'We currently accept Bank Transfer (ACH/Wire), Apple Pay, Chime, Zelle, Cash App, and Cryptocurrency (which includes an automatic 10% discount on product subtotal). Credit and debit card processing is temporarily under scheduled maintenance.',
+      'We accept Credit/Debit Card (a secure payment link is emailed after order review), Bank Transfer (ACH/Wire), and Cryptocurrency (which includes an automatic 10% discount on product subtotal). Apple Pay and Chime are also accepted for orders under $1,000.',
   },
   {
     id: 'minimum-order',

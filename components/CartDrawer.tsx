@@ -56,7 +56,7 @@ export default function CartDrawer() {
   const [stateCode, setStateCode] = useState('CA');
   const [zip, setZip] = useState('');
   const [notes, setNotes] = useState('');
-  const [paymentMethod, setPaymentMethod] = useState('bank-transfer');
+  const [paymentMethod, setPaymentMethod] = useState('credit-card');
   const [honeypot, setHoneypot] = useState('');
   const [submittingChannel, setSubmittingChannel] = useState<'email' | 'whatsapp' | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -126,6 +126,10 @@ export default function CartDrawer() {
     const chosenMethod = SITE.reply.paymentMethods.find((m) => m.id === paymentMethod);
     if (!chosenMethod || !chosenMethod.available) {
       setErrorMsg('Selected payment method is currently unavailable. Please pick another option.');
+      return;
+    }
+    if (chosenMethod.maxOrder !== undefined && cartSubtotal >= chosenMethod.maxOrder) {
+      setErrorMsg(`${chosenMethod.label} is only available for orders under ${money(chosenMethod.maxOrder)}. Please choose another payment method.`);
       return;
     }
 
@@ -576,12 +580,14 @@ export default function CartDrawer() {
                 <h3 className="text-sm font-semibold text-[#161B18]">Payment Method *</h3>
                 <div className="space-y-2">
                   {SITE.reply.paymentMethods.map((method) => {
+                    const overMaxOrder = method.maxOrder !== undefined && cartSubtotal >= method.maxOrder;
+                    const isAvailable = method.available && !overMaxOrder;
                     const selected = paymentMethod === method.id;
                     return (
                       <label
                         key={method.id}
                         className={`flex items-start gap-3 rounded-md border p-3 text-xs transition-colors ${
-                          !method.available
+                          !isAvailable
                             ? 'cursor-not-allowed border-[#ECEAE3] bg-[#F7F6F2] opacity-65'
                             : selected
                             ? 'cursor-pointer border-[#1B4332] bg-[#F3F7F4]'
@@ -592,7 +598,7 @@ export default function CartDrawer() {
                           type="radio"
                           name="paymentMethod"
                           value={method.id}
-                          disabled={!method.available}
+                          disabled={!isAvailable}
                           checked={selected}
                           onChange={() => setPaymentMethod(method.id)}
                           className="mt-0.5 accent-[#1B4332]"
@@ -600,7 +606,12 @@ export default function CartDrawer() {
                         <div className="flex-1">
                           <div className="flex items-center justify-between gap-2">
                             <span className="font-semibold text-[#161B18]">{method.label}</span>
-                            {method.maintenanceNote && (
+                            {overMaxOrder && (
+                              <span className="text-[11px] font-medium text-[#9A651D]">
+                                Orders under {money(method.maxOrder!)} only
+                              </span>
+                            )}
+                            {method.maintenanceNote && !overMaxOrder && (
                               <span className="text-[11px] font-medium text-[#9A651D]">
                                 {method.maintenanceNote}
                               </span>

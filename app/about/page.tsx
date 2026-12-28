@@ -101,7 +101,7 @@ export default function AboutPage() {
         <div>
           <h2 className="text-sm font-semibold text-[#161B18]">Flexible Settlement</h2>
           <p className="mt-2 text-xs leading-relaxed text-[#525C55]">
-            Bank Transfer, Zelle, Apple Pay, Cash App, Chime, or 10% off with Cryptocurrency.
+            Credit Card, Bank Transfer, or 10% off with Cryptocurrency. Apple Pay and Chime for orders under $1,000.
           </p>
         </div>
         <div>

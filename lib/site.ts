@@ -10,6 +10,7 @@ export interface PaymentMethodConfig {
   available: boolean;
   maintenanceNote?: string;
   discountPercent?: number;
+  maxOrder?: number;
   opening: string;
   closing: string;
 }
@@ -113,6 +114,17 @@ export const SITE = {
     paymentHoldHours: 48,
     paymentMethods: [
       {
+        id: 'credit-card',
+        label: 'Credit / Debit Card',
+        shortLabel: 'Credit Card',
+        description: 'A secure payment link will be generated and emailed to you after order review.',
+        available: true,
+        opening:
+          'Thank you for your order with Porchlight Carts. A secure, one-time credit card payment link has been generated for your order. Click the link below to complete payment.',
+        closing:
+          'Your payment link is valid for 24 hours. Once payment is confirmed, your order moves into pre-delivery inspection and carrier scheduling.',
+      },
+      {
         id: 'bank-transfer',
         label: 'Bank Transfer (ACH / Wire)',
         shortLabel: 'Bank Transfer',
@@ -122,50 +134,6 @@ export const SITE = {
           'Thank you for placing your order with Porchlight Carts. Please complete your bank transfer using the verified details below and include your order number in the memo field.',
         closing:
           'Once your transfer is initiated, upload your confirmation receipt using the button below so our dispatch desk can lock in your carrier pickup window.',
-      },
-      {
-        id: 'apple-pay',
-        label: 'Apple Pay',
-        shortLabel: 'Apple Pay',
-        description: 'Fast Apple Cash / Apple Pay transfer verified by our dispatch desk.',
-        available: true,
-        opening:
-          'Thank you for ordering with Porchlight Carts. Your Apple Pay settlement details are listed below—please include your order number in the note.',
-        closing:
-          'After sending your Apple Pay transfer, upload a quick screenshot using the confirmation link below so we can immediately release your order for scheduling.',
-      },
-      {
-        id: 'chime',
-        label: 'Chime',
-        shortLabel: 'Chime',
-        description: 'Instant Chime Pay Anyone transfer with zero card fees.',
-        available: true,
-        opening:
-          'Thank you for your order with Porchlight Carts. Send your Chime payment using the verified tag below and reference your order number.',
-        closing:
-          'Upload a screenshot of your completed Chime transfer via the confirmation button below to begin fulfillment.',
-      },
-      {
-        id: 'zelle',
-        label: 'Zelle',
-        shortLabel: 'Zelle',
-        description: 'Direct bank-to-bank Zelle transfer with instant clearing.',
-        available: true,
-        opening:
-          'Thank you for ordering from Porchlight Carts. Please send your Zelle transfer using the verified recipient information below, noting your order number in the memo.',
-        closing:
-          'Once sent, submit your Zelle confirmation screenshot below and we will verify receipt and confirm your delivery schedule.',
-      },
-      {
-        id: 'cashapp',
-        label: 'Cash App',
-        shortLabel: 'Cash App',
-        description: 'Direct Cash App transfer using our verified $Cashtag.',
-        available: true,
-        opening:
-          'Thank you for choosing Porchlight Carts. Use the verified Cash App details below to settle your order and include your order number in the For line.',
-        closing:
-          'Submit your Cash App receipt screenshot via the confirmation page below so our team can move your cart into pre-delivery inspection.',
       },
       {
         id: 'crypto',
@@ -180,24 +148,28 @@ export const SITE = {
           'After broadcasting your transaction, upload your transaction hash or screenshot using the confirmation link below for priority dispatch.',
       },
       {
-        id: 'pay-in-4',
-        label: 'Pay in 4 Financing',
-        shortLabel: 'Pay in 4',
-        description: 'Not yet available — a financing plan has not been set up.',
-        available: false,
-        maintenanceNote: 'Not yet available',
-        opening: '',
-        closing: '',
+        id: 'apple-pay',
+        label: 'Apple Pay',
+        shortLabel: 'Apple Pay',
+        description: 'Fast Apple Cash / Apple Pay transfer verified by our dispatch desk. Available for orders under $1,000.',
+        available: true,
+        maxOrder: 1000,
+        opening:
+          'Thank you for ordering with Porchlight Carts. Your Apple Pay settlement details are listed below—please include your order number in the note.',
+        closing:
+          'After sending your Apple Pay transfer, upload a quick screenshot using the confirmation link below so we can immediately release your order for scheduling.',
       },
       {
-        id: 'credit-card',
-        label: 'Credit / Debit Card',
-        shortLabel: 'Credit Card',
-        description: 'Card processing is temporarily under scheduled maintenance. Please select Bank Transfer, Zelle, Apple Pay, Cash App, Chime, or Crypto (10% off).',
-        available: false,
-        maintenanceNote: 'Under maintenance',
-        opening: '',
-        closing: '',
+        id: 'chime',
+        label: 'Chime',
+        shortLabel: 'Chime',
+        description: 'Instant Chime Pay Anyone transfer with zero card fees. Available for orders under $1,000.',
+        available: true,
+        maxOrder: 1000,
+        opening:
+          'Thank you for your order with Porchlight Carts. Send your Chime payment using the verified tag below and reference your order number.',
+        closing:
+          'Upload a screenshot of your completed Chime transfer via the confirmation button below to begin fulfillment.',
       },
     ] as PaymentMethodConfig[],
   },

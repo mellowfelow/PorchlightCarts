@@ -19,19 +19,14 @@ import WhatsAppSendPanel from '@/components/admin/WhatsAppSendPanel';
 
 const FORMAT_SCAFFOLDS: Array<{ id: string; label: string; template: string }> = [
   {
+    id: 'link',
+    label: 'Credit Card Payment Link',
+    template: 'Payment Link: https://\nExpires: 24 hours from issuance',
+  },
+  {
     id: 'bank',
     label: 'Bank / Wire',
     template: 'Bank Name: \nAccount Holder: \nRouting Number: \nAccount Number: ',
-  },
-  {
-    id: 'zelle',
-    label: 'Zelle',
-    template: 'Zelle Recipient Name: \nZelle Email or Phone: ',
-  },
-  {
-    id: 'cashapp',
-    label: 'Cash App / Chime',
-    template: 'Handle / Tag: \nAccount Name: ',
   },
   {
     id: 'crypto',
@@ -39,9 +34,9 @@ const FORMAT_SCAFFOLDS: Array<{ id: string; label: string; template: string }> =
     template: 'Network / Asset: \nWallet Address: ',
   },
   {
-    id: 'link',
-    label: 'Payment Link',
-    template: 'Payment Link: https://',
+    id: 'applepay-chime',
+    label: 'Apple Pay / Chime',
+    template: 'Handle / Tag: \nAccount Name: ',
   },
 ];
 

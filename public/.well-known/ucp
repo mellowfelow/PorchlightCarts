@@ -37,13 +37,11 @@
   "currency": "USD",
   "minimum_order_usd": 200,
   "payment_methods": [
+    "credit-card",
     "bank-transfer",
-    "apple-pay",
-    "chime",
-    "zelle",
-    "cashapp",
     "crypto",
-    "pay-in-4"
+    "apple-pay",
+    "chime"
   ],
   "legal": {
     "age_restriction": "none",

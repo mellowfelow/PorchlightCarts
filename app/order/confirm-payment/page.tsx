@@ -145,7 +145,7 @@ function ConfirmPaymentInner() {
                 rows={3}
                 value={referenceNote}
                 onChange={(e) => setReferenceNote(e.target.value)}
-                placeholder="Zelle confirmation number, wire reference, or blockchain transaction hash..."
+                placeholder="Wire reference, Apple Pay/Chime confirmation, or blockchain transaction hash..."
                 className="mt-1 w-full rounded-md border border-[#D5D2C8] bg-[#FAFAF7] px-3 py-2.5 text-sm text-[#161B18] focus:border-[#1B4332] focus:outline-none"
               />
             </div>

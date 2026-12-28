@@ -60,7 +60,7 @@ writeFile(
 - Country: United States (USD)
 - Minimum Order: $200 USD
 - Shipping: Auto-calculated at checkout from exact 5-digit US ZIP code, state corridor, vehicle wheelbase, and weight (covers all 50 states, DC, and PR)
-- Payment Methods: Bank Transfer (ACH/Wire), Apple Pay, Chime, Zelle, Cash App, Cryptocurrency (10% discount). Credit/Debit Card currently under maintenance.
+- Payment Methods: Credit/Debit Card (secure payment link emailed after order review), Bank Transfer (ACH/Wire), Cryptocurrency (10% discount). Apple Pay and Chime for orders under $1,000.
 - Direct Phone / WhatsApp: ${phone}
 - Email: ${email}
 
@@ -312,7 +312,7 @@ writeFile(
       },
       currency: 'USD',
       minimum_order_usd: Number(minOrder),
-      payment_methods: ['bank-transfer', 'apple-pay', 'chime', 'zelle', 'cashapp', 'crypto', 'pay-in-4'],
+      payment_methods: ['credit-card', 'bank-transfer', 'crypto', 'apple-pay', 'chime'],
       legal: {
         age_restriction: 'none',
         product_type: 'golf-cart',

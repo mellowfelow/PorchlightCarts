@@ -89,6 +89,7 @@ export async function POST(req: NextRequest) {
       }
 
       // Compute prices strictly on the server from authoritative catalog
+      // (maxOrder check runs after subtotal is computed below)
       const verifiedItems: OrderItemRecord[] = [];
       let subtotal = 0;
 
@@ -117,6 +118,16 @@ export async function POST(req: NextRequest) {
           {
             ok: false,
             error: `Minimum order value is $${SITE.orderRules.minOrder}.`,
+          },
+          { status: 400 }
+        );
+      }
+
+      if (method.maxOrder !== undefined && subtotal >= method.maxOrder) {
+        return NextResponse.json(
+          {
+            ok: false,
+            error: `${method.label} is only available for orders under $${method.maxOrder}. Please choose another payment method.`,
           },
           { status: 400 }
         );
