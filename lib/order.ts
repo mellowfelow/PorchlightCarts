@@ -66,7 +66,7 @@ export function paymentTermsLines(orderId: string, paymentMethodId: string): str
   if (method.id === 'crypto') {
     lines.unshift('Your 10% cryptocurrency discount is already reflected in the total due.');
   } else if (method.id === 'pay-in-4') {
-    lines.unshift('First installment (25%) reserves your cart; remaining 3 equal installments are billed bi-weekly.');
+    lines.unshift('First installment (25%) reserves your cart; remaining 3 equal installments are billed every 4 weeks.');
   }
   return lines;
 }

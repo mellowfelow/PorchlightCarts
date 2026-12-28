@@ -680,7 +680,7 @@ export default function CartDrawer() {
                         </span>
                       </div>
                       <p className="mt-0.5 leading-relaxed text-[#525C55]">
-                        4 equal bi-weekly payments — 25% due today, remaining 3 payments every 2 weeks.
+                        4 equal payments — 25% due today, remaining 3 payments every 4 weeks.
                       </p>
                     </div>
                   </label>
@@ -688,7 +688,7 @@ export default function CartDrawer() {
                 {usePayIn4 && (
                   <div className="rounded-md bg-[#F3F7F4] px-3 py-2 text-[11px] text-[#1B4332]">
                     First installment: <span className="font-semibold">{money(Math.round((estimatedTotal / 4) * 100) / 100)}</span> due today
-                    · 3 remaining payments of <span className="font-semibold">{money(Math.round((estimatedTotal / 4) * 100) / 100)}</span> every 2 weeks
+                    · 3 remaining payments of <span className="font-semibold">{money(Math.round((estimatedTotal / 4) * 100) / 100)}</span> every 4 weeks
                   </div>
                 )}
               </div>
