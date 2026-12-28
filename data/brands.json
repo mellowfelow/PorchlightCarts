@@ -234,5 +234,155 @@
    "star-ev-sirius"
   ],
   "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 16,
+  "name": "MGI",
+  "slug": "mgi",
+  "url": "/brands/mgi/",
+  "search_volume": 4400,
+  "kd": 16,
+  "owner_authorized": "pending confirmation",
+  "accessories_page": null,
+  "products": [
+   "mgi-zip-navigator-at",
+   "mgi-zip-x5",
+   "mgi-zip-x3",
+   "mgi-ai-navigator-gps-plus",
+   "mgi-zip-x1"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 17,
+  "name": "Clicgear",
+  "slug": "clicgear",
+  "url": "/brands/clicgear/",
+  "search_volume": 2900,
+  "kd": 32,
+  "owner_authorized": "pending confirmation",
+  "accessories_page": null,
+  "products": [
+   "clicgear-model-4-0",
+   "clicgear-model-4-0-plus",
+   "clicgear-rovic-rv1s",
+   "clicgear-rovic-rv1c"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 18,
+  "name": "Bag Boy",
+  "slug": "bag-boy",
+  "url": "/brands/bag-boy/",
+  "search_volume": 2400,
+  "kd": 34,
+  "owner_authorized": "pending confirmation",
+  "accessories_page": null,
+  "products": [
+   "bag-boy-nitron",
+   "bag-boy-quad-xl",
+   "bag-boy-express-dlx-pro",
+   "bag-boy-spartan"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 19,
+  "name": "Alphard Golf",
+  "slug": "alphard",
+  "url": "/brands/alphard/",
+  "search_volume": 2400,
+  "kd": 42,
+  "owner_authorized": "pending confirmation",
+  "accessories_page": null,
+  "products": [
+   "alphard-cybercart",
+   "alphard-club-booster-v2-pro",
+   "alphard-club-booster-ewheels",
+   "alphard-cybercart-push-plus"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 20,
+  "name": "Motocaddy",
+  "slug": "motocaddy",
+  "url": "/brands/motocaddy/",
+  "search_volume": 1600,
+  "kd": 15,
+  "owner_authorized": "pending confirmation",
+  "accessories_page": null,
+  "products": [
+   "motocaddy-m7-remote",
+   "motocaddy-m5-gps",
+   "motocaddy-s1",
+   "motocaddy-cube"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 21,
+  "name": "Sun Mountain",
+  "slug": "sun-mountain",
+  "url": "/brands/sun-mountain/",
+  "search_volume": 1600,
+  "kd": 31,
+  "owner_authorized": "pending confirmation",
+  "accessories_page": null,
+  "products": [
+   "sun-mountain-speed-cart-gx",
+   "sun-mountain-speed-cart-v1-sport",
+   "sun-mountain-pathfinder-4"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 22,
+  "name": "Bat Caddy",
+  "slug": "bat-caddy",
+  "url": "/brands/bat-caddy/",
+  "search_volume": 1300,
+  "kd": 7,
+  "owner_authorized": "pending confirmation",
+  "accessories_page": null,
+  "products": [
+   "bat-caddy-x3r",
+   "bat-caddy-x4r",
+   "bat-caddy-x8r",
+   "bat-caddy-x3-sport"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 23,
+  "name": "CaddyTek",
+  "slug": "caddytek",
+  "url": "/brands/caddytek/",
+  "search_volume": 1300,
+  "kd": 40,
+  "owner_authorized": "pending confirmation",
+  "accessories_page": null,
+  "products": [
+   "caddytek-ez-fold-3-wheel",
+   "caddytek-caddycruiser-one-v8",
+   "caddytek-superlite-quad-v8"
+  ],
+  "internal_notice": null
+ },
+ {
+  "rank_by_search_demand": 24,
+  "name": "Stewart Golf",
+  "slug": "stewart-golf",
+  "url": "/brands/stewart-golf/",
+  "search_volume": 720,
+  "kd": 16,
+  "owner_authorized": "pending confirmation",
+  "accessories_page": null,
+  "products": [
+   "stewart-golf-q-follow",
+   "stewart-golf-r1-push"
+  ],
+  "internal_notice": null
  }
 ]

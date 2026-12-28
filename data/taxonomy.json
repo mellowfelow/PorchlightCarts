@@ -149,6 +149,78 @@
       ]
     },
     {
+      "label": "Golf Caddies",
+      "url": "/shop/golf-caddies/",
+      "primary_keyword": "golf push cart",
+      "children": [
+        {
+          "label": "Push Carts",
+          "url": "/shop/golf-caddies/push-carts/",
+          "primary_keyword": "golf push cart"
+        },
+        {
+          "label": "Electric Caddies",
+          "url": "/shop/golf-caddies/electric/",
+          "primary_keyword": "electric golf caddy"
+        },
+        {
+          "label": "Remote Control",
+          "url": "/shop/golf-caddies/remote-control/",
+          "primary_keyword": "remote control golf caddy"
+        },
+        {
+          "label": "By Brand",
+          "children": [
+            {
+              "label": "MGI",
+              "url": "/brands/mgi/",
+              "primary_keyword": "mgi golf caddy"
+            },
+            {
+              "label": "Clicgear",
+              "url": "/brands/clicgear/",
+              "primary_keyword": "clicgear golf push cart"
+            },
+            {
+              "label": "Bag Boy",
+              "url": "/brands/bag-boy/",
+              "primary_keyword": "bag boy golf push cart"
+            },
+            {
+              "label": "Alphard Golf",
+              "url": "/brands/alphard/",
+              "primary_keyword": "alphard golf caddy"
+            },
+            {
+              "label": "Motocaddy",
+              "url": "/brands/motocaddy/",
+              "primary_keyword": "motocaddy electric golf caddy"
+            },
+            {
+              "label": "Sun Mountain",
+              "url": "/brands/sun-mountain/",
+              "primary_keyword": "sun mountain golf push cart"
+            },
+            {
+              "label": "Bat Caddy",
+              "url": "/brands/bat-caddy/",
+              "primary_keyword": "bat caddy electric golf caddy"
+            },
+            {
+              "label": "CaddyTek",
+              "url": "/brands/caddytek/",
+              "primary_keyword": "caddytek golf push cart"
+            },
+            {
+              "label": "Stewart Golf",
+              "url": "/brands/stewart-golf/",
+              "primary_keyword": "stewart golf q follow"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "label": "Parts & Accessories",
       "url": "/parts-and-accessories/",
       "primary_keyword": "golf cart accessories",
@@ -406,7 +478,16 @@
       "cushman",
       "gem",
       "tomberlin",
-      "star-ev"
+      "star-ev",
+      "mgi",
+      "clicgear",
+      "bag-boy",
+      "alphard",
+      "motocaddy",
+      "sun-mountain",
+      "bat-caddy",
+      "caddytek",
+      "stewart-golf"
     ],
     "seats": [
       2,

@@ -217,8 +217,9 @@ export function lookupUsZipLocation(rawZip: string): UsZipLocation | null {
   };
 }
 
-function estimateProductWeight(product: { seats: number | null; power: string | null; productType: 'vehicle' | 'accessory' }): number {
+function estimateProductWeight(product: { seats: number | null; power: string | null; productType: 'vehicle' | 'accessory' | 'caddy' }): number {
   if (product.productType === 'accessory') return 15;
+  if (product.productType === 'caddy') return 25;
   const seatCount = product.seats ?? 4;
   const baseWeight = product.power === 'Gas' ? 950 : 850;
   if (seatCount <= 2) return baseWeight - 150;
@@ -292,7 +293,7 @@ export function calculateShipping(items: ShippingCartItem[], rawZip: string): Sh
     const product = products.find((p) => p.id === entry.productId);
     if (!product || entry.quantity <= 0) continue;
 
-    const isVehicle = product.productType !== 'accessory';
+    const isVehicle = product.productType === 'vehicle';
     const weightLbs = estimateProductWeight(product);
     const lineWeight = weightLbs * entry.quantity;
     const { tier, label } = selectCarrierTier(weightLbs, isVehicle);

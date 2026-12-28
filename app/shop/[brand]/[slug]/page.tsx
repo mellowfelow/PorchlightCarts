@@ -79,7 +79,7 @@ export default async function ProductPage({ params }: { params: Promise<{ brand:
     image: `${baseUrl}${productOgImage(product)}`,
     brand: { '@type': 'Brand', name: product.brand },
     sku: product.slug,
-    category: product.productType === 'accessory' ? 'Golf Cart Parts & Accessories' : 'Golf Carts',
+    category: product.productType === 'accessory' ? 'Golf Cart Parts & Accessories' : product.productType === 'caddy' ? 'Golf Caddies & Push Carts' : 'Golf Carts',
     ...(product.displayPriceUsd !== null
       ? {
           offers: {

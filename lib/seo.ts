@@ -20,7 +20,7 @@ export function productMetaTitle(product: Product): string {
 }
 
 function keySpec(product: Product): string | null {
-  if (product.productType === 'accessory') {
+  if (product.productType === 'accessory' || product.productType === 'caddy') {
     const vals = Object.values(product.specs ?? {});
     return vals[0] ?? null;
   }
@@ -44,13 +44,13 @@ export function productMetaDescription(product: Product): string {
   const priceStr = price !== null ? ` — ${formatUsd(price)}` : '';
   const spec = keySpec(product);
   const specStr = spec ? ` (${spec})` : '';
-  const isVehicle = product.productType !== 'accessory';
+  const typeSuffix = product.productType === 'vehicle' ? ' golf cart' : product.productType === 'caddy' ? ' golf caddy' : '';
 
   const candidates = [
     `Buy the ${product.name}${specStr} from ${product.brand}${priceStr}. Ships fast across the USA — order online at ${SITE.name} today.`,
     `Buy the ${product.name} from ${product.brand}${priceStr}. Ships fast across the USA — order online at ${SITE.name} today.`,
     `${product.name} from ${product.brand}${priceStr}. Fast US shipping — order online at ${SITE.name}.`,
-    `${product.name}${priceStr} — ${product.brand}${isVehicle ? ' golf cart' : ''} with fast US shipping. Order online today at ${SITE.name}.`,
+    `${product.name}${priceStr} — ${product.brand}${typeSuffix} with fast US shipping. Order online today at ${SITE.name}.`,
   ];
 
   const fit = candidates.find((c) => c.length >= DESC_MIN && c.length <= DESC_MAX);

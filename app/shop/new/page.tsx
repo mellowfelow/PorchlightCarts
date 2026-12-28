@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 };
 
 export default function NewGolfCartsPage() {
-  const products = getAllProducts().filter((p) => p.productType !== 'accessory' && p.condition === 'new');
+  const products = getAllProducts().filter((p) => p.productType === 'vehicle' && p.condition === 'new');
 
   return (
     <ProductGridPage

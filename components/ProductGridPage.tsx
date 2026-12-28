@@ -30,16 +30,18 @@ const USE_LABELS: Record<string, string> = {
   'commercial-shuttle': 'Commercial Shuttle',
 };
 
-type MacroCategory = 'new' | 'used' | 'accessories';
+type MacroCategory = 'new' | 'used' | 'accessories' | 'caddies';
 
 const CATEGORY_LABELS: Record<MacroCategory, string> = {
   new: 'New Golf Carts',
   used: 'Used Golf Carts',
   accessories: 'Parts & Accessories',
+  caddies: 'Golf Caddies',
 };
 
 function macroCategory(p: Product): MacroCategory {
   if (p.productType === 'accessory') return 'accessories';
+  if (p.productType === 'caddy') return 'caddies';
   return p.condition === 'used' ? 'used' : 'new';
 }
 

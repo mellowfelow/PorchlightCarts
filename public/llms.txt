@@ -1,8 +1,8 @@
 # Porchlight Carts
 
-> Street-legal Low-Speed Vehicles (LSVs), lifted electric golf carts, EFI gas golf carts, and lithium upfit kits delivered nationwide across the United States.
+> Street-legal Low-Speed Vehicles (LSVs), lifted electric golf carts, EFI gas golf carts, lithium upfit kits, and golf caddies & push carts delivered nationwide across the United States.
 
-Porchlight Carts is a United States-based golf cart dealer specializing in street-legal electric LSVs, lifted lithium golf carts, EFI gas carts, and upfit kits. We ship nationwide across all 50 states, DC, and Puerto Rico with freight rates auto-calculated from your ZIP code.
+Porchlight Carts is a United States-based golf cart and golf caddy dealer specializing in street-legal electric LSVs, lifted lithium golf carts, EFI gas carts, upfit kits, and golf push carts & electric caddies from top brands. We ship nationwide across all 50 states, DC, and Puerto Rico with freight rates auto-calculated from your ZIP code.
 
 ## Primary Pages
 - [Home](https://porchlightcarts.com/): Main storefront and featured inventory
@@ -12,6 +12,10 @@ Porchlight Carts is a United States-based golf cart dealer specializing in stree
 - [Street-Legal LSVs](https://porchlightcarts.com/shop/street-legal/): DOT-compliant low-speed vehicles
 - [Gas Golf Carts](https://porchlightcarts.com/shop/gas/): EFI gas-powered golf carts
 - [Used Golf Carts](https://porchlightcarts.com/shop/used/): Pre-owned certified inventory
+- [Golf Caddies & Push Carts](https://porchlightcarts.com/shop/golf-caddies/): Manual push carts, electric caddies, and remote-control trolleys
+- [Push Carts](https://porchlightcarts.com/shop/golf-caddies/push-carts/): 3-wheel and 4-wheel golf push carts
+- [Electric Caddies](https://porchlightcarts.com/shop/golf-caddies/electric/): Motorized electric golf caddies
+- [Remote Control Caddies](https://porchlightcarts.com/shop/golf-caddies/remote-control/): GPS and remote-controlled golf trolleys
 - [Parts & Accessories](https://porchlightcarts.com/parts-and-accessories/): Batteries, chargers, enclosures, and more
 - [Brands We Carry](https://porchlightcarts.com/brands/): All stocked golf cart brands
 - [Compare Tool](https://porchlightcarts.com/compare/): Side-by-side golf cart comparison and accessory compatibility checker

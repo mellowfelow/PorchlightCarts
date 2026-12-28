@@ -35,7 +35,7 @@ export interface RawProduct {
   images: string[];
   internal_note?: string;
   /** 'vehicle' (default, omit for existing golf-cart records) or 'accessory' for Parts & Accessories SKUs. */
-  product_type?: 'vehicle' | 'accessory';
+  product_type?: 'vehicle' | 'accessory' | 'caddy';
   /** Cart-make brand slugs (from data/taxonomy.json filters.brand) this accessory fits. null = not applicable (vehicles). */
   compatible_brands?: string[] | null;
   /** Free-form key/value spec sheet (voltage, dimensions, weight, fitment note) shown on the detail page. */
@@ -65,7 +65,7 @@ export interface Product {
   researchPriceType: string | null;
   categories: string[];
   images: string[];
-  productType: 'vehicle' | 'accessory';
+  productType: 'vehicle' | 'accessory' | 'caddy';
   compatibleBrands: string[] | null;
   specs: Record<string, string> | null;
   description: string | null;
@@ -254,7 +254,7 @@ export interface ProductFilters {
 
 export function filterProducts(filters: ProductFilters): Product[] {
   return getAllProducts().filter((p) => {
-    if (p.productType === 'accessory' || p.condition !== 'new') return false;
+    if (p.productType !== 'vehicle' || p.condition !== 'new') return false;
     if (filters.seats !== undefined && p.seats !== filters.seats) return false;
     if (filters.power !== undefined && p.power !== filters.power) return false;
     if (filters.use !== undefined && p.use !== filters.use) return false;

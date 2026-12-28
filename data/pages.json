@@ -3287,5 +3287,223 @@
         "refreshed": "yes"
       }
     ]
+  },
+  {
+    "url": "/shop/golf-caddies/",
+    "name": "Golf Caddies",
+    "type": "Category",
+    "intent": "Transactional",
+    "title": "Golf Caddies & Push Carts For Sale",
+    "h1": "Golf Caddies & Push Carts For Sale",
+    "meta_description": "Shop golf caddies and push carts: manual push carts, electric caddies, and remote-control trolleys from top brands. Compare models and prices at Porchlight Carts.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "golf push cart",
+    "keywords": [
+      {
+        "keyword": "golf push cart",
+        "volume": 12100,
+        "kd": 31,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "golf caddy",
+        "volume": 5400,
+        "kd": 19,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "golf bag cart",
+        "volume": 2900,
+        "kd": 20,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "electric golf caddy",
+        "volume": 2400,
+        "kd": 25,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "golf caddy cart",
+        "volume": 480,
+        "kd": 26,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "golf walking carts",
+        "volume": 1300,
+        "kd": 29,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/golf-caddies/push-carts/",
+    "name": "Push Carts",
+    "type": "Category",
+    "intent": "Transactional",
+    "title": "Golf Push Carts For Sale",
+    "h1": "Golf Push Carts For Sale",
+    "meta_description": "Shop 3-wheel and 4-wheel golf push carts from Clicgear, Bag Boy, Sun Mountain, CaddyTek, and more. Compare prices and order online at Porchlight Carts.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "golf push cart",
+    "keywords": [
+      {
+        "keyword": "golf push cart",
+        "volume": 12100,
+        "kd": 31,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "3 wheel golf push cart",
+        "volume": 1300,
+        "kd": 11,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "best golf push cart",
+        "volume": 1900,
+        "kd": 24,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "golf push cart with seat",
+        "volume": 590,
+        "kd": 9,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/golf-caddies/pull-carts/",
+    "name": "Pull Carts",
+    "type": "Category",
+    "intent": "Transactional",
+    "title": "Golf Pull Carts For Sale",
+    "h1": "Golf Pull Carts For Sale",
+    "meta_description": "Shop 2-wheel golf pull carts at Porchlight Carts. Lightweight, foldable pull carts for golfers who prefer to walk the course. Free shipping on select orders.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "golf pull cart",
+    "keywords": [
+      {
+        "keyword": "golf pull cart",
+        "volume": 1900,
+        "kd": 22,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "pull golf cart",
+        "volume": 1600,
+        "kd": 31,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/golf-caddies/electric/",
+    "name": "Electric Caddies",
+    "type": "Category",
+    "intent": "Transactional",
+    "title": "Electric Golf Caddies For Sale",
+    "h1": "Electric Golf Caddies For Sale",
+    "meta_description": "Shop electric golf caddies and motorized push carts from MGI, Motocaddy, Bat Caddy, Alphard, and more. Compare features and prices at Porchlight Carts.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "electric golf caddy",
+    "keywords": [
+      {
+        "keyword": "electric golf caddy",
+        "volume": 2400,
+        "kd": 25,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "electric golf push cart",
+        "volume": 4400,
+        "kd": 30,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "motorized golf caddy",
+        "volume": 170,
+        "kd": 25,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "best electric golf caddy",
+        "volume": 260,
+        "kd": 21,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/golf-caddies/remote-control/",
+    "name": "Remote Control Caddies",
+    "type": "Category",
+    "intent": "Transactional",
+    "title": "Remote Control Golf Caddies For Sale",
+    "h1": "Remote Control Golf Caddies For Sale",
+    "meta_description": "Shop remote-controlled golf caddies that follow you around the course. MGI, Bat Caddy, Motocaddy, Stewart Golf — compare models at Porchlight Carts.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "remote control golf caddy",
+    "keywords": [
+      {
+        "keyword": "remote control golf caddy",
+        "volume": 390,
+        "kd": 14,
+        "role": "Primary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "electric golf caddy with remote",
+        "volume": 140,
+        "kd": 18,
+        "role": "Secondary",
+        "refreshed": "yes"
+      },
+      {
+        "keyword": "electric golf caddy that follows you",
+        "volume": 90,
+        "kd": 25,
+        "role": "Secondary",
+        "refreshed": "yes"
+      }
+    ]
+  },
+  {
+    "url": "/shop/golf-caddies/accessories/",
+    "name": "Golf Caddy Accessories",
+    "type": "Category",
+    "intent": "Transactional",
+    "title": "Golf Push Cart Accessories",
+    "h1": "Golf Push Cart Accessories",
+    "meta_description": "Shop golf push cart and caddy accessories: seats, umbrella holders, wheel covers, GPS mounts, and more. Fast shipping at Porchlight Carts.",
+    "schema": "CollectionPage + BreadcrumbList; Product + Offer on real products",
+    "primary_keyword": "golf push cart accessories",
+    "keywords": [
+      {
+        "keyword": "golf push cart accessories",
+        "volume": 590,
+        "kd": 16,
+        "role": "Primary",
+        "refreshed": "yes"
+      }
+    ]
   }
 ]
