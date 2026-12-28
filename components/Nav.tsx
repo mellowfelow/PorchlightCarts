@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { AnimatePresence, motion, useScroll, useSpring } from 'motion/react';
-import { ChevronDown, Menu, ShoppingBag, X } from 'lucide-react';
+import { ChevronDown, Menu, Search, ShoppingBag, X } from 'lucide-react';
 import { SITE } from '@/lib/site';
 import { useStore } from './StoreProvider';
 import BrandLogo from './BrandLogo';
@@ -154,8 +154,15 @@ export default function Nav() {
           })}
         </nav>
 
-        {/* Zone 3: 1 primary action */}
+        {/* Zone 3: Search + Cart */}
         <div className="flex items-center gap-2 shrink-0">
+          <Link
+            href="/search/"
+            aria-label="Search catalog"
+            className="hidden md:inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#E5E3DB] bg-white text-[#525C55] hover:border-[#1B4332] hover:text-[#161B18] transition-colors"
+          >
+            <Search className="h-4 w-4" />
+          </Link>
           <motion.button
             type="button"
             whileHover={{ y: -1 }}

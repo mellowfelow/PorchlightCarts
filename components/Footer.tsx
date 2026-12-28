@@ -129,8 +129,10 @@ export default function Footer() {
         <div className="mt-12 border-t border-white/10 pt-6 text-xs leading-relaxed text-[#94A89F]">
           <p>{SITE.compliance.lsvDisclaimer}</p>
           <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-            <span>
-              © {year} {SITE.name}. All rights reserved. Operating in the {SITE.contact.location}.
+            <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <span>© {year} {SITE.name}. All rights reserved. Operating in the {SITE.contact.location}.</span>
+              <Link href="/privacy/" className="hover:text-[#E8C27A]">Privacy Policy</Link>
+              <Link href="/terms/" className="hover:text-[#E8C27A]">Terms of Service</Link>
             </span>
             <span className="text-[#C7D4CD]">
               Minimum order ${SITE.orderRules.minOrder} USD · {SITE.orderRules.cryptoDiscountPercent}% Crypto
