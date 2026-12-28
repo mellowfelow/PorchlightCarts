@@ -17,12 +17,12 @@ import FaqAccordion from './FaqAccordion';
 const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
 const CATEGORY_CARDS = [
-  { label: 'New Golf Carts', href: '/shop/new/', icon: Sparkles, gradient: 'from-emerald-900 via-emerald-800 to-emerald-700', accent: 'bg-emerald-600/30 text-emerald-200', tag: 'text-emerald-300' },
-  { label: 'Used Golf Carts', href: '/shop/used/', icon: RotateCcw, gradient: 'from-amber-700 via-amber-600 to-yellow-600', accent: 'bg-amber-500/30 text-amber-100', tag: 'text-amber-200' },
-  { label: 'Street-Legal (LSV)', href: '/shop/street-legal/', icon: ShieldCheck, gradient: 'from-slate-800 via-slate-700 to-slate-600', accent: 'bg-slate-500/30 text-slate-200', tag: 'text-slate-300' },
-  { label: 'Utility', href: '/shop/utility/', icon: Wrench, gradient: 'from-stone-700 via-stone-600 to-stone-500', accent: 'bg-stone-400/30 text-stone-100', tag: 'text-stone-200' },
-  { label: 'Electric', href: '/shop/electric/', icon: Zap, gradient: 'from-teal-800 via-teal-700 to-cyan-700', accent: 'bg-teal-500/30 text-teal-200', tag: 'text-teal-300' },
-  { label: 'Gas', href: '/shop/gas/', icon: Fuel, gradient: 'from-orange-800 via-orange-700 to-orange-600', accent: 'bg-orange-500/30 text-orange-200', tag: 'text-orange-300' },
+  { label: 'New Golf Carts', href: '/shop/new/', icon: Sparkles },
+  { label: 'Used Golf Carts', href: '/shop/used/', icon: RotateCcw },
+  { label: 'Street-Legal (LSV)', href: '/shop/street-legal/', icon: ShieldCheck },
+  { label: 'Utility', href: '/shop/utility/', icon: Wrench },
+  { label: 'Electric', href: '/shop/electric/', icon: Zap },
+  { label: 'Gas', href: '/shop/gas/', icon: Fuel },
 ];
 
 export default function HomeShowcaseClient() {
@@ -78,24 +78,24 @@ export default function HomeShowcaseClient() {
                 >
                   <Link
                     href={category.href}
-                    className={`group relative flex h-full min-h-[140px] flex-col justify-between overflow-hidden rounded-2xl bg-gradient-to-br ${category.gradient} p-5 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:min-h-[160px] sm:p-6`}
+                    className="group relative flex h-full min-h-[140px] flex-col justify-between overflow-hidden rounded-2xl border border-[#E5E3DB] bg-[#FAFAF7] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#1B4332]/40 hover:shadow-lg sm:min-h-[160px] sm:p-6"
                   >
                     <div className="flex items-start justify-between">
-                      <span className={`inline-flex h-10 w-10 items-center justify-center rounded-xl ${category.accent}`}>
+                      <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#1B4332] text-white">
                         <Icon className="h-5 w-5" />
                       </span>
                       {count > 0 && (
-                        <span className={`rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] font-medium backdrop-blur-sm ${category.tag}`}>
+                        <span className="rounded-full bg-[#1B4332]/8 px-2.5 py-0.5 text-[11px] font-semibold tabular-nums text-[#1B4332]">
                           {count}
                         </span>
                       )}
                     </div>
 
                     <div className="mt-auto pt-4">
-                      <span className="font-display block text-base font-semibold leading-snug tracking-tight text-white sm:text-lg">
+                      <span className="font-display block text-base font-semibold leading-snug tracking-tight text-[#161B18] sm:text-lg">
                         {category.label}
                       </span>
-                      <span className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-white/80 transition-colors group-hover:text-white">
+                      <span className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#1B4332] transition-colors">
                         Browse
                         <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1" />
                       </span>
