@@ -77,6 +77,16 @@ export const SITE = {
         },
       ],
     },
+    {
+      label: 'Golf Caddies',
+      href: '/shop/golf-caddies/',
+      children: [
+        { label: 'All Golf Caddies', href: '/shop/golf-caddies/' },
+        { label: 'Push Carts', href: '/shop/golf-caddies/push-carts/' },
+        { label: 'Electric Caddies', href: '/shop/golf-caddies/electric/' },
+        { label: 'Remote Control', href: '/shop/golf-caddies/remote-control/' },
+      ],
+    },
     { label: 'Parts & Accessories', href: '/parts-and-accessories/' },
     { label: 'Blog', href: '/blog/' },
     { label: 'About Us', href: '/about/' },
