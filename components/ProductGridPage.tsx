@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { SlidersHorizontal, X } from 'lucide-react';
+import { SlidersHorizontal, X, Car, Wrench, Battery, Zap, Fuel, Users, Truck, Shield, ChevronDown } from 'lucide-react';
 import type { Product, PageMeta } from '@/lib/catalog';
 import ProductCard from './ProductCard';
 
@@ -43,30 +43,6 @@ function macroCategory(p: Product): MacroCategory {
   return p.condition === 'used' ? 'used' : 'new';
 }
 
-function FilterChip({
-  active,
-  onClick,
-  children,
-}: {
-  active: boolean;
-  onClick: () => void;
-  children: React.ReactNode;
-}) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      aria-pressed={active}
-      className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
-        active
-          ? 'border-[#1B4332] bg-[#1B4332] text-white'
-          : 'border-[#D5D2C8] bg-white text-[#161B18] hover:border-[#1B4332]'
-      }`}
-    >
-      {children}
-    </button>
-  );
-}
 
 export default function ProductGridPage({
   pageMeta,
@@ -171,129 +147,154 @@ export default function ProductGridPage({
     useOptions.length > 1 ||
     lsvCount > 0;
 
+  const CATEGORY_CARDS: { key: MacroCategory; icon: React.ReactNode; desc: string }[] = [
+    { key: 'new', icon: <Car className="h-6 w-6" />, desc: 'Factory-fresh models from top brands' },
+    { key: 'used', icon: <Truck className="h-6 w-6" />, desc: 'Inspected pre-owned carts at great value' },
+    { key: 'accessories', icon: <Wrench className="h-6 w-6" />, desc: 'Batteries, chargers, lift kits & more' },
+  ];
+
+  const QUICK_FILTERS: { label: string; icon: React.ReactNode; apply: () => void; active: boolean }[] = [
+    { label: 'Electric', icon: <Zap className="h-4 w-4" />, apply: () => { setPower(power === 'electric' ? null : 'electric'); setPage(1); }, active: power === 'electric' },
+    { label: 'Gas', icon: <Fuel className="h-4 w-4" />, apply: () => { setPower(power === 'gas' ? null : 'gas'); setPage(1); }, active: power === 'gas' },
+    { label: 'Street-Legal', icon: <Shield className="h-4 w-4" />, apply: () => { setLsvOnly(!lsvOnly); setPage(1); }, active: lsvOnly },
+    { label: 'Commercial', icon: <Users className="h-4 w-4" />, apply: () => { setUse(use === 'commercial-shuttle' ? null : 'commercial-shuttle'); setPage(1); }, active: use === 'commercial-shuttle' },
+  ];
+
+  const [filtersExpanded, setFiltersExpanded] = useState(false);
+
   return (
-    <div className="mx-auto max-w-[1300px] px-4 py-12 sm:px-6">
-      {heroImage && (
-        <div className="relative mb-8 h-[220px] w-full overflow-hidden rounded-xl sm:h-[320px]">
-          <Image
-            src={heroImage.src}
-            alt={heroImage.alt}
-            fill
-            priority
-            sizes="(max-width: 1300px) 100vw, 1300px"
-            className="object-cover object-center"
-          />
-        </div>
-      )}
+    <div className="mx-auto max-w-[1300px] px-4 py-10 sm:px-6">
       <h1 className="font-display text-3xl font-semibold tracking-tight text-[#161B18] sm:text-4xl">
         {pageMeta?.h1 || fallbackH1}
       </h1>
+      <p className="mt-2 max-w-xl text-sm text-[#525C55]">
+        Browse our full catalog of golf carts and accessories. Free consultation on every order.
+      </p>
+
+      {showCategoryBar && (
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          {CATEGORY_CARDS.filter(({ key }) => categoryCounts[key] > 0).map(({ key, icon, desc }) => (
+            <button
+              key={key}
+              type="button"
+              onClick={() => { setCategory(category === key ? null : key); resetFacets(); }}
+              className={`group relative flex flex-col items-start rounded-xl border-2 p-5 text-left transition-all duration-200 ${
+                category === key
+                  ? 'border-[#1B4332] bg-[#1B4332] text-white shadow-lg'
+                  : 'border-[#E5E3DB] bg-white text-[#161B18] hover:border-[#1B4332] hover:shadow-md'
+              }`}
+            >
+              <div className={`flex h-10 w-10 items-center justify-center rounded-lg ${
+                category === key ? 'bg-white/20' : 'bg-[#F2F6F3]'
+              }`}>
+                <span className={category === key ? 'text-white' : 'text-[#1B4332]'}>{icon}</span>
+              </div>
+              <div className="mt-3 flex w-full items-baseline justify-between">
+                <span className="text-base font-semibold">{CATEGORY_LABELS[key]}</span>
+                <span className={`font-mono text-sm tabular-nums ${
+                  category === key ? 'text-white/70' : 'text-[#7A837D]'
+                }`}>{categoryCounts[key]}</span>
+              </div>
+              <p className={`mt-1 text-xs leading-relaxed ${
+                category === key ? 'text-white/80' : 'text-[#7A837D]'
+              }`}>{desc}</p>
+            </button>
+          ))}
+        </div>
+      )}
 
       {showFilterBar && (
-        <div className="mt-6 flex flex-wrap items-center gap-2 border-b border-[#E5E3DB] pb-6">
-          <span className="mr-1 inline-flex items-center gap-1.5 text-xs font-medium text-[#525C55]">
-            <SlidersHorizontal className="h-3.5 w-3.5" />
-            Filter
-          </span>
-
-          {showCategoryBar &&
-            categoriesPresent.map(([cat, count]) => (
-              <FilterChip
-                key={cat}
-                active={category === cat}
-                onClick={() => {
-                  setCategory(category === cat ? null : cat);
-                  resetFacets();
-                }}
+        <div className="mt-6">
+          <div className="flex flex-wrap items-center gap-2">
+            {QUICK_FILTERS.filter(({ label }) => {
+              if (label === 'Electric' || label === 'Gas') return powerOptions.length > 0;
+              if (label === 'Street-Legal') return lsvCount > 0;
+              if (label === 'Commercial') return useOptions.includes('commercial-shuttle');
+              return true;
+            }).map(({ label, icon, apply, active }) => (
+              <button
+                key={label}
+                type="button"
+                onClick={apply}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-medium transition-all duration-150 ${
+                  active
+                    ? 'border-[#1B4332] bg-[#1B4332] text-white shadow-sm'
+                    : 'border-[#E5E3DB] bg-white text-[#3C463F] hover:border-[#1B4332] hover:text-[#1B4332]'
+                }`}
               >
-                {CATEGORY_LABELS[cat]} ({count})
-              </FilterChip>
+                {icon}
+                {label}
+              </button>
             ))}
 
-          {seatOptions.map((s) => (
-            <FilterChip
-              key={s}
-              active={seats === s}
-              onClick={() => {
-                setSeats(seats === s ? null : s);
-                setPage(1);
-              }}
-            >
-              {s}-Seater
-            </FilterChip>
-          ))}
+            {seatOptions.length > 1 && seatOptions.map((s) => (
+              <button
+                key={s}
+                type="button"
+                onClick={() => { setSeats(seats === s ? null : s); setPage(1); }}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-medium transition-all duration-150 ${
+                  seats === s
+                    ? 'border-[#1B4332] bg-[#1B4332] text-white shadow-sm'
+                    : 'border-[#E5E3DB] bg-white text-[#3C463F] hover:border-[#1B4332] hover:text-[#1B4332]'
+                }`}
+              >
+                {s}-Seater
+              </button>
+            ))}
 
-          {powerOptions.map((pw) => (
-            <FilterChip
-              key={pw}
-              active={power === pw}
-              onClick={() => {
-                setPower(power === pw ? null : pw);
-                setPage(1);
-              }}
-            >
-              {pw === 'electric' ? 'Electric' : 'Gas'}
-            </FilterChip>
-          ))}
+            {brands.length > 1 && (
+              <button
+                type="button"
+                onClick={() => setFiltersExpanded(!filtersExpanded)}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-medium transition-all duration-150 ${
+                  brand
+                    ? 'border-[#1B4332] bg-[#1B4332] text-white shadow-sm'
+                    : 'border-[#E5E3DB] bg-white text-[#3C463F] hover:border-[#1B4332] hover:text-[#1B4332]'
+                }`}
+              >
+                <SlidersHorizontal className="h-3.5 w-3.5" />
+                {brand || 'All Brands'}
+                <ChevronDown className={`h-3 w-3 transition-transform ${filtersExpanded ? 'rotate-180' : ''}`} />
+              </button>
+            )}
 
-          {useOptions.map((u) => (
-            <FilterChip
-              key={u}
-              active={use === u}
-              onClick={() => {
-                setUse(use === u ? null : u);
-                setPage(1);
-              }}
-            >
-              {USE_LABELS[u] ?? u}
-            </FilterChip>
-          ))}
+            {hasFilters && (
+              <button
+                type="button"
+                onClick={clearFilters}
+                className="inline-flex items-center gap-1 rounded-lg px-2.5 py-2 text-xs font-medium text-[#9A651D] hover:bg-[#FBF4E6] transition-colors"
+              >
+                <X className="h-3.5 w-3.5" />
+                Clear all
+              </button>
+            )}
 
-          {lsvCount > 0 && (
-            <FilterChip
-              active={lsvOnly}
-              onClick={() => {
-                setLsvOnly(!lsvOnly);
-                setPage(1);
-              }}
-            >
-              Street-Legal LSV
-            </FilterChip>
-          )}
+            <span className="ml-auto text-xs font-medium text-[#7A837D] tabular-nums">
+              {filtered.length} {itemLabel}{filtered.length === 1 ? '' : 's'}
+            </span>
+          </div>
 
-          {brands.length > 1 && (
-            <select
-              value={brand ?? ''}
-              onChange={(e) => {
-                setBrand(e.target.value || null);
-                setPage(1);
-              }}
-              className="rounded-full border border-[#D5D2C8] bg-white px-3 py-1.5 text-xs font-medium text-[#161B18] focus:border-[#1B4332] focus:outline-none"
-            >
-              <option value="">All Brands</option>
+          {filtersExpanded && brands.length > 1 && (
+            <div className="mt-3 flex flex-wrap gap-1.5 rounded-lg border border-[#E5E3DB] bg-[#FAFAF8] p-3">
+              <button
+                type="button"
+                onClick={() => { setBrand(null); setPage(1); }}
+                className={`rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors ${
+                  !brand ? 'bg-[#1B4332] text-white' : 'text-[#3C463F] hover:bg-[#E5E3DB]'
+                }`}
+              >All Brands</button>
               {brands.map((b) => (
-                <option key={b} value={b}>
-                  {b}
-                </option>
+                <button
+                  key={b}
+                  type="button"
+                  onClick={() => { setBrand(brand === b ? null : b); setPage(1); }}
+                  className={`rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors ${
+                    brand === b ? 'bg-[#1B4332] text-white' : 'text-[#3C463F] hover:bg-[#E5E3DB]'
+                  }`}
+                >{b}</button>
               ))}
-            </select>
+            </div>
           )}
-
-          {hasFilters && (
-            <button
-              type="button"
-              onClick={clearFilters}
-              className="inline-flex items-center gap-1 text-xs font-medium text-[#9A651D] hover:underline"
-            >
-              <X className="h-3.5 w-3.5" />
-              Clear filters
-            </button>
-          )}
-
-          <span className="ml-auto text-xs text-[#525C55] tabular-nums">
-            {filtered.length} {itemLabel}
-            {filtered.length === 1 ? '' : 's'}
-          </span>
         </div>
       )}
 
