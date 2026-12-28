@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { SlidersHorizontal, X, Car, Wrench, Battery, Zap, Fuel, Users, Truck, Shield, ChevronDown } from 'lucide-react';
+import { SlidersHorizontal, X, Zap, Fuel, Users, Shield, ChevronDown, ArrowRight } from 'lucide-react';
 import type { Product, PageMeta } from '@/lib/catalog';
 import ProductCard from './ProductCard';
 
@@ -147,10 +147,10 @@ export default function ProductGridPage({
     useOptions.length > 1 ||
     lsvCount > 0;
 
-  const CATEGORY_CARDS: { key: MacroCategory; icon: React.ReactNode; desc: string }[] = [
-    { key: 'new', icon: <Car className="h-6 w-6" />, desc: 'Factory-fresh models from top brands' },
-    { key: 'used', icon: <Truck className="h-6 w-6" />, desc: 'Inspected pre-owned carts at great value' },
-    { key: 'accessories', icon: <Wrench className="h-6 w-6" />, desc: 'Batteries, chargers, lift kits & more' },
+  const CATEGORY_CARDS: { key: MacroCategory; label: string; desc: string; gradient: string; accentBorder: string; tagColor: string }[] = [
+    { key: 'new', label: 'New Golf Carts', desc: 'Factory-fresh models from top brands, fully warrantied and ready to ride.', gradient: 'from-emerald-600 to-emerald-800', accentBorder: 'border-emerald-400', tagColor: 'bg-emerald-400/20 text-emerald-100' },
+    { key: 'used', label: 'Used Golf Carts', desc: 'Inspected pre-owned carts at great value — certified and road-tested.', gradient: 'from-amber-600 to-amber-800', accentBorder: 'border-amber-400', tagColor: 'bg-amber-400/20 text-amber-100' },
+    { key: 'accessories', label: 'Parts & Accessories', desc: 'Batteries, chargers, lift kits, enclosures and everything in between.', gradient: 'from-slate-600 to-slate-800', accentBorder: 'border-slate-400', tagColor: 'bg-slate-400/20 text-slate-100' },
   ];
 
   const QUICK_FILTERS: { label: string; icon: React.ReactNode; apply: () => void; active: boolean }[] = [
@@ -172,34 +172,35 @@ export default function ProductGridPage({
       </p>
 
       {showCategoryBar && (
-        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
-          {CATEGORY_CARDS.filter(({ key }) => categoryCounts[key] > 0).map(({ key, icon, desc }) => (
-            <button
-              key={key}
-              type="button"
-              onClick={() => { setCategory(category === key ? null : key); resetFacets(); }}
-              className={`group relative flex flex-col items-start rounded-xl border-2 p-5 text-left transition-all duration-200 ${
-                category === key
-                  ? 'border-[#1B4332] bg-[#1B4332] text-white shadow-lg'
-                  : 'border-[#E5E3DB] bg-white text-[#161B18] hover:border-[#1B4332] hover:shadow-md'
-              }`}
-            >
-              <div className={`flex h-10 w-10 items-center justify-center rounded-lg ${
-                category === key ? 'bg-white/20' : 'bg-[#F2F6F3]'
-              }`}>
-                <span className={category === key ? 'text-white' : 'text-[#1B4332]'}>{icon}</span>
-              </div>
-              <div className="mt-3 flex w-full items-baseline justify-between">
-                <span className="text-base font-semibold">{CATEGORY_LABELS[key]}</span>
-                <span className={`font-mono text-sm tabular-nums ${
-                  category === key ? 'text-white/70' : 'text-[#7A837D]'
-                }`}>{categoryCounts[key]}</span>
-              </div>
-              <p className={`mt-1 text-xs leading-relaxed ${
-                category === key ? 'text-white/80' : 'text-[#7A837D]'
-              }`}>{desc}</p>
-            </button>
-          ))}
+        <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-3">
+          {CATEGORY_CARDS.filter(({ key }) => categoryCounts[key] > 0).map(({ key, label, desc, gradient, accentBorder, tagColor }) => {
+            const active = category === key;
+            return (
+              <button
+                key={key}
+                type="button"
+                onClick={() => { setCategory(active ? null : key); resetFacets(); }}
+                className={`group relative overflow-hidden rounded-2xl bg-gradient-to-br ${gradient} p-6 text-left text-white shadow-md transition-all duration-300 hover:shadow-xl hover:scale-[1.02] ${
+                  active ? `ring-2 ring-offset-2 ring-offset-[#FAFAF7] ${accentBorder.replace('border-', 'ring-')}` : ''
+                }`}
+              >
+                <div className="absolute -right-6 -top-6 h-28 w-28 rounded-full bg-white/[0.06]" />
+                <div className="absolute -right-2 bottom-0 h-16 w-16 rounded-full bg-white/[0.04]" />
+
+                <span className={`inline-block rounded-full px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide ${tagColor}`}>
+                  {categoryCounts[key]} {categoryCounts[key] === 1 ? 'item' : 'items'}
+                </span>
+
+                <h3 className="mt-4 text-lg font-bold leading-tight">{label}</h3>
+                <p className="mt-1.5 text-[13px] leading-relaxed text-white/75">{desc}</p>
+
+                <div className="mt-4 flex items-center gap-1.5 text-xs font-semibold text-white/90 group-hover:text-white">
+                  <span>{active ? 'Showing' : 'Browse'}</span>
+                  <ArrowRight className={`h-3.5 w-3.5 transition-transform duration-200 ${active ? 'rotate-90' : 'group-hover:translate-x-0.5'}`} />
+                </div>
+              </button>
+            );
+          })}
         </div>
       )}
 
