@@ -36,7 +36,7 @@ export async function generateMetadata({
       title,
       description,
       url: product.url,
-      type: 'website',
+      type: 'article',
       images: [{ url: ogImage }],
     },
     twitter: {
