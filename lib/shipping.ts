@@ -217,29 +217,124 @@ export function lookupUsZipLocation(rawZip: string): UsZipLocation | null {
   };
 }
 
+function estimateProductWeight(product: { seats: number | null; power: string | null; productType: 'vehicle' | 'accessory' }): number {
+  if (product.productType === 'accessory') return 15;
+  const seatCount = product.seats ?? 4;
+  const baseWeight = product.power === 'Gas' ? 950 : 850;
+  if (seatCount <= 2) return baseWeight - 150;
+  if (seatCount <= 4) return baseWeight;
+  if (seatCount <= 6) return baseWeight + 200;
+  return baseWeight + 400;
+}
+
+function selectCarrierTier(weightLbs: number, isVehicle: boolean): { tier: string; label: string } {
+  if (isVehicle) {
+    if (weightLbs > 1000) return { tier: 'extended', label: 'Enclosed Auto Carrier (Oversized)' };
+    return { tier: 'standard', label: 'Enclosed Auto Carrier' };
+  }
+  if (weightLbs > 150) return { tier: 'ltl', label: 'LTL Freight Pallet' };
+  return { tier: 'parcel', label: 'Ground Parcel (FedEx/UPS)' };
+}
+
+function calculateLineCost(
+  weightLbs: number,
+  tier: string,
+  quantity: number,
+  loc: UsZipLocation
+): number {
+  switch (tier) {
+    case 'standard':
+      return loc.standardCartBase * quantity;
+    case 'extended':
+      return loc.extendedCartBase * quantity;
+    case 'ltl':
+      return loc.ltlBase * quantity;
+    case 'parcel': {
+      const perLb = 0.65 * loc.parcelMultiplier;
+      const base = 8.95;
+      return Math.round((base + weightLbs * perLb) * quantity * 100) / 100;
+    }
+    default:
+      return 0;
+  }
+}
+
+function getOceanSurcharge(tier: string, quantity: number, loc: UsZipLocation): number {
+  if (!loc.isNonContiguous) return 0;
+  switch (tier) {
+    case 'standard':
+    case 'extended':
+      return loc.oceanSurchargeCart * quantity;
+    case 'ltl':
+      return loc.oceanSurchargeLtl * quantity;
+    case 'parcel':
+      return loc.oceanSurchargeParcel * quantity;
+    default:
+      return 0;
+  }
+}
+
 export function calculateShipping(items: ShippingCartItem[], rawZip: string): ShippingQuote {
   const zip = normalizeUsZip(rawZip);
   const location = lookupUsZipLocation(zip);
   const validZip = location !== null;
   const loc = location || DEFAULT_FALLBACK_LOCATION;
 
-  // Real product records have no shipping weight or freight class yet (data/products.json
-  // doesn't carry those fields) — quoting a per-item freight figure here would be invented.
-  // Show an honest "confirmed after order review" placeholder instead.
-  const breakdown: ShippingLineBreakdown[] = [];
   const products = getAllProducts();
+  const breakdown: ShippingLineBreakdown[] = [];
+  let totalWeightLbs = 0;
+  let rawTotal = 0;
+  let vehicleCount = 0;
+  let hasParcel = false;
+  let hasFreight = false;
+
   for (const entry of items) {
     const product = products.find((p) => p.id === entry.productId);
     if (!product || entry.quantity <= 0) continue;
+
+    const isVehicle = product.productType !== 'accessory';
+    const weightLbs = estimateProductWeight(product);
+    const lineWeight = weightLbs * entry.quantity;
+    const { tier, label } = selectCarrierTier(weightLbs, isVehicle);
+
+    let lineCost = calculateLineCost(weightLbs, tier, entry.quantity, loc);
+    lineCost += getOceanSurcharge(tier, entry.quantity, loc);
+
+    if (isVehicle) vehicleCount += entry.quantity;
+    if (tier === 'parcel') hasParcel = true;
+    else hasFreight = true;
+
+    totalWeightLbs += lineWeight;
+    rawTotal += lineCost;
+
     breakdown.push({
       productId: product.id,
       name: product.name,
       quantity: entry.quantity,
-      weightLbs: 0,
-      carrierTier: 'Freight calculated after order review',
-      cost: 0,
+      weightLbs: lineWeight,
+      carrierTier: label,
+      cost: Math.round(lineCost),
     });
   }
+
+  let bundleSavings = 0;
+  if (hasParcel && hasFreight) {
+    bundleSavings = Math.round(rawTotal * 0.05);
+  }
+
+  let multiCartSavings = 0;
+  if (vehicleCount >= 2) {
+    multiCartSavings = Math.round(rawTotal * 0.08 * Math.min(vehicleCount - 1, 3));
+  }
+
+  const totalShipping = Math.max(0, Math.round(rawTotal - bundleSavings - multiCartSavings));
+
+  const transitLabel = hasFreight ? loc.transitCart : loc.transitParcel;
+  let carrierSummary = '';
+  if (hasFreight && hasParcel) carrierSummary = 'Enclosed auto carrier + ground parcel';
+  else if (hasFreight) carrierSummary = 'Insured enclosed auto carrier freight';
+  else carrierSummary = 'Ground parcel (FedEx/UPS)';
+  if (loc.isNonContiguous) carrierSummary += ' + ocean freight';
 
   return {
     validZip,
@@ -249,12 +344,12 @@ export function calculateShipping(items: ShippingCartItem[], rawZip: string): Sh
     regionLabel: validZip ? `${loc.stateName} · ${loc.corridorLabel}` : loc.corridorLabel,
     zone: loc.zone,
     isNonContiguous: loc.isNonContiguous,
-    totalWeightLbs: 0,
-    totalShipping: 0,
-    bundleSavings: 0,
-    multiCartSavings: 0,
-    estimatedTransit: 'Confirmed after order review',
-    carrierSummary: 'Freight calculated and confirmed after order review',
+    totalWeightLbs,
+    totalShipping,
+    bundleSavings,
+    multiCartSavings,
+    estimatedTransit: transitLabel,
+    carrierSummary,
     breakdown,
   };
 }
