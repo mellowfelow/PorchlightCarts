@@ -4,7 +4,7 @@ import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { motion, useReducedMotion, AnimatePresence } from 'motion/react';
-import { ArrowRight, Fuel, MessageCircle, Phone, RotateCcw, ShieldCheck, Sparkles, Wrench, Zap } from 'lucide-react';
+import { ArrowRight, Footprints, Fuel, MessageCircle, Phone, RotateCcw, ShieldCheck, Sparkles, Wrench, Zap } from 'lucide-react';
 import { getAllProducts, getBrands, getProductsByCategoryUrl } from '@/lib/catalog';
 import { BLOG_POSTS } from '@/lib/blog';
 import { STORE_FAQS } from '@/lib/faqs';
@@ -23,12 +23,13 @@ const CATEGORY_CARDS = [
   { label: 'Utility', href: '/shop/utility/', icon: Wrench },
   { label: 'Electric', href: '/shop/electric/', icon: Zap },
   { label: 'Gas', href: '/shop/gas/', icon: Fuel },
+  { label: 'Golf Caddies', href: '/shop/golf-caddies/', icon: Footprints },
 ];
 
 export default function HomeShowcaseClient() {
   const prefersReducedMotion = useReducedMotion();
   const products = useMemo(
-    () => getAllProducts().filter((p) => p.productType !== 'accessory' && p.condition === 'new'),
+    () => getAllProducts().filter((p) => p.productType === 'vehicle' && p.condition === 'new'),
     []
   );
   const brands = useMemo(() => getBrands(), []);
@@ -59,7 +60,7 @@ export default function HomeShowcaseClient() {
           >
             <p className="text-xs font-semibold text-[#F3D79B]">Shop By Category</p>
             <h2 className="font-display text-balance mt-1.5 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-              Find Your Cart
+              Find Your Ride
             </h2>
           </motion.div>
 
