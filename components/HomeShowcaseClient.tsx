@@ -49,7 +49,7 @@ export default function HomeShowcaseClient() {
     <>
       <HeroVideoShowcase />
 
-      <section className="bg-white">
+      <section className="bg-[#0E2119]">
         <div className="mx-auto max-w-[1280px] px-4 py-14 sm:px-6 lg:py-16">
           <motion.div
             initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
@@ -57,8 +57,8 @@ export default function HomeShowcaseClient() {
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.45, ease: EASE_OUT_EXPO }}
           >
-            <p className="text-xs font-semibold text-[#1B4332]">Shop By Category</p>
-            <h2 className="font-display text-balance mt-1.5 text-3xl font-semibold tracking-tight text-[#161B18] sm:text-4xl">
+            <p className="text-xs font-semibold text-[#F3D79B]">Shop By Category</p>
+            <h2 className="font-display text-balance mt-1.5 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
               Find Your Cart
             </h2>
           </motion.div>
@@ -78,24 +78,24 @@ export default function HomeShowcaseClient() {
                 >
                   <Link
                     href={category.href}
-                    className="group relative flex h-full min-h-[140px] flex-col justify-between overflow-hidden rounded-2xl border border-[#E5E3DB] bg-[#FAFAF7] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#1B4332]/40 hover:shadow-lg sm:min-h-[160px] sm:p-6"
+                    className="group relative flex h-full min-h-[140px] flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-white/[0.07] p-5 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.08)] backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:bg-white/[0.12] hover:shadow-[0_20px_40px_-16px_rgba(0,0,0,0.4),inset_0_1px_0_0_rgba(255,255,255,0.12)] sm:min-h-[160px] sm:p-6"
                   >
                     <div className="flex items-start justify-between">
-                      <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#1B4332] text-white">
+                      <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#F3D79B]/20 text-[#F3D79B]">
                         <Icon className="h-5 w-5" />
                       </span>
                       {count > 0 && (
-                        <span className="rounded-full bg-[#1B4332]/8 px-2.5 py-0.5 text-[11px] font-semibold tabular-nums text-[#1B4332]">
+                        <span className="rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] font-semibold tabular-nums text-white/60">
                           {count}
                         </span>
                       )}
                     </div>
 
                     <div className="mt-auto pt-4">
-                      <span className="font-display block text-base font-semibold leading-snug tracking-tight text-[#161B18] sm:text-lg">
+                      <span className="font-display block text-base font-semibold leading-snug tracking-tight text-white sm:text-lg">
                         {category.label}
                       </span>
-                      <span className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#1B4332] transition-colors">
+                      <span className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#F3D79B] transition-colors">
                         Browse
                         <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1" />
                       </span>
