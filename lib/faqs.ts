@@ -17,7 +17,7 @@ export const STORE_FAQS: FaqItem[] = [
     id: 'payment-methods',
     question: 'What payment methods do you accept?',
     answer:
-      'We accept Credit/Debit Card (a secure payment link is emailed after order review), Bank Transfer (ACH/Wire), and Cryptocurrency (which includes an automatic 10% discount on product subtotal). Apple Pay and Chime are also accepted for orders under $1,000.',
+      'We accept Credit/Debit Card (a secure payment link is emailed after order review), Bank Transfer (ACH/Wire), and Cryptocurrency (which includes an automatic 10% discount on product subtotal). Apple Pay and Chime are also accepted for orders under $1,000. We also offer Pay in 4 financing — 4 equal bi-weekly payments with 25% due at checkout.',
   },
   {
     id: 'minimum-order',

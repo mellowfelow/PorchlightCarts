@@ -57,6 +57,7 @@ export default function CartDrawer() {
   const [zip, setZip] = useState('');
   const [notes, setNotes] = useState('');
   const [paymentMethod, setPaymentMethod] = useState('credit-card');
+  const [usePayIn4, setUsePayIn4] = useState(false);
   const [honeypot, setHoneypot] = useState('');
   const [submittingChannel, setSubmittingChannel] = useState<'email' | 'whatsapp' | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -152,7 +153,7 @@ export default function CartDrawer() {
             zip: normalizeUsZip(zip),
             notes: notes.trim() || undefined,
           },
-          paymentMethod,
+          paymentMethod: usePayIn4 ? 'pay-in-4' : paymentMethod,
           items: enrichedItems.map((i) => ({
             productId: i.productId,
             quantity: i.quantity,
@@ -184,7 +185,7 @@ export default function CartDrawer() {
       router.push(
         `/thank-you-order/?order=${encodeURIComponent(data.orderId)}&channel=${encodeURIComponent(
           channel
-        )}&total=${encodeURIComponent(String(data.total))}&method=${encodeURIComponent(paymentMethod)}`
+        )}&total=${encodeURIComponent(String(data.total))}&method=${encodeURIComponent(usePayIn4 ? 'pay-in-4' : paymentMethod)}`
       );
     } catch {
       setErrorMsg('Network error submitting your order. Please try again.');
@@ -579,7 +580,7 @@ export default function CartDrawer() {
               <div className="space-y-2.5 rounded-lg border border-[#E5E3DB] bg-white p-4">
                 <h3 className="text-sm font-semibold text-[#161B18]">Payment Method *</h3>
                 <div className="space-y-2">
-                  {SITE.reply.paymentMethods.map((method) => {
+                  {SITE.reply.paymentMethods.filter((m) => !m.isFinancing).map((method) => {
                     const overMaxOrder = method.maxOrder !== undefined && cartSubtotal >= method.maxOrder;
                     const isAvailable = method.available && !overMaxOrder;
                     const selected = paymentMethod === method.id;
@@ -630,6 +631,66 @@ export default function CartDrawer() {
                     );
                   })}
                 </div>
+              </div>
+
+              {/* Financing Plan Toggle */}
+              <div className="space-y-2.5 rounded-lg border border-[#E5E3DB] bg-white p-4">
+                <h3 className="text-sm font-semibold text-[#161B18]">Payment Plan</h3>
+                <div className="space-y-2">
+                  <label
+                    className={`flex items-start gap-3 rounded-md border p-3 text-xs transition-colors ${
+                      !usePayIn4
+                        ? 'cursor-pointer border-[#1B4332] bg-[#F3F7F4]'
+                        : 'cursor-pointer border-[#E5E3DB] hover:border-[#BDBAB0]'
+                    }`}
+                  >
+                    <input
+                      type="radio"
+                      name="paymentPlan"
+                      checked={!usePayIn4}
+                      onChange={() => setUsePayIn4(false)}
+                      className="mt-0.5 accent-[#1B4332]"
+                    />
+                    <div className="flex-1">
+                      <span className="font-semibold text-[#161B18]">Pay in Full</span>
+                      <p className="mt-0.5 leading-relaxed text-[#525C55]">
+                        Full amount due at time of order.
+                      </p>
+                    </div>
+                  </label>
+                  <label
+                    className={`flex items-start gap-3 rounded-md border p-3 text-xs transition-colors ${
+                      usePayIn4
+                        ? 'cursor-pointer border-[#1B4332] bg-[#F3F7F4]'
+                        : 'cursor-pointer border-[#E5E3DB] hover:border-[#BDBAB0]'
+                    }`}
+                  >
+                    <input
+                      type="radio"
+                      name="paymentPlan"
+                      checked={usePayIn4}
+                      onChange={() => setUsePayIn4(true)}
+                      className="mt-0.5 accent-[#1B4332]"
+                    />
+                    <div className="flex-1">
+                      <div className="flex items-center gap-2">
+                        <span className="font-semibold text-[#161B18]">Pay in 4</span>
+                        <span className="text-[11px] font-semibold text-[#1B4332]">
+                          25% today
+                        </span>
+                      </div>
+                      <p className="mt-0.5 leading-relaxed text-[#525C55]">
+                        4 equal bi-weekly payments — 25% due today, remaining 3 payments every 2 weeks.
+                      </p>
+                    </div>
+                  </label>
+                </div>
+                {usePayIn4 && (
+                  <div className="rounded-md bg-[#F3F7F4] px-3 py-2 text-[11px] text-[#1B4332]">
+                    First installment: <span className="font-semibold">{money(Math.round((estimatedTotal / 4) * 100) / 100)}</span> due today
+                    · 3 remaining payments of <span className="font-semibold">{money(Math.round((estimatedTotal / 4) * 100) / 100)}</span> every 2 weeks
+                  </div>
+                )}
               </div>
 
               <div>
@@ -687,6 +748,12 @@ export default function CartDrawer() {
                 <span>{shippingQuote.validZip ? 'Order Total' : 'Estimated Total'}</span>
                 <span className="font-mono">{money(estimatedTotal)}</span>
               </div>
+              {usePayIn4 && step === 'checkout' && (
+                <div className="flex justify-between pt-1 text-xs font-semibold text-[#1B4332]">
+                  <span>Due Today (25%)</span>
+                  <span className="font-mono">{money(Math.round((estimatedTotal / 4) * 100) / 100)}</span>
+                </div>
+              )}
             </div>
 
             {step === 'cart' ? (

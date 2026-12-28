@@ -11,6 +11,7 @@ export interface PaymentMethodConfig {
   maintenanceNote?: string;
   discountPercent?: number;
   maxOrder?: number;
+  isFinancing?: boolean;
   opening: string;
   closing: string;
 }
@@ -170,6 +171,18 @@ export const SITE = {
           'Thank you for your order with Porchlight Carts. Send your Chime payment using the verified tag below and reference your order number.',
         closing:
           'Upload a screenshot of your completed Chime transfer via the confirmation button below to begin fulfillment.',
+      },
+      {
+        id: 'pay-in-4',
+        label: 'Pay in 4 Installments',
+        shortLabel: 'Pay in 4',
+        description: '4 equal bi-weekly payments — 25% due today, the remaining 3 payments every 2 weeks. Available with any payment method above.',
+        available: true,
+        isFinancing: true,
+        opening:
+          'Thank you for choosing Porchlight Carts\u2019 Pay in 4 financing plan. Your first installment (25%) is due today. The remaining 3 installments are due bi-weekly.',
+        closing:
+          'Send each installment using your chosen payment method and reference your order number. Upload confirmation of each payment via the link below.',
       },
     ] as PaymentMethodConfig[],
   },
