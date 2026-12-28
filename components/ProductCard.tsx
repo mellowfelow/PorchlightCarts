@@ -6,6 +6,7 @@ import { motion } from 'motion/react';
 import { ArrowUpRight, Check, Scale, ShoppingBag, MessageSquare } from 'lucide-react';
 import type { Product } from '@/lib/catalog';
 import { formatUsd, priceStatusLabel } from '@/lib/catalog';
+import { SITE } from '@/lib/site';
 import { useStore } from './StoreProvider';
 import ProductVisual from './ProductVisual';
 
@@ -79,9 +80,14 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
       <div className="border-t border-[#ECEAE3] bg-[#FCFCF9] px-4 py-3.5">
         <div className="flex items-baseline justify-between gap-2">
           {orderable ? (
-            <span className="text-base font-semibold text-[#161B18] tabular-nums">
-              {formatUsd(product.displayPriceUsd as number)}
-            </span>
+            <div>
+              <span className="text-base font-semibold text-[#161B18] tabular-nums">
+                {formatUsd(product.displayPriceUsd as number)}
+              </span>
+              <span className="ml-2 text-[11px] font-medium text-[#1B4332]">
+                or {formatUsd(Math.round((product.displayPriceUsd as number) * (1 - SITE.orderRules.cryptoDiscountPercent / 100)))} with Crypto
+              </span>
+            </div>
           ) : (
             <span className="text-sm font-medium text-[#9A651D]">{priceStatusLabel(product.priceStatus)}</span>
           )}

@@ -27,9 +27,10 @@ export function waLink(message: string): string {
 
 /** Customer -> Shop general chat link */
 export function waGeneralChatLink(topic?: string): string {
+  const header = `🏠 *${SITE.domain}*`;
   const body = topic
-    ? `Hi ${SITE.name}, I have a question about ${topic}.`
-    : `Hi ${SITE.name}, I'm looking at golf carts on your website and would like help choosing a model.`;
+    ? `${header}\n\nHi ${SITE.name}, I have a question about ${topic}.`
+    : `${header}\n\nHi ${SITE.name}, I'm looking at golf carts on your website and would like help choosing a model.`;
   return waLink(body);
 }
 
@@ -49,6 +50,8 @@ export function waOrderMessageText(params: {
   const method = paymentMethodParts(params.paymentMethod);
   const due = dueTodayAmount(params.total, params.paymentMethod);
   const lines = [
+    `🏠 *${SITE.domain}*`,
+    ``,
     `Hi ${SITE.name}, I just placed order #${params.orderId} on your website.`,
     ``,
     `Name: ${params.customerName}`,
@@ -89,6 +92,8 @@ export function waPaymentConfirmationLink(params: {
   const method = paymentMethodParts(params.paymentMethod);
   const due = dueTodayAmount(params.amount, params.paymentMethod);
   const lines = [
+    `🏠 *${SITE.domain}*`,
+    ``,
     `Hi ${SITE.name}, I have completed payment for order #${params.orderId}.`,
     `Name: ${params.customerName}`,
     `Amount Sent: ${money(due.amount)}`,

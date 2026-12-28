@@ -206,6 +206,19 @@ export default function ProductDetailClient({ product, brand }: { product: Produ
       </div>
     </div>
 
+    {product.description && (
+      <div className="mt-14 border-t border-[#ECEAE3] pt-10">
+        <h2 className="font-display text-xl font-semibold text-[#161B18]">
+          About the {product.name}
+        </h2>
+        <div className="mt-4 max-w-3xl space-y-4 text-sm leading-relaxed text-[#3C463F]">
+          {product.description.split('\n\n').map((para, i) => (
+            <p key={i}>{para}</p>
+          ))}
+        </div>
+      </div>
+    )}
+
     {relatedProducts.length > 0 && (
       <div className="mt-14 border-t border-[#ECEAE3] pt-10">
         <h2 className="font-display text-xl font-semibold text-[#161B18]">Related Products</h2>

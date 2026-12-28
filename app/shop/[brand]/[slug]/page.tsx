@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getAllProducts, getProductByUrl, getBrand } from '@/lib/catalog';
 import { getBaseUrl as siteBaseUrl } from '@/lib/site';
-import { productMetaTitle, productMetaDescription, productOgImage } from '@/lib/seo';
+import { productMetaTitle, productMetaDescription, productOgImage, productKeywords } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 import ProductDetailClient from '@/components/ProductDetailClient';
 
@@ -26,9 +26,11 @@ export async function generateMetadata({
   const title = productMetaTitle(product);
   const description = productMetaDescription(product);
   const ogImage = productOgImage(product);
+  const keywords = productKeywords(product);
   return {
     title,
     description,
+    keywords,
     alternates: { canonical: product.url },
     openGraph: {
       title,
@@ -65,14 +67,19 @@ export default async function ProductPage({ params }: { params: Promise<{ brand:
     ],
   };
 
-  const productSchema = {
+  const schemaDescription = product.description
+    ? product.description.split('\n\n')[0]
+    : productMetaDescription(product);
+
+  const productSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: product.name,
-    description: productMetaDescription(product),
+    description: schemaDescription,
     image: `${baseUrl}${productOgImage(product)}`,
     brand: { '@type': 'Brand', name: product.brand },
     sku: product.slug,
+    category: product.productType === 'accessory' ? 'Golf Cart Parts & Accessories' : 'Golf Carts',
     ...(product.displayPriceUsd !== null
       ? {
           offers: {
@@ -81,10 +88,14 @@ export default async function ProductPage({ params }: { params: Promise<{ brand:
             price: product.displayPriceUsd,
             availability: 'https://schema.org/InStock',
             url: `${baseUrl}${product.url}`,
+            seller: { '@type': 'Organization', name: 'Porchlight Carts' },
           },
         }
       : {}),
   };
+  if (product.keywords.length > 0) {
+    productSchema.keywords = product.keywords.join(', ');
+  }
 
   return (
     <div className="mx-auto max-w-[1300px] px-4 py-12 sm:px-6">

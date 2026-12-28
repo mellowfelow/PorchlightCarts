@@ -30,8 +30,16 @@ function keySpec(product: Product): string | null {
   return bits.length ? bits.join(', ') : null;
 }
 
-/** `[Product name]. [Key spec]. [Price]. [Differentiator]. [CTA].` — picks the first candidate that fits the 100-158 char band. */
+/** Uses the first paragraph of the product description when available, otherwise auto-generates. */
 export function productMetaDescription(product: Product): string {
+  if (product.description) {
+    const firstPara = product.description.split('\n\n')[0];
+    if (firstPara.length >= DESC_MIN && firstPara.length <= DESC_MAX) return firstPara;
+    if (firstPara.length > DESC_MAX) {
+      return `${firstPara.slice(0, DESC_MAX - 3).replace(/\s+\S*$/, '')}...`;
+    }
+  }
+
   const price = product.displayPriceUsd;
   const priceStr = price !== null ? ` — ${formatUsd(price)}` : '';
   const spec = keySpec(product);
@@ -53,6 +61,10 @@ export function productMetaDescription(product: Product): string {
     return `${fallback.slice(0, DESC_MAX - 3).replace(/\s+\S*$/, '')}...`;
   }
   return fallback;
+}
+
+export function productKeywords(product: Product): string {
+  return product.keywords.join(', ');
 }
 
 /** og:image / twitter:image source for a product page — its own sourced photo, falling back to the site default. */

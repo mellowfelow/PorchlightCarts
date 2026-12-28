@@ -1,20 +1,21 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Mail, MessageCircle, Phone, Scale, X } from 'lucide-react';
+import { Headset, Mail, MessageCircle, Phone, Scale, X } from 'lucide-react';
 import { SITE } from '@/lib/site';
 import { waGeneralChatLink } from '@/lib/whatsapp';
 import { useStore } from './StoreProvider';
 
-/**
- * Live Chat Hub + Tawk.to integration:
- * - Zero-JS link channels (WhatsApp opening with "Hi Porchlight Carts,", Phone, Email)
- * - Loads Tawk.to widget ONLY when NEXT_PUBLIC_TAWK_PROPERTY_ID + WIDGET_ID are configured
- * - Shows subtle Compare tray button when user selects carts to compare
- */
+declare global {
+  interface Window {
+    Tawk_API?: { toggle?: () => void; maximize?: () => void };
+  }
+}
+
 export default function ChatHub() {
   const [open, setOpen] = useState(false);
+  const [tawkReady, setTawkReady] = useState(false);
   const { compareIds, toastMessage } = useStore();
 
   useEffect(() => {
@@ -30,11 +31,25 @@ export default function ChatHub() {
     script.charset = 'UTF-8';
     script.setAttribute('crossorigin', '*');
     document.body.appendChild(script);
+
+    const check = setInterval(() => {
+      if (window.Tawk_API?.maximize) {
+        setTawkReady(true);
+        clearInterval(check);
+      }
+    }, 500);
+    return () => clearInterval(check);
+  }, []);
+
+  const openTawk = useCallback(() => {
+    if (window.Tawk_API?.maximize) {
+      window.Tawk_API.maximize();
+      setOpen(false);
+    }
   }, []);
 
   return (
     <>
-      {/* Non-blocking feedback toast */}
       {toastMessage && (
         <div
           role="status"
@@ -45,7 +60,6 @@ export default function ChatHub() {
         </div>
       )}
 
-      {/* Subtle Compare Carts shortcut when 1+ carts selected */}
       {compareIds.length > 0 && (
         <Link
           href="/compare/"
@@ -56,13 +70,12 @@ export default function ChatHub() {
         </Link>
       )}
 
-      {/* Floating Contact / Live Chat Hub */}
       <div className="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2">
         {open && (
           <div className="w-72 rounded-lg border border-[#E5E3DB] bg-white p-4 shadow-xl">
             <div className="flex items-center justify-between border-b border-[#ECEAE3] pb-3">
               <div>
-                <div className="text-sm font-semibold text-[#161B18]">Talk to Dispatch</div>
+                <div className="text-sm font-semibold text-[#161B18]">Contact Us</div>
                 <div className="text-xs text-[#525C55]">{SITE.contact.hours}</div>
               </div>
               <button
@@ -76,16 +89,29 @@ export default function ChatHub() {
             </div>
 
             <div className="mt-3 space-y-2">
+              {/* 1. Live Chat (Tawk.to) */}
+              <button
+                type="button"
+                onClick={openTawk}
+                disabled={!tawkReady}
+                className="flex w-full items-center gap-3 rounded-md bg-[#1B4332] px-3.5 py-2.5 text-xs font-medium text-white hover:bg-[#143326] transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+              >
+                <Headset className="h-4 w-4 shrink-0" />
+                <span>{tawkReady ? 'Live Chat' : 'Live Chat (connecting…)'}</span>
+              </button>
+
+              {/* 2. WhatsApp */}
               <a
                 href={waGeneralChatLink()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 rounded-md bg-[#1B4332] px-3.5 py-2.5 text-xs font-medium text-white hover:bg-[#143326] transition-colors"
+                className="flex items-center gap-3 rounded-md border border-[#25D366] bg-[#F0FFF4] px-3.5 py-2.5 text-xs font-medium text-[#161B18] hover:bg-[#25D366] hover:text-white transition-colors"
               >
-                <MessageCircle className="h-4 w-4 shrink-0" />
-                <span>WhatsApp Sales Desk</span>
+                <MessageCircle className="h-4 w-4 shrink-0 text-[#25D366]" />
+                <span>WhatsApp</span>
               </a>
 
+              {/* 3. Call */}
               <a
                 href={SITE.contact.phoneHref}
                 className="flex items-center gap-3 rounded-md border border-[#E5E3DB] bg-[#FAFAF7] px-3.5 py-2.5 text-xs font-medium text-[#161B18] hover:border-[#1B4332] transition-colors"
@@ -94,6 +120,7 @@ export default function ChatHub() {
                 <span>Call {SITE.contact.phoneDisplay}</span>
               </a>
 
+              {/* 4. Email */}
               <a
                 href={`mailto:${SITE.contact.email}`}
                 className="flex items-center gap-3 rounded-md border border-[#E5E3DB] bg-[#FAFAF7] px-3.5 py-2.5 text-xs font-medium text-[#161B18] hover:border-[#1B4332] transition-colors"

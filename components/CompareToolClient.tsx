@@ -1,17 +1,37 @@
 'use client';
 
-import React, { useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { Plus, RotateCcw, ShoppingBag, X } from 'lucide-react';
+import { Check as CheckIcon, ChevronDown, ChevronUp, Plus, RotateCcw, ShoppingBag, X, XCircle } from 'lucide-react';
 import { getAllProducts, formatUsd, priceStatusLabel, type Product } from '@/lib/catalog';
 import { useStore } from './StoreProvider';
 import ProductVisual from './ProductVisual';
 
-const VEHICLE_PRODUCTS = getAllProducts();
+const ALL_PRODUCTS = getAllProducts();
+const VEHICLE_PRODUCTS = ALL_PRODUCTS.filter((p) => p.productType === 'vehicle');
+const ACCESSORY_PRODUCTS = ALL_PRODUCTS.filter((p) => p.productType === 'accessory');
 const DEFAULT_COMPARE_IDS = [VEHICLE_PRODUCTS[0]?.id, VEHICLE_PRODUCTS[1]?.id].filter(Boolean) as string[];
+
+const ACCESSORY_CATEGORIES: { slug: string; label: string }[] = [
+  { slug: '/parts-and-accessories/batteries/lithium/', label: 'Lithium Batteries' },
+  { slug: '/parts-and-accessories/chargers/', label: 'Chargers' },
+  { slug: '/parts-and-accessories/wheels-tires/', label: 'Wheels & Tires' },
+  { slug: '/parts-and-accessories/lift-kits/', label: 'Lift Kits' },
+  { slug: '/parts-and-accessories/seats/', label: 'Rear Seats' },
+  { slug: '/parts-and-accessories/covers-enclosures/', label: 'Covers & Enclosures' },
+  { slug: '/parts-and-accessories/windshields-mirrors/', label: 'Windshields & Mirrors' },
+  { slug: '/parts-and-accessories/comfort/', label: 'Comfort & Heating' },
+  { slug: '/parts-and-accessories/light-kits/', label: 'Light Kits' },
+  { slug: '/parts-and-accessories/interior-audio/', label: 'Interior & Audio' },
+];
+
+function isAccessoryCompatible(accessory: Product, cart: Product): boolean {
+  return (accessory.compatibleBrands ?? []).includes(cart.brandSlug);
+}
 
 export default function CompareToolClient() {
   const { compareIds, setCompareSelection, addToCart, setCartOpen } = useStore();
+  const [expandedCategory, setExpandedCategory] = useState<string | null>(null);
 
   const activeIds = useMemo(
     () => (compareIds.length > 0 ? compareIds : DEFAULT_COMPARE_IDS),
@@ -178,6 +198,124 @@ export default function CompareToolClient() {
             ))}
           </tbody>
         </table>
+      </div>
+
+      {/* Accessory Compatibility Checker */}
+      <div className="rounded-xl border border-[#E5E3DB] bg-white">
+        <div className="border-b border-[#E5E3DB] bg-[#FAFAF7] px-5 py-4">
+          <h2 className="text-sm font-semibold text-[#161B18]">Accessory &amp; Parts Compatibility</h2>
+          <p className="mt-0.5 text-[11px] text-[#525C55]">
+            Check which batteries, lift kits, enclosures, and other accessories fit each cart.
+          </p>
+        </div>
+
+        <div className="divide-y divide-[#ECEAE3]">
+          {ACCESSORY_CATEGORIES.map((cat) => {
+            const accessories = ACCESSORY_PRODUCTS.filter((a) => a.categories.includes(cat.slug));
+            if (accessories.length === 0) return null;
+
+            const compatMap = selectedProducts.map((cart) => ({
+              cart,
+              compatible: accessories.filter((a) => isAccessoryCompatible(a, cart)),
+            }));
+
+            const isExpanded = expandedCategory === cat.slug;
+
+            return (
+              <div key={cat.slug}>
+                <button
+                  type="button"
+                  onClick={() => setExpandedCategory(isExpanded ? null : cat.slug)}
+                  className="flex w-full items-center gap-3 px-5 py-3.5 text-left transition-colors hover:bg-[#FAFAF7] cursor-pointer"
+                >
+                  <span className="flex-1 text-xs font-medium text-[#161B18]">{cat.label}</span>
+                  <div className="flex items-center gap-4">
+                    {compatMap.map(({ cart, compatible }) => (
+                      <span
+                        key={cart.id}
+                        className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-medium ${
+                          compatible.length > 0
+                            ? 'bg-[#E8F5EC] text-[#1B4332]'
+                            : 'bg-[#FEF3E5] text-[#9A651D]'
+                        }`}
+                      >
+                        {compatible.length > 0 ? (
+                          <CheckIcon className="h-3 w-3" />
+                        ) : (
+                          <XCircle className="h-3 w-3" />
+                        )}
+                        {compatible.length}/{accessories.length}
+                      </span>
+                    ))}
+                  </div>
+                  {isExpanded ? (
+                    <ChevronUp className="h-4 w-4 text-[#7A837D]" />
+                  ) : (
+                    <ChevronDown className="h-4 w-4 text-[#7A837D]" />
+                  )}
+                </button>
+
+                {isExpanded && (
+                  <div className="border-t border-[#ECEAE3] bg-[#FCFCF9]">
+                    <table className="w-full text-left text-xs">
+                      <thead>
+                        <tr className="border-b border-[#ECEAE3]">
+                          <th className="px-5 py-2.5 font-medium text-[#525C55]">Accessory</th>
+                          {selectedProducts.map((cart) => (
+                            <th key={cart.id} className="border-l border-[#ECEAE3] px-4 py-2.5 font-medium text-[#525C55]">
+                              {cart.name.split(' ').slice(0, 3).join(' ')}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-[#ECEAE3]">
+                        {accessories.map((acc) => (
+                          <tr key={acc.id}>
+                            <td className="px-5 py-2.5">
+                              <Link href={acc.url} className="font-medium text-[#161B18] hover:text-[#1B4332]">
+                                {acc.name.length > 50 ? `${acc.name.slice(0, 47)}…` : acc.name}
+                              </Link>
+                              {acc.displayPriceUsd !== null && (
+                                <span className="ml-2 text-[10px] text-[#525C55]">
+                                  {formatUsd(acc.displayPriceUsd)}
+                                </span>
+                              )}
+                              {acc.specs && (
+                                <div className="mt-0.5 text-[10px] text-[#7A837D]">
+                                  {Object.entries(acc.specs).slice(0, 3).map(([k, v]) => `${k}: ${v}`).join(' · ')}
+                                </div>
+                              )}
+                            </td>
+                            {selectedProducts.map((cart) => {
+                              const fits = isAccessoryCompatible(acc, cart);
+                              return (
+                                <td
+                                  key={cart.id}
+                                  className={`border-l border-[#ECEAE3] px-4 py-2.5 text-center ${
+                                    fits ? 'text-[#1B4332]' : 'text-[#C5C0B4]'
+                                  }`}
+                                >
+                                  {fits ? (
+                                    <span className="inline-flex items-center gap-1">
+                                      <CheckIcon className="mx-auto h-4 w-4" />
+                                      <span className="text-[10px] font-medium">Compatible</span>
+                                    </span>
+                                  ) : (
+                                    <span className="text-[10px]">Not compatible</span>
+                                  )}
+                                </td>
+                              );
+                            })}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </div>
       </div>
     </div>
   );

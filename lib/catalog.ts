@@ -40,6 +40,8 @@ export interface RawProduct {
   compatible_brands?: string[] | null;
   /** Free-form key/value spec sheet (voltage, dimensions, weight, fitment note) shown on the detail page. */
   specs?: Record<string, string> | null;
+  description?: string;
+  keywords?: string[];
 }
 
 export interface Product {
@@ -66,6 +68,8 @@ export interface Product {
   productType: 'vehicle' | 'accessory';
   compatibleBrands: string[] | null;
   specs: Record<string, string> | null;
+  description: string | null;
+  keywords: string[];
 }
 
 export interface Brand {
@@ -195,6 +199,8 @@ function toProduct(raw: RawProduct): Product {
     productType: raw.product_type ?? 'vehicle',
     compatibleBrands: raw.compatible_brands ?? null,
     specs: raw.specs ?? null,
+    description: raw.description ?? null,
+    keywords: raw.keywords ?? [],
   };
 }
 
