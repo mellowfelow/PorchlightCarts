@@ -62,7 +62,7 @@ export default function ProductGridPage({
   const [page, setPage] = useState(1);
 
   const categoryCounts = useMemo(() => {
-    const counts: Record<MacroCategory, number> = { new: 0, used: 0, accessories: 0 };
+    const counts: Record<MacroCategory, number> = { new: 0, used: 0, accessories: 0, caddies: 0 };
     for (const p of products) counts[macroCategory(p)] += 1;
     return counts;
   }, [products]);
