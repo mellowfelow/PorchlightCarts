@@ -1,5 +1,4 @@
-import { getBaseUrl } from '@/lib/site';
-import { SITE } from '@/config/site';
+import { getBaseUrl, SITE } from '@/lib/site';
 
 export function GET() {
   const base = getBaseUrl();
