@@ -36,7 +36,7 @@ const FORMAT_SCAFFOLDS: Array<{ id: string; label: string; template: string }> =
   {
     id: 'link',
     label: 'Credit Card Link',
-    template: 'Payment Link: https://\nExpires: 24 hours from issuance',
+    template: 'Payment Link: https://',
   },
   {
     id: 'bank',
