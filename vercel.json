@@ -82,7 +82,7 @@
         },
         {
           "key": "Cache-Control",
-          "value": "public, max-age=3600"
+          "value": "public, s-maxage=0, max-age=300"
         },
         {
           "key": "Access-Control-Allow-Origin",

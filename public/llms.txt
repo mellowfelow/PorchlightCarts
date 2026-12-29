@@ -32,7 +32,7 @@ Porchlight Carts is a United States-based golf cart and golf caddy dealer specia
 - Shipping: Auto-calculated at checkout from exact 5-digit US ZIP code, state corridor, vehicle wheelbase, and weight
 - Payment Methods: Credit/Debit Card (secure payment link emailed after order review), Bank Transfer (ACH/Wire), Cryptocurrency (10% discount). Apple Pay and Chime for orders under $1,000.
 - Direct Phone / WhatsApp: +1 626 686-4650
-- Email: sales&#64;porchlightcarts.com
+- Email: sales@porchlightcarts.com
 
 ## Optional
 

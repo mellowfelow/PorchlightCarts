@@ -35,9 +35,10 @@ export function GET() {
   const baseUrl = getBaseUrl();
   const disallowBlock = PRIVATE_PATHS.map((p) => `Disallow: ${p}`).join('\n');
 
-  const wildcardBlock = `User-Agent: *\nAllow: /\n${disallowBlock}`;
+  const contentSignal = 'Content-Signal: ai-train=no, search=yes, ai-input=no';
+  const wildcardBlock = `User-Agent: *\nAllow: /\n${disallowBlock}\n${contentSignal}`;
   const botBlocks = AI_BOTS.map(
-    (bot) => `User-Agent: ${bot}\nAllow: /\n${disallowBlock}`
+    (bot) => `User-Agent: ${bot}\nAllow: /\n${disallowBlock}\n${contentSignal}`
   ).join('\n\n');
 
   const body = [
@@ -47,8 +48,6 @@ export function GET() {
     '',
     `Sitemap: ${baseUrl}/sitemap.xml`,
     `Host: ${baseUrl}`,
-    '',
-    'Content-Signal: ai-train=disallow, search=allow, ai-input=disallow',
     '',
   ].join('\n');
 
