@@ -17,11 +17,21 @@ export const metadata: Metadata = {
     description: SITE.description,
     url: '/',
     type: 'website',
+    siteName: SITE.name,
+    images: [
+      {
+        url: '/images/hero-homepage.webp',
+        width: 1408,
+        height: 768,
+        alt: `${SITE.name} street-legal electric golf cart`,
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${SITE.name} — Golf Carts For Sale Nationwide (USA)`,
     description: SITE.description,
+    images: ['/images/hero-homepage.webp'],
   },
 };
 
