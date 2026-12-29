@@ -30,7 +30,7 @@ export const SITE = {
   // TODO(owner): placeholder contact info — replace with real phone/email once the owner provides them (Zoho not yet set up).
   contact: {
     email: 'sales@porchlightcarts.com',
-    orderEmail: 'orders@porchlightcarts.com',
+    orderEmail: 'sales@porchlightcarts.com',
     wholesaleEmail: 'sales@porchlightcarts.com',
     phoneDisplay: '+1 626 686-4650',
     phoneHref: 'tel:+16266864650',
