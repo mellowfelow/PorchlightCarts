@@ -5,25 +5,26 @@
 Porchlight Carts is a United States-based golf cart and golf caddy dealer specializing in street-legal electric LSVs, lifted lithium golf carts, EFI gas carts, upfit kits, and golf push carts & electric caddies from top brands. We ship nationwide across all 50 states, DC, and Puerto Rico with freight rates auto-calculated from your ZIP code.
 
 ## Primary Pages
-- [Home](https://porchlightcarts.com/): Main storefront and featured inventory
-- [Shop All Inventory](https://porchlightcarts.com/shop/): Full golf cart catalog with filters
-- [New Golf Carts](https://porchlightcarts.com/shop/new/): Brand-new electric and gas golf carts
-- [Electric Golf Carts](https://porchlightcarts.com/shop/electric/): Lithium and lead-acid electric models
-- [Street-Legal LSVs](https://porchlightcarts.com/shop/street-legal/): DOT-compliant low-speed vehicles
-- [Gas Golf Carts](https://porchlightcarts.com/shop/gas/): EFI gas-powered golf carts
-- [Used Golf Carts](https://porchlightcarts.com/shop/used/): Pre-owned certified inventory
-- [Golf Caddies & Push Carts](https://porchlightcarts.com/shop/golf-caddies/): Manual push carts, electric caddies, and remote-control trolleys
-- [Push Carts](https://porchlightcarts.com/shop/golf-caddies/push-carts/): 3-wheel and 4-wheel golf push carts
-- [Electric Caddies](https://porchlightcarts.com/shop/golf-caddies/electric/): Motorized electric golf caddies
-- [Remote Control Caddies](https://porchlightcarts.com/shop/golf-caddies/remote-control/): GPS and remote-controlled golf trolleys
-- [Parts & Accessories](https://porchlightcarts.com/parts-and-accessories/): Batteries, chargers, enclosures, and more
-- [Brands We Carry](https://porchlightcarts.com/brands/): All stocked golf cart brands
-- [Compare Tool](https://porchlightcarts.com/compare/): Side-by-side golf cart comparison and accessory compatibility checker
-- [Blog & Buyer Guides](https://porchlightcarts.com/blog/): Educational content and buying guides
-- [About Us](https://porchlightcarts.com/about/): Company information
-- [FAQ](https://porchlightcarts.com/faq/): Shipping, payment, and LSV compliance answers
-- [Search](https://porchlightcarts.com/search/): Search our full catalog
-- [Contact](https://porchlightcarts.com/contact/): Sales and freight desk
+
+- Home: https://porchlightcarts.com/
+- Shop All Inventory: https://porchlightcarts.com/shop/
+- New Golf Carts: https://porchlightcarts.com/shop/new/
+- Electric Golf Carts: https://porchlightcarts.com/shop/electric/
+- Street-Legal LSVs: https://porchlightcarts.com/shop/street-legal/
+- Gas Golf Carts: https://porchlightcarts.com/shop/gas/
+- Used Golf Carts: https://porchlightcarts.com/shop/used/
+- Golf Caddies & Push Carts: https://porchlightcarts.com/shop/golf-caddies/
+- Push Carts: https://porchlightcarts.com/shop/golf-caddies/push-carts/
+- Electric Caddies: https://porchlightcarts.com/shop/golf-caddies/electric/
+- Remote Control Caddies: https://porchlightcarts.com/shop/golf-caddies/remote-control/
+- Parts & Accessories: https://porchlightcarts.com/parts-and-accessories/
+- Brands We Carry: https://porchlightcarts.com/brands/
+- Compare Tool: https://porchlightcarts.com/compare/
+- Blog & Buyer Guides: https://porchlightcarts.com/blog/
+- About Us: https://porchlightcarts.com/about/
+- FAQ: https://porchlightcarts.com/faq/
+- Search: https://porchlightcarts.com/search/
+- Contact: https://porchlightcarts.com/contact/
 
 ## Ordering & Logistics
 - Country: United States (USD)
@@ -34,7 +35,8 @@ Porchlight Carts is a United States-based golf cart and golf caddy dealer specia
 - Email: sales&#64;porchlightcarts.com
 
 ## Optional
-- [API Catalog](https://porchlightcarts.com/.well-known/api-catalog): RFC 9727 API discovery
-- [Agent Skills](https://porchlightcarts.com/.well-known/agent-skills/index.json): Cloudflare Agent Skills Discovery
-- [MCP Server Card](https://porchlightcarts.com/.well-known/mcp/server-card.json): MCP server metadata
-- [Auth](https://porchlightcarts.com/auth.md): Authentication documentation (all public, no auth required)
+
+- API Catalog: https://porchlightcarts.com/.well-known/api-catalog
+- Agent Skills: https://porchlightcarts.com/.well-known/agent-skills/index.json
+- MCP Server Card: https://porchlightcarts.com/.well-known/mcp/server-card.json
+- Auth: https://porchlightcarts.com/auth.md
