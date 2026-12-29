@@ -4685,13 +4685,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 599,
       "research_price_usd": 289,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 599
     },
     "categories": [
       "/shop/",
@@ -4734,13 +4735,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 599,
+      "your_price_usd": 649,
       "research_price_usd": 319,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 649
     },
     "categories": [
       "/shop/",
@@ -4780,13 +4782,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 579,
       "research_price_usd": 219,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 579
     },
     "categories": [
       "/shop/",
@@ -4832,7 +4835,8 @@
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 556
     },
     "categories": [
       "/shop/",
@@ -4870,13 +4874,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 589,
       "research_price_usd": 269,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 589
     },
     "categories": [
       "/shop/",
@@ -4917,13 +4922,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 569,
       "research_price_usd": 249,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 569
     },
     "categories": [
       "/shop/",
@@ -4963,13 +4969,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 619,
       "research_price_usd": 229,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 619
     },
     "categories": [
       "/shop/",
@@ -5013,7 +5020,8 @@
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 556
     },
     "categories": [
       "/shop/",
@@ -5371,13 +5379,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 639,
       "research_price_usd": 249,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 639
     },
     "categories": [
       "/shop/",
@@ -5415,13 +5424,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 629,
       "research_price_usd": 299,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 629
     },
     "categories": [
       "/shop/",
@@ -5462,13 +5472,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 579,
       "research_price_usd": 269,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 579
     },
     "categories": [
       "/shop/",
@@ -5505,13 +5516,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 609,
       "research_price_usd": 319,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 609
     },
     "categories": [
       "/shop/",
@@ -5740,7 +5752,8 @@
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 556
     },
     "categories": [
       "/shop/",
@@ -5780,13 +5793,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 569,
       "research_price_usd": 169,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 569
     },
     "categories": [
       "/shop/",
@@ -5824,13 +5838,14 @@
     "street_legal_lsv": null,
     "product_type": "caddy",
     "price": {
-      "your_price_usd": 556,
+      "your_price_usd": 559,
       "research_price_usd": 189,
       "research_range_usd": null,
       "currency": "USD",
       "status": "researched-maker-price",
       "research_price_type": "MSRP",
-      "source_url": null
+      "source_url": null,
+      "price_usd": 559
     },
     "categories": [
       "/shop/",
