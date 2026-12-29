@@ -193,6 +193,7 @@ export function customerPaymentDetailsEmail(params: {
   customNote?: string;
 }): { subject: string; html: string; text: string } {
   const { order, parsedFields, customNote } = params;
+  const { primary } = SITE.reply.brand;
   const baseUrl = getBaseUrl();
   const method = paymentMethodParts(order.paymentMethod);
   const due = dueTodayAmount(order.total, order.paymentMethod);
@@ -217,8 +218,20 @@ export function customerPaymentDetailsEmail(params: {
       </table>
     `)}
     ${buttonHtml('Open Tap-to-Copy Payment Page', paymentPageUrl)}
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:18px 0;">
+      <tr><td style="padding:0;font-size:12px;font-weight:600;color:#525c55;text-transform:uppercase;letter-spacing:0.5px;padding-bottom:8px;">Your Order Summary</td></tr>
+      ${order.items.map((i) => `<tr><td style="padding:4px 0;font-size:13px;color:#3f4742;border-bottom:1px solid #eceae3;">${escapeHtml(i.name)} × ${i.quantity}</td><td align="right" style="padding:4px 0;font-size:13px;font-weight:600;color:#161b18;border-bottom:1px solid #eceae3;">${escapeHtml(money(i.lineTotal))}</td></tr>`).join('')}
+      ${order.discount > 0 ? `<tr><td style="padding:4px 0;font-size:13px;color:${primary};">Crypto Discount (10%)</td><td align="right" style="padding:4px 0;font-size:13px;color:${primary};">-${escapeHtml(money(order.discount))}</td></tr>` : ''}
+      <tr><td style="padding:4px 0;font-size:13px;color:#525c55;">Shipping (${escapeHtml(order.shippingCarrier)})</td><td align="right" style="padding:4px 0;font-size:13px;color:#161b18;">${escapeHtml(money(order.shipping))}</td></tr>
+      <tr><td style="padding:8px 0 4px;border-top:2px solid #161b18;font-size:14px;font-weight:700;color:#161b18;">Total</td><td align="right" style="padding:8px 0 4px;border-top:2px solid #161b18;font-size:14px;font-weight:700;color:#161b18;">${escapeHtml(money(order.total))}</td></tr>
+    </table>
+    <p style="margin:0 0 8px;font-size:12px;color:#525c55;">Delivery: ${escapeHtml(`${order.customer.address}, ${order.customer.city}, ${order.customer.state} ${order.customer.zip}`)}</p>
     <p style="margin:0 0 16px;">${escapeHtml(method.closing)}</p>
-    <p style="margin:0 0 16px;"><a href="${escapeHtml(confirmPageUrl)}" style="color:${SITE.reply.brand.primary};font-weight:600;">Upload Payment Confirmation Screenshot →</a></p>
+    <div style="background-color:#f2f6f3;border:1px solid #c6ddd0;border-radius:8px;padding:14px 16px;margin:18px 0;">
+      <div style="font-size:13px;font-weight:600;color:#161b18;">📸 After Payment</div>
+      <p style="margin:6px 0 0;font-size:13px;color:#3f4742;line-height:1.5;">Please take a screenshot of your payment confirmation and upload it using the link below so we can verify and process your order promptly.</p>
+    </div>
+    ${buttonHtml('Upload Payment Confirmation Screenshot', confirmPageUrl)}
     <div style="margin-top:20px;padding-top:16px;border-top:1px solid #eceae3;">
       <div style="font-size:13px;font-weight:600;color:#161b18;margin-bottom:8px;">Payment &amp; Dispatch Terms</div>
       ${paymentTermsHtml(order.id, order.paymentMethod)}

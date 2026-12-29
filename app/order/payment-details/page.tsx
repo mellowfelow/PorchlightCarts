@@ -3,7 +3,7 @@
 import React, { Suspense, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { AlertCircle, ArrowRight, CheckCircle2, Clock, Search } from 'lucide-react';
+import { AlertCircle, ArrowRight, Camera, CheckCircle2, Clock, Search } from 'lucide-react';
 import CopyField from '@/components/CopyField';
 import { money } from '@/lib/order';
 
@@ -219,11 +219,24 @@ function PaymentDetailsInner() {
 
             <div className="pt-4">
               <p className="text-sm text-[#3F4742]">{order.paymentClosing}</p>
+
+              {/* Screenshot instruction */}
+              <div className="mt-5 flex items-start gap-3 rounded-lg border border-[#C6DDD0] bg-[#F2F6F3] p-4">
+                <Camera className="mt-0.5 h-5 w-5 shrink-0 text-[#1B4332]" />
+                <div className="text-xs">
+                  <div className="font-semibold text-[#161B18]">After You Send Payment</div>
+                  <p className="mt-1 leading-relaxed text-[#3F4742]">
+                    Please take a screenshot of your payment confirmation (transfer receipt, transaction hash, or payment app confirmation screen) and upload it below. This helps us verify and process your order faster.
+                  </p>
+                </div>
+              </div>
+
               <Link
                 href={`/order/confirm-payment/?order=${encodeURIComponent(order.id)}`}
                 className="mt-4 inline-flex items-center gap-2 rounded-md bg-[#1B4332] px-6 py-3 text-sm font-medium text-white hover:bg-[#143326]"
               >
-                <span>I&apos;ve Sent Payment — Upload Confirmation</span>
+                <Camera className="h-4 w-4" />
+                <span>I&apos;ve Sent Payment — Upload Screenshot</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
