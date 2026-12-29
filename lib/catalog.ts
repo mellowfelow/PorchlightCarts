@@ -42,6 +42,7 @@ export interface RawProduct {
   specs?: Record<string, string> | null;
   description?: string;
   keywords?: string[];
+  caddy_type?: 'push' | 'electric' | 'remote' | 'converter' | 'autonomous' | null;
 }
 
 export interface Product {
@@ -70,6 +71,7 @@ export interface Product {
   specs: Record<string, string> | null;
   description: string | null;
   keywords: string[];
+  caddyType: 'push' | 'electric' | 'remote' | 'converter' | 'autonomous' | null;
 }
 
 export interface Brand {
@@ -201,6 +203,7 @@ function toProduct(raw: RawProduct): Product {
     specs: raw.specs ?? null,
     description: raw.description ?? null,
     keywords: raw.keywords ?? [],
+    caddyType: raw.caddy_type ?? null,
   };
 }
 
@@ -272,7 +275,9 @@ export function searchProducts(query: string): Product[] {
       p.name.toLowerCase().includes(q) ||
       p.brand.toLowerCase().includes(q) ||
       (p.power ?? '').toLowerCase().includes(q) ||
-      (p.use ?? '').toLowerCase().includes(q)
+      (p.use ?? '').toLowerCase().includes(q) ||
+      (p.caddyType ?? '').toLowerCase().includes(q) ||
+      p.keywords.some((k) => k.toLowerCase().includes(q))
   );
 }
 

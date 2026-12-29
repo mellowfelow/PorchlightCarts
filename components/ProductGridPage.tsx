@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { SlidersHorizontal, X, Zap, Fuel, Users, Shield, ChevronDown, ArrowRight } from 'lucide-react';
+import { SlidersHorizontal, X, Zap, Fuel, Users, Shield, ChevronDown, ArrowRight, Hand, Wifi, Cog, Bot } from 'lucide-react';
 import type { Product, PageMeta } from '@/lib/catalog';
 import ProductCard from './ProductCard';
 
@@ -59,6 +59,7 @@ export default function ProductGridPage({
   const [power, setPower] = useState<PowerGroup | null>(null);
   const [use, setUse] = useState<string | null>(null);
   const [lsvOnly, setLsvOnly] = useState(false);
+  const [caddyType, setCaddyType] = useState<string | null>(null);
   const [page, setPage] = useState(1);
 
   const categoryCounts = useMemo(() => {
@@ -102,6 +103,11 @@ export default function ProductGridPage({
     () => categoryFiltered.filter((p) => p.streetLegalLsv === true).length,
     [categoryFiltered]
   );
+  const caddyTypeOptions = useMemo(
+    () => Array.from(new Set(categoryFiltered.map((p) => p.caddyType).filter((t): t is NonNullable<typeof t> => t != null))),
+    [categoryFiltered]
+  );
+  const isCaddyPage = caddyTypeOptions.length > 0 && categoryFiltered.every((p) => p.productType === 'caddy');
 
   const filtered = useMemo(() => {
     return categoryFiltered.filter((p) => {
@@ -110,15 +116,16 @@ export default function ProductGridPage({
       if (power && powerGroup(p.power) !== power) return false;
       if (use && p.use !== use) return false;
       if (lsvOnly && p.streetLegalLsv !== true) return false;
+      if (caddyType && p.caddyType !== caddyType) return false;
       return true;
     });
-  }, [categoryFiltered, brand, seats, power, use, lsvOnly]);
+  }, [categoryFiltered, brand, seats, power, use, lsvOnly, caddyType]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
   const pageItems = filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE);
   const hasFilters =
-    Boolean(category) || Boolean(brand) || seats !== null || Boolean(power) || Boolean(use) || lsvOnly;
+    Boolean(category) || Boolean(brand) || seats !== null || Boolean(power) || Boolean(use) || lsvOnly || Boolean(caddyType);
 
   function clearFilters() {
     setCategory(null);
@@ -127,6 +134,7 @@ export default function ProductGridPage({
     setPower(null);
     setUse(null);
     setLsvOnly(false);
+    setCaddyType(null);
     setPage(1);
   }
 
@@ -136,6 +144,7 @@ export default function ProductGridPage({
     setPower(null);
     setUse(null);
     setLsvOnly(false);
+    setCaddyType(null);
     setPage(1);
   }
 
@@ -155,12 +164,30 @@ export default function ProductGridPage({
     { key: 'accessories', label: 'Parts & Accessories', desc: 'Batteries, chargers, lift kits, enclosures and everything in between.', gradient: 'from-slate-600 to-slate-800', accentBorder: 'border-slate-400', tagColor: 'bg-slate-400/20 text-slate-100' },
   ];
 
-  const QUICK_FILTERS: { label: string; icon: React.ReactNode; apply: () => void; active: boolean }[] = [
+  const CADDY_TYPE_LABELS: Record<string, { label: string; icon: React.ReactNode }> = {
+    push: { label: 'Push Carts', icon: <Hand className="h-4 w-4" /> },
+    electric: { label: 'Electric', icon: <Zap className="h-4 w-4" /> },
+    remote: { label: 'Remote Control', icon: <Wifi className="h-4 w-4" /> },
+    converter: { label: 'Converters', icon: <Cog className="h-4 w-4" /> },
+    autonomous: { label: 'Autonomous', icon: <Bot className="h-4 w-4" /> },
+  };
+
+  const CADDY_FILTERS: { label: string; icon: React.ReactNode; apply: () => void; active: boolean }[] =
+    caddyTypeOptions.map((ct) => ({
+      label: CADDY_TYPE_LABELS[ct]?.label ?? ct,
+      icon: CADDY_TYPE_LABELS[ct]?.icon ?? <Zap className="h-4 w-4" />,
+      apply: () => { setCaddyType(caddyType === ct ? null : ct); setPage(1); },
+      active: caddyType === ct,
+    }));
+
+  const VEHICLE_FILTERS: { label: string; icon: React.ReactNode; apply: () => void; active: boolean }[] = [
     { label: 'Electric', icon: <Zap className="h-4 w-4" />, apply: () => { setPower(power === 'electric' ? null : 'electric'); setPage(1); }, active: power === 'electric' },
     { label: 'Gas', icon: <Fuel className="h-4 w-4" />, apply: () => { setPower(power === 'gas' ? null : 'gas'); setPage(1); }, active: power === 'gas' },
     { label: 'Street-Legal', icon: <Shield className="h-4 w-4" />, apply: () => { setLsvOnly(!lsvOnly); setPage(1); }, active: lsvOnly },
     { label: 'Commercial', icon: <Users className="h-4 w-4" />, apply: () => { setUse(use === 'commercial-shuttle' ? null : 'commercial-shuttle'); setPage(1); }, active: use === 'commercial-shuttle' },
   ];
+
+  const QUICK_FILTERS = isCaddyPage ? CADDY_FILTERS : VEHICLE_FILTERS;
 
   const [filtersExpanded, setFiltersExpanded] = useState(false);
 
@@ -210,6 +237,7 @@ export default function ProductGridPage({
         <div className="mt-6">
           <div className="flex flex-wrap items-center gap-2">
             {QUICK_FILTERS.filter(({ label }) => {
+              if (isCaddyPage) return true;
               if (label === 'Electric' || label === 'Gas') return powerOptions.length > 0;
               if (label === 'Street-Legal') return lsvCount > 0;
               if (label === 'Commercial') return useOptions.includes('commercial-shuttle');

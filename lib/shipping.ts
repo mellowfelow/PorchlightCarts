@@ -217,9 +217,22 @@ export function lookupUsZipLocation(rawZip: string): UsZipLocation | null {
   };
 }
 
-function estimateProductWeight(product: { seats: number | null; power: string | null; productType: 'vehicle' | 'accessory' | 'caddy' }): number {
+function estimateProductWeight(product: { seats: number | null; power: string | null; productType: 'vehicle' | 'accessory' | 'caddy'; specs: Record<string, string> | null; caddyType: string | null }): number {
+  if (product.specs?.Weight) {
+    const parsed = parseInt(product.specs.Weight, 10);
+    if (!isNaN(parsed) && parsed > 0) return parsed;
+  }
   if (product.productType === 'accessory') return 15;
-  if (product.productType === 'caddy') return 25;
+  if (product.productType === 'caddy') {
+    switch (product.caddyType) {
+      case 'push': return 18;
+      case 'electric': return 28;
+      case 'remote': return 35;
+      case 'converter': return 15;
+      case 'autonomous': return 55;
+      default: return 25;
+    }
+  }
   const seatCount = product.seats ?? 4;
   const baseWeight = product.power === 'Gas' ? 950 : 850;
   if (seatCount <= 2) return baseWeight - 150;

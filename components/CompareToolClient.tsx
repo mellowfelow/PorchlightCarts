@@ -9,8 +9,10 @@ import ProductVisual from './ProductVisual';
 
 const ALL_PRODUCTS = getAllProducts();
 const VEHICLE_PRODUCTS = ALL_PRODUCTS.filter((p) => p.productType === 'vehicle');
+const CADDY_PRODUCTS = ALL_PRODUCTS.filter((p) => p.productType === 'caddy');
+const COMPARABLE_PRODUCTS = [...VEHICLE_PRODUCTS, ...CADDY_PRODUCTS];
 const ACCESSORY_PRODUCTS = ALL_PRODUCTS.filter((p) => p.productType === 'accessory');
-const DEFAULT_COMPARE_IDS = [VEHICLE_PRODUCTS[0]?.id, VEHICLE_PRODUCTS[1]?.id].filter(Boolean) as string[];
+const DEFAULT_COMPARE_IDS = [COMPARABLE_PRODUCTS[0]?.id, COMPARABLE_PRODUCTS[1]?.id].filter(Boolean) as string[];
 
 const ACCESSORY_CATEGORIES: { slug: string; label: string }[] = [
   { slug: '/parts-and-accessories/batteries/lithium/', label: 'Lithium Batteries' },
@@ -40,12 +42,12 @@ export default function CompareToolClient() {
 
   const selectedProducts = useMemo(() => {
     return activeIds
-      .map((id) => VEHICLE_PRODUCTS.find((p) => p.id === id))
+      .map((id) => COMPARABLE_PRODUCTS.find((p) => p.id === id))
       .filter((p): p is Product => Boolean(p));
   }, [activeIds]);
 
   const availableToAdd = useMemo(
-    () => VEHICLE_PRODUCTS.filter((p) => !activeIds.includes(p.id)),
+    () => COMPARABLE_PRODUCTS.filter((p) => !activeIds.includes(p.id)),
     [activeIds]
   );
 
@@ -138,7 +140,7 @@ export default function CompareToolClient() {
                       onChange={(e) => handleSwapSlot(idx, e.target.value)}
                       className="min-w-0 flex-1 rounded-md border border-[#D5D2C8] bg-[#FAFAF7] px-2.5 py-1.5 text-xs font-medium text-[#161B18] focus:border-[#1B4332] focus:outline-none"
                     >
-                      {VEHICLE_PRODUCTS.map((opt) => (
+                      {COMPARABLE_PRODUCTS.map((opt) => (
                         <option key={opt.id} value={opt.id} disabled={opt.id !== p.id && activeIds.includes(opt.id)}>
                           {opt.name}
                         </option>

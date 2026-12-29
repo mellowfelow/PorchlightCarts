@@ -4468,7 +4468,7 @@
       "Motor": "Downhill Speed Control",
       "Battery": "36-hole Lithium",
       "Wheels": "All-terrain oversized",
-      "Weight": "26 lbs",
+      "Weight": "35 lbs",
       "Folded": "Compact fold"
     },
     "description": "The MGI Zip Navigator AT is a premium all-terrain electric golf caddy with remote control, downhill speed control, and a 36-hole lithium battery. Its oversized wheels handle any course condition with ease. Starting at $1,699.\n\nThis remote-control caddy features a gyroscope-guided straight-line tracking system, adjustable speed control, and a compact fold design that fits any car trunk. The all-terrain wheels grip slopes, wet grass, and sand effortlessly.\n\nOrder the MGI Zip Navigator AT online at Porchlight Carts with nationwide delivery across all 50 US states. We accept credit card, bank transfer, cryptocurrency (with an automatic 10% discount), Apple Pay, and Chime. Flexible Pay-in-4 financing is available \u00e2\u20ac\u201d 25% due today with the remaining balance spread over three payments every four weeks. Every order is backed by our consultation team at +1 (626) 686-4650.",
@@ -4483,7 +4483,8 @@
       "motorized golf caddy"
     ],
     "price_usd": 1899,
-    "crypto_price_usd": 1709
+    "crypto_price_usd": 1709,
+    "caddy_type": "remote"
   },
   {
     "id": "mgi-zip-x5",
@@ -4519,7 +4520,7 @@
       "Battery": "36-hole Lithium",
       "Motor": "Whisper-quiet",
       "Wheels": "Wide-track rear wheels",
-      "Weight": "24 lbs",
+      "Weight": "28 lbs",
       "Folded": "One-click fold"
     },
     "description": "The MGI Zip X5 is a feature-packed electric golf caddy with a 36-hole lithium battery, electronic brake system, and one-click folding mechanism. Starting at $1,199.\n\nDesigned for the walking golfer, the Zip X5 combines whisper-quiet motor operation with wide-track rear wheels for stability on any terrain. The electronic parking brake holds on the steepest slopes.\n\nOrder the MGI Zip X5 online at Porchlight Carts with nationwide delivery across all 50 US states. We accept credit card, bank transfer, cryptocurrency (with an automatic 10% discount), Apple Pay, and Chime. Flexible Pay-in-4 financing is available \u00e2\u20ac\u201d 25% due today with the remaining balance spread over three payments every four weeks.",
@@ -4531,7 +4532,8 @@
       "golf push cart electric"
     ],
     "price_usd": 1299,
-    "crypto_price_usd": 1169
+    "crypto_price_usd": 1169,
+    "caddy_type": "electric"
   },
   {
     "id": "mgi-zip-x3",
@@ -4565,7 +4567,7 @@
     "specs": {
       "Type": "Electric Caddy",
       "Battery": "18-hole Lithium",
-      "Weight": "19 lbs",
+      "Weight": "26 lbs",
       "Folded": "Compact fold",
       "Wheels": "Rear-wheel drive"
     },
@@ -4577,7 +4579,8 @@
       "mgi golf caddy"
     ],
     "price_usd": 999,
-    "crypto_price_usd": 899
+    "crypto_price_usd": 899,
+    "caddy_type": "electric"
   },
   {
     "id": "mgi-ai-navigator-gps-plus",
@@ -4614,7 +4617,7 @@
       "GPS": "Built-in GPS with course mapping",
       "Battery": "36-hole Lithium",
       "Motor": "Dual motor",
-      "Weight": "28 lbs"
+      "Weight": "38 lbs"
     },
     "description": "The MGI AI Navigator GPS+ is a premium GPS-enabled electric golf caddy with AI-powered course mapping, remote control, and dual motors. Starting at $2,499.\n\nFeaturing built-in GPS with over 40,000 preloaded courses, automatic distance tracking, and AI-assisted navigation that learns the course layout. The dual-motor system provides superior hill-climbing capability.\n\nOrder the MGI AI Navigator GPS+ online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -4625,7 +4628,8 @@
       "best electric golf caddy"
     ],
     "price_usd": 2499,
-    "crypto_price_usd": 2249
+    "crypto_price_usd": 2249,
+    "caddy_type": "remote"
   },
   {
     "id": "mgi-zip-x1",
@@ -4659,7 +4663,7 @@
     "specs": {
       "Type": "Compact Electric Caddy",
       "Battery": "18-hole Lithium",
-      "Weight": "17 lbs",
+      "Weight": "22 lbs",
       "Folded": "Ultra-compact"
     },
     "description": "The MGI Zip X1 is the most compact electric golf caddy in the MGI lineup, weighing just 17 lbs with an ultra-compact fold. Starting at $699.\n\nIdeal for golfers who want motorized assistance without the bulk, the Zip X1 fits in the smallest car trunks and storage spaces while still delivering reliable 18-hole battery life.\n\nOrder the MGI Zip X1 online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -4670,7 +4674,8 @@
       "mgi golf caddy"
     ],
     "price_usd": 749,
-    "crypto_price_usd": 674
+    "crypto_price_usd": 674,
+    "caddy_type": "electric"
   },
   {
     "id": "clicgear-model-4-0",
@@ -4705,7 +4710,7 @@
     "specs": {
       "Type": "3-Wheel Push Cart",
       "Frame": "Aluminum",
-      "Weight": "18.5 lbs",
+      "Weight": "18 lbs",
       "Folded": "Patented one-step fold",
       "Brake": "Hand brake with auto-lock",
       "Wheels": "Airless maintenance-free"
@@ -4720,7 +4725,8 @@
       "golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "clicgear-model-4-0-plus",
@@ -4767,7 +4773,8 @@
       "best golf push cart"
     ],
     "price_usd": 599,
-    "crypto_price_usd": 539
+    "crypto_price_usd": 539,
+    "caddy_type": "push"
   },
   {
     "id": "clicgear-rovic-rv1s",
@@ -4802,7 +4809,7 @@
     "specs": {
       "Type": "3-Wheel Push Cart",
       "Front Wheel": "360\u00c2\u00b0 swivel with lock",
-      "Weight": "16 lbs",
+      "Weight": "17 lbs",
       "Folded": "Two-step compact fold"
     },
     "description": "The Rovic RV1S 2.0 by Clicgear features a 360\u00c2\u00b0 swivel front wheel for effortless maneuverability. Starting at $219.\n\nA budget-friendly alternative to the Model 4.0 with swivel-wheel agility, lightweight 16 lb frame, and the same Clicgear build quality. Lock the front wheel for straight-line tracking on hilly terrain.\n\nOrder the Rovic RV1S 2.0 online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -4814,7 +4821,8 @@
       "affordable golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "clicgear-rovic-rv1c",
@@ -4848,7 +4856,7 @@
     ],
     "specs": {
       "Type": "Compact Push Cart",
-      "Weight": "14.5 lbs",
+      "Weight": "15 lbs",
       "Folded": "Ultra-compact fold"
     },
     "description": "The Rovic RV1C by Clicgear is an ultra-compact push cart designed for easy transport and storage. Starting at $199.\n\nAt just 14.5 lbs with the smallest folded footprint in the Clicgear family, the RV1C is perfect for golfers with limited storage space or who travel frequently with their cart.\n\nOrder the Rovic RV1C online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -4859,7 +4867,8 @@
       "clicgear push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "bag-boy-nitron",
@@ -4895,7 +4904,7 @@
       "Type": "3-Wheel Push Cart",
       "Open": "Nitron auto-open technology",
       "Brake": "Top-locate hand brake",
-      "Weight": "17.5 lbs",
+      "Weight": "16 lbs",
       "Wheels": "Maintenance-free EVA"
     },
     "description": "The Bag Boy Nitron features patented auto-open technology \u00e2\u20ac\u201d press a button and the cart springs open, ready to roll in seconds. Starting at $269.\n\nNo more fighting with folding mechanisms. The Nitron's nitrogen-piston system opens the cart instantly, while EVA maintenance-free wheels and a top-located hand brake deliver reliable performance round after round.\n\nOrder the Bag Boy Nitron online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -4907,7 +4916,8 @@
       "best golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "bag-boy-quad-xl",
@@ -4943,7 +4953,7 @@
       "Type": "4-Wheel Push Cart",
       "Stability": "Wide-stance 4-wheel design",
       "Brake": "Foot brake",
-      "Weight": "19 lbs"
+      "Weight": "20 lbs"
     },
     "description": "The Bag Boy Quad XL is a 4-wheel push cart built for maximum stability on hilly courses. Starting at $249.\n\nThe wide-stance 4-wheel design prevents tipping, even on steep side-slopes. Features a foot brake, oversized storage basket, and accommodates all standard golf bags.\n\nOrder the Bag Boy Quad XL online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -4954,7 +4964,8 @@
       "stable golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "bag-boy-express-dlx-pro",
@@ -4988,7 +4999,7 @@
     ],
     "specs": {
       "Type": "3-Wheel Push Cart",
-      "Weight": "17 lbs",
+      "Weight": "18 lbs",
       "Features": "Accessory console, beverage holder, umbrella mount"
     },
     "description": "The Bag Boy Express DLX Pro is a feature-rich 3-wheel push cart with an accessory console, beverage holder, and umbrella mount included. Starting at $229.\n\nOrder the Bag Boy Express DLX Pro online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -4999,7 +5010,8 @@
       "3 wheel golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "bag-boy-spartan",
@@ -5033,7 +5045,7 @@
     ],
     "specs": {
       "Type": "3-Wheel Push Cart",
-      "Weight": "16.5 lbs",
+      "Weight": "15 lbs",
       "Features": "No-frills, lightweight design"
     },
     "description": "The Bag Boy Spartan is a no-frills, lightweight 3-wheel push cart built for reliability at an entry-level price. Starting at $179.\n\nOrder the Bag Boy Spartan online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -5044,7 +5056,8 @@
       "bag boy golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "alphard-cybercart",
@@ -5079,7 +5092,7 @@
       "Type": "Electric Push Cart",
       "Battery": "36-hole Lithium",
       "Motor": "Dual rear motors",
-      "Weight": "22 lbs",
+      "Weight": "32 lbs",
       "Features": "Phone holder, USB charging, scorecard holder"
     },
     "description": "The Alphard CyberCart is a sleek electric push cart with dual rear motors, 36-hole lithium battery, and a futuristic design. Starting at $1,599.\n\nDesigned for the tech-savvy golfer, the CyberCart features USB charging, integrated phone holder, and whisper-quiet motor operation. The dual-motor system handles hills with ease.\n\nOrder the Alphard CyberCart online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -5091,7 +5104,8 @@
       "electric golf caddy"
     ],
     "price_usd": 1799,
-    "crypto_price_usd": 1619
+    "crypto_price_usd": 1619,
+    "caddy_type": "electric"
   },
   {
     "id": "alphard-club-booster-v2-pro",
@@ -5126,7 +5140,7 @@
       "Type": "Electric Wheel Converter",
       "Fits": "Clicgear, Bag Boy, Sun Mountain, and more",
       "Battery": "18-hole Lithium",
-      "Weight": "8 lbs per wheel"
+      "Weight": "16 lbs"
     },
     "description": "The Alphard Club Booster V2 Pro converts any compatible manual push cart into an electric caddy by replacing the rear wheels. Starting at $599.\n\nFits Clicgear, Bag Boy, Sun Mountain, and many other popular push carts. Simply swap the rear wheels and enjoy motorized assistance for your entire round. The 18-hole lithium battery charges in under 4 hours.\n\nOrder the Club Booster V2 Pro online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -5137,7 +5151,8 @@
       "electric golf push cart"
     ],
     "price_usd": 899,
-    "crypto_price_usd": 809
+    "crypto_price_usd": 809,
+    "caddy_type": "converter"
   },
   {
     "id": "alphard-club-booster-ewheels",
@@ -5171,7 +5186,7 @@
     "specs": {
       "Type": "Electric Wheel Converter",
       "Battery": "18-hole Lithium",
-      "Weight": "7 lbs per wheel"
+      "Weight": "14 lbs"
     },
     "description": "The Alphard Club Booster eWheels is a budget-friendly electric wheel converter that turns your manual push cart into a motorized caddy. Starting at $449.\n\nOrder the Club Booster eWheels online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -5181,7 +5196,8 @@
       "golf push cart electric"
     ],
     "price_usd": 799,
-    "crypto_price_usd": 719
+    "crypto_price_usd": 719,
+    "caddy_type": "converter"
   },
   {
     "id": "alphard-cybercart-push-plus",
@@ -5216,7 +5232,7 @@
       "Type": "Electric Push Cart",
       "Battery": "36-hole Lithium",
       "Motor": "Single rear motor",
-      "Weight": "20 lbs"
+      "Weight": "30 lbs"
     },
     "description": "The Alphard CyberCart Push+ is a streamlined electric push cart that combines the CyberCart design with walk-behind push-cart ergonomics. Starting at $1,299.\n\nOrder the CyberCart Push+ online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -5226,7 +5242,8 @@
       "alphard golf caddy"
     ],
     "price_usd": 1299,
-    "crypto_price_usd": 1169
+    "crypto_price_usd": 1169,
+    "caddy_type": "electric"
   },
   {
     "id": "motocaddy-m7-remote",
@@ -5263,7 +5280,7 @@
       "Battery": "36-hole Ultra Lithium",
       "Remote": "Ergonomic handset with speed dial",
       "Motor": "High-torque 230W",
-      "Weight": "29 lbs"
+      "Weight": "32 lbs"
     },
     "description": "The Motocaddy M7 Remote is a premium remote-controlled electric golf trolley with a 230W high-torque motor and 36-hole ultra lithium battery. Starting at $1,799.\n\nControlled via an ergonomic handset with speed dial and direction control, the M7 navigates the course hands-free. Features EASILOCK bag-to-trolley connection, adjustable distance control, and compact folding.\n\nOrder the Motocaddy M7 Remote online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -5274,7 +5291,8 @@
       "motocaddy electric golf caddy"
     ],
     "price_usd": 1999,
-    "crypto_price_usd": 1799
+    "crypto_price_usd": 1799,
+    "caddy_type": "remote"
   },
   {
     "id": "motocaddy-m5-gps",
@@ -5309,7 +5327,8 @@
       "Type": "GPS Electric Trolley",
       "GPS": "Integrated touchscreen with 40,000+ courses",
       "Battery": "36-hole Lithium",
-      "Motor": "200W"
+      "Motor": "200W",
+      "Weight": "30 lbs"
     },
     "description": "The Motocaddy M5 GPS features an integrated touchscreen GPS with over 40,000 preloaded courses, automatic hole advance, and shot distance tracking. Starting at $1,399.\n\nOrder the Motocaddy M5 GPS online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -5319,7 +5338,8 @@
       "motocaddy electric golf caddy"
     ],
     "price_usd": 1499,
-    "crypto_price_usd": 1349
+    "crypto_price_usd": 1349,
+    "caddy_type": "electric"
   },
   {
     "id": "motocaddy-s1",
@@ -5354,7 +5374,7 @@
       "Type": "Electric Trolley",
       "Battery": "18-hole Lithium",
       "Motor": "200W",
-      "Weight": "24 lbs"
+      "Weight": "25 lbs"
     },
     "description": "The Motocaddy S1 is an entry-level electric golf trolley with a 200W motor, 18-hole lithium battery, and Motocaddy's proven reliability. Starting at $799.\n\nOrder the Motocaddy S1 online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -5364,7 +5384,8 @@
       "affordable electric golf caddy"
     ],
     "price_usd": 899,
-    "crypto_price_usd": 809
+    "crypto_price_usd": 809,
+    "caddy_type": "electric"
   },
   {
     "id": "motocaddy-cube",
@@ -5398,7 +5419,7 @@
     ],
     "specs": {
       "Type": "Compact Push Cart",
-      "Weight": "14 lbs",
+      "Weight": "15 lbs",
       "Folded": "Cube-shaped ultra-compact fold"
     },
     "description": "The Motocaddy Cube is an ultra-compact push cart that folds into a cube shape for minimal storage space. Starting at $249.\n\nOrder the Motocaddy Cube online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -5409,7 +5430,8 @@
       "golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "sun-mountain-speed-cart-gx",
@@ -5444,7 +5466,7 @@
     "specs": {
       "Type": "3-Wheel Push Cart",
       "Frame": "Aluminum",
-      "Weight": "17 lbs",
+      "Weight": "18 lbs",
       "Brake": "Upper bag bracket brake",
       "Features": "Third-hand upper bag bracket"
     },
@@ -5457,7 +5479,8 @@
       "3 wheel golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "sun-mountain-speed-cart-v1-sport",
@@ -5491,7 +5514,7 @@
     ],
     "specs": {
       "Type": "3-Wheel Push Cart",
-      "Weight": "16 lbs",
+      "Weight": "17 lbs",
       "Features": "Lightweight sport design"
     },
     "description": "The Sun Mountain Speed Cart V1 Sport is a lightweight, streamlined push cart for golfers who prioritize portability. Starting at $269.\n\nOrder the Speed Cart V1 Sport online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -5501,7 +5524,8 @@
       "lightweight golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "sun-mountain-pathfinder-4",
@@ -5535,7 +5559,7 @@
     ],
     "specs": {
       "Type": "4-Wheel Push Cart",
-      "Weight": "18 lbs",
+      "Weight": "22 lbs",
       "Stability": "Wide-stance 4-wheel base"
     },
     "description": "The Sun Mountain Pathfinder 4 is a four-wheel push cart built for maximum stability on hilly courses. Starting at $319.\n\nOrder the Pathfinder 4 online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -5546,7 +5570,8 @@
       "sun mountain golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "bat-caddy-x3r",
@@ -5583,7 +5608,7 @@
       "Battery": "35Ah SLA or Lithium",
       "Remote": "Free-roam remote control",
       "Motor": "Dual 200W motors",
-      "Weight": "24 lbs (without battery)"
+      "Weight": "32 lbs"
     },
     "description": "The Bat Caddy X3R is a remote-controlled electric golf caddy with dual 200W motors and free-roam remote capability. Starting at $899.\n\nOne of the most affordable remote-control electric caddies on the market, the X3R delivers premium performance at a fraction of the price of competitors. The dual-motor system handles steep hills with confidence.\n\nOrder the Bat Caddy X3R online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -5594,7 +5619,8 @@
       "bat caddy golf"
     ],
     "price_usd": 1699,
-    "crypto_price_usd": 1529
+    "crypto_price_usd": 1529,
+    "caddy_type": "remote"
   },
   {
     "id": "bat-caddy-x4r",
@@ -5631,7 +5657,7 @@
       "Battery": "Lithium 20Ah",
       "Remote": "Advanced remote with LCD display",
       "Motor": "Dual 200W motors",
-      "Weight": "22 lbs"
+      "Weight": "35 lbs"
     },
     "description": "The Bat Caddy X4R upgrades the X3R with an advanced LCD remote, lithium battery, and lighter frame. Starting at $1,099.\n\nOrder the Bat Caddy X4R online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -5641,7 +5667,8 @@
       "electric golf caddy with remote"
     ],
     "price_usd": 1999,
-    "crypto_price_usd": 1799
+    "crypto_price_usd": 1799,
+    "caddy_type": "remote"
   },
   {
     "id": "bat-caddy-x8r",
@@ -5677,7 +5704,8 @@
       "Type": "Premium Remote Electric Caddy",
       "Battery": "Lithium 24Ah",
       "Remote": "Advanced remote with follow mode",
-      "Motor": "Dual 230W motors"
+      "Motor": "Dual 230W motors",
+      "Weight": "42 lbs"
     },
     "description": "The Bat Caddy X8R is the flagship remote electric caddy with follow mode, dual 230W motors, and a premium lithium battery. Starting at $1,499.\n\nOrder the Bat Caddy X8R online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -5687,7 +5715,8 @@
       "electric golf caddy that follows you"
     ],
     "price_usd": 2799,
-    "crypto_price_usd": 2519
+    "crypto_price_usd": 2519,
+    "caddy_type": "remote"
   },
   {
     "id": "bat-caddy-x3-sport",
@@ -5721,7 +5750,8 @@
     "specs": {
       "Type": "Electric Caddy (non-remote)",
       "Battery": "SLA or Lithium",
-      "Motor": "Single 200W"
+      "Motor": "Single 200W",
+      "Weight": "28 lbs"
     },
     "description": "The Bat Caddy X3 Sport is a non-remote electric golf caddy at an accessible price point. Starting at $699.\n\nOrder the Bat Caddy X3 Sport online at Porchlight Carts with nationwide delivery across all 50 US states.",
     "keywords": [
@@ -5731,7 +5761,8 @@
       "affordable electric golf caddy"
     ],
     "price_usd": 1199,
-    "crypto_price_usd": 1079
+    "crypto_price_usd": 1079,
+    "caddy_type": "electric"
   },
   {
     "id": "caddytek-ez-fold-3-wheel",
@@ -5778,7 +5809,8 @@
       "golf push cart under 200"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "caddytek-caddycruiser-one-v8",
@@ -5812,7 +5844,7 @@
     ],
     "specs": {
       "Type": "3-Wheel Push Cart",
-      "Weight": "17 lbs",
+      "Weight": "18 lbs",
       "Features": "Storage basket, scorecard holder"
     },
     "description": "The CaddyTek CaddyCruiser ONE V8 is a feature-rich push cart at a budget price. Starting at $169.\n\nOrder the CaddyCruiser ONE V8 online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -5823,7 +5855,8 @@
       "affordable golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "caddytek-superlite-quad-v8",
@@ -5857,7 +5890,7 @@
     ],
     "specs": {
       "Type": "4-Wheel Push Cart",
-      "Weight": "17.5 lbs",
+      "Weight": "17 lbs",
       "Stability": "Wide-stance 4-wheel"
     },
     "description": "The CaddyTek SuperLite Quad V8 is a 4-wheel push cart combining stability with affordability. Starting at $189.\n\nOrder the SuperLite Quad V8 online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -5868,7 +5901,8 @@
       "affordable 4 wheel golf push cart"
     ],
     "price_usd": 556,
-    "crypto_price_usd": 500
+    "crypto_price_usd": 500,
+    "caddy_type": "push"
   },
   {
     "id": "stewart-golf-q-follow",
@@ -5905,7 +5939,7 @@
       "Follow": "Bluetooth follow technology",
       "Battery": "36-hole Lithium",
       "Motor": "Dual brushless motors",
-      "Weight": "30 lbs",
+      "Weight": "58 lbs",
       "Made In": "United Kingdom"
     },
     "description": "The Stewart Golf Q Follow is a premium autonomous golf trolley that follows you around the course using Bluetooth technology. Starting at $2,999.\n\nHandcrafted in the UK, the Q Follow represents the pinnacle of electric golf trolley technology. Its Bluetooth follow system tracks your movement and maintains a consistent distance, leaving your hands completely free. Dual brushless motors handle any terrain with whisper-quiet operation.\n\nOrder the Stewart Golf Q Follow online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -5918,7 +5952,8 @@
       "premium golf caddy"
     ],
     "price_usd": 4999,
-    "crypto_price_usd": 4499
+    "crypto_price_usd": 4499,
+    "caddy_type": "autonomous"
   },
   {
     "id": "stewart-golf-r1-push",
@@ -5952,7 +5987,7 @@
     "specs": {
       "Type": "Premium Push Trolley",
       "Frame": "Aerospace-grade aluminum",
-      "Weight": "15 lbs",
+      "Weight": "20 lbs",
       "Made In": "United Kingdom"
     },
     "description": "The Stewart Golf R1 Push is a premium manual push trolley handcrafted from aerospace-grade aluminum. Starting at $399.\n\nOrder the Stewart Golf R1 Push online at Porchlight Carts with nationwide delivery across all 50 US states.",
@@ -5963,6 +5998,7 @@
       "lightweight golf push cart"
     ],
     "price_usd": 699,
-    "crypto_price_usd": 629
+    "crypto_price_usd": 629,
+    "caddy_type": "push"
   }
 ]
